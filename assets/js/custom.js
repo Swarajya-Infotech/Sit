@@ -423,6 +423,22 @@ document.addEventListener('DOMContentLoaded', () => {
           );
         }
 
+        
+        // Google Analytics 4 Conversion Tracking Event
+        if (typeof gtag === 'function') {
+          gtag('event', 'generate_lead', {
+            event_category: 'Lead',
+            event_label: rawFormType || 'Website Inquiry',
+            lead_id: leadId || '',
+            page_title: pageTitle,
+            page_location: window.location.href
+          });
+          gtag('event', 'form_submission', {
+            form_type: rawFormType || 'Lead Form',
+            page_name: pageTitle
+          });
+        }
+
         form.reset();
 
         // Close demo modal if inside one
@@ -452,6 +468,49 @@ document.addEventListener('DOMContentLoaded', () => {
   const allForms = document.querySelectorAll('form');
   allForms.forEach(f => {
     f.addEventListener('submit', (e) => submitLeadToGoogleSheets(f, e));
+  });
+
+
+  /* -------------------------------------------------------------
+   * GA4 Custom Conversion Tracking (WhatsApp Clicks & Phone Calls)
+   * ------------------------------------------------------------- */
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a');
+    if (!link) return;
+
+    const href = link.getAttribute('href') || '';
+
+    // WhatsApp Click Tracking
+    if (href.includes('wa.me') || href.includes('whatsapp.com')) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'whatsapp_click', {
+          event_category: 'Lead Engagement',
+          event_label: href,
+          page_location: window.location.href,
+          page_title: document.title
+        });
+        gtag('event', 'generate_lead', {
+          method: 'WhatsApp',
+          page_location: window.location.href
+        });
+      }
+    }
+
+    // Direct Phone Call Click Tracking
+    if (href.startsWith('tel:')) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'phone_call_click', {
+          event_category: 'Lead Engagement',
+          event_label: href,
+          page_location: window.location.href,
+          page_title: document.title
+        });
+        gtag('event', 'generate_lead', {
+          method: 'Phone Call',
+          page_location: window.location.href
+        });
+      }
+    }
   });
 
 });

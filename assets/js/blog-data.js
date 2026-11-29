@@ -5,6 +5,104 @@
 
 const SWARAJYA_BLOG_POSTS = [
   {
+    id: "aspnet-core-enterprise-development-guide",
+    slug: "aspnet-core-enterprise-development-guide",
+    permalink: "./aspnet-core-enterprise-development-guide.html",
+    title: "Enterprise ASP.NET Core Development Guide (2026): Clean Architecture, High-Performance APIs & Cloud Migration",
+    shortDescription: "Master enterprise ASP.NET Core application development in 2026. Practical engineering guide on Clean Architecture, EF Core query tuning, gRPC/REST APIs, legacy .NET Framework 4.8 migration, and zero-downtime Linux Docker deployment.",
+    category: "Enterprise .NET & Architecture",
+    readTime: "14 min read",
+    datePublished: "2026-11-28",
+    dateModified: "2026-11-28",
+    displayDate: "November 28, 2026",
+    updatedDate: "November 28, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance ASP.NET Core web engineering, Clean Architecture, and industrial systems integration.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/aspnet_core_enterprise_development_guide.jpg",
+    imageAlt: "Enterprise ASP.NET Core Development Guide (2026) - Clean Architecture, High-Performance APIs & Cloud Migration",
+    imageCaption: "Architectural blueprint for building mission-critical enterprise systems in ASP.NET Core (.NET 9/10) with Clean Architecture, CQRS, and Linux Docker containers.",
+    tags: [
+      "enterprise asp.net core development pune",
+      "custom .net software development company india",
+      "enterprise web application architecture 2026",
+      "c# web api microservices pune",
+      "migrate .net framework to .net core",
+      "full stack dotnet developer pune"
+    ],
+    quickAnswer: "ASP.NET Core (.NET 9/10) delivers unmatched enterprise throughput (7M+ req/sec on Kestrel) with one-third the memory footprint of Node.js or Python. Combined with Clean Architecture, CQRS (MediatR), and EF Core query tuning, modern .NET provides complete freedom from proprietary runtime licenses while delivering 99.99% uptime for manufacturing ERPs, BFSI platforms, and multi-tenant SaaS products.",
+    keyTakeaways: [
+      "High-throughput Kestrel web server handling 7M+ plaintext requests/sec with minimal memory allocation.",
+      "Clean Architecture decouples core business domain logic from volatile databases and third-party APIs.",
+      "100% Linux Docker compatibility eliminates expensive Windows Server OS & CAL licensing overhead.",
+      "Proven Strangler Fig migration pattern converts legacy .NET Framework 4.8 monoliths without business disruption."
+    ]
+  },
+  {
+    id: "mes-manufacturing-execution-system-pune-guide",
+    slug: "mes-manufacturing-execution-system-pune-guide",
+    permalink: "./mes-manufacturing-execution-system-pune-guide.html",
+    title: "Manufacturing Execution System (MES) & Shop-Floor Automation Guide (2026): Paperless Production & Barcode Dispatch in Pune",
+    shortDescription: "Complete 2026 engineering guide to custom Manufacturing Execution Systems (MES) and shop-floor automation in Pune, Chakan & Bhosari. How discrete and auto-ancillary factories eliminate paper job cards, track real-time OEE, automate barcode dispatch, and integrate with ERPs.",
+    category: "Manufacturing Tech & MES",
+    readTime: "13 min read",
+    datePublished: "2026-11-28",
+    dateModified: "2026-11-28",
+    displayDate: "November 28, 2026",
+    updatedDate: "November 28, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is an industrial software engineer with deep practical expertise in factory automation, thermal printer integration (ZPL/TSPL), weighing scale serial interfaces, and enterprise ERP architectures.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/mes_manufacturing_execution_system_pune_guide.jpg",
+    imageAlt: "Manufacturing Execution System (MES) & Shop-Floor Automation Guide (2026) - Pune Chakan Bhosari",
+    imageCaption: "Shop-floor MES architecture connecting rugged operator touch terminals, RS-232 weighing scales, and Zebra barcode printers to central ERP.",
+    tags: [
+      "mes software development company pune",
+      "manufacturing execution system pune",
+      "shop floor automation software india",
+      "paperless factory production tracking chakan bhosari",
+      "barcode dispatch software manufacturing",
+      "oee machine monitoring pune"
+    ],
+    quickAnswer: "A custom Manufacturing Execution System (MES) bridges the physical factory floor and managerial ERP in real-time. By deploying rugged operator touchscreen terminals, barcode scan-to-track workflows, serial weighing scale integration, and live OEE dashboards, plants eliminate untracked downtime, prevent wrong dispatches to automotive OEMs, and cut WIP inventory costs by up to 18%.",
+    keyTakeaways: [
+      "100% paperless digital work orders replace oil-stained clipboard route sheets.",
+      "Live OEE (Availability x Performance x Quality) tracked per machine, shift, and operator.",
+      "Direct RS-232 weighing scale & Zebra/TSC barcode thermal printing eliminates human entry.",
+      "100% source code ownership at one-tenth the cost of SAP ME or Siemens Opcenter."
+    ]
+  },
+  {
     id: "legacy-software-modernization-guide",
     slug: "legacy-software-modernization-guide",
     permalink: "./legacy-software-modernization-guide.html",
