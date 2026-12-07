@@ -5,6 +5,241 @@
 
 const SWARAJYA_BLOG_POSTS = [
   {
+    id: "custom-software-vs-saas-roi-guide",
+    slug: "custom-software-vs-saas-roi-guide",
+    permalink: "./custom-software-vs-saas-roi-guide.html",
+    title: "Custom Software vs SaaS: The Honest Build vs. Buy 5-Year Cost & ROI Math",
+    shortDescription: "Candid 5-year TCO breakdown comparing recurring per-seat SaaS renewals vs owned custom enterprise software in USD & GBP, including shadow spreadsheet costs and M&A IP valuation.",
+    category: "Software Strategy & ROI",
+    readTime: "12 min read",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    displayDate: "December 7, 2026",
+    updatedDate: "December 7, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/custom_software_vs_saas_roi.jpg",
+    imageAlt: "CFO and CTO reviewing custom software versus SaaS five-year ROI models in a modern corporate boardroom",
+    imageCaption: "Candid 5-year TCO breakdown comparing recurring per-seat SaaS renewals vs owned custom enterprise software in USD & GBP, including shadow spreadsheet costs and M&A IP valuation.",
+    tags: [
+      "custom software vs saas roi",
+      "build vs buy enterprise software",
+      "custom software tco calculation",
+      "replace expensive saas subscriptions",
+      "bespoke business software development"
+    ],
+    quickAnswer: "Once a US or UK company crosses 60-150 employees, per-seat SaaS renewals hit $140k-$350k/year with zero equity value. Building custom core software reaches break-even around month 16-22 and turns rent into owned IP.",
+    keyTakeaways: [
+      "Per-seat SaaS licensing scales linearly with headcount while custom cloud hosting stays near-flat.",
+      "Middleware, manual CSV exports, and consultant retainers often double headline SaaS sticker prices.",
+      "Acquirers apply higher valuation multiples to businesses owning proprietary operational IP."
+    ]
+  },
+  {
+    id: "ai-ready-enterprise-software-governance-guide",
+    slug: "ai-ready-enterprise-software-governance-guide",
+    permalink: "./ai-ready-enterprise-software-governance-guide.html",
+    title: "Enterprise AI Implementation & Governance: Shipping Private RAG Without Data Leaks",
+    shortDescription: "How US and UK engineering teams ship private, permission-aware RAG and AI automation inside custom software that passes SOC 2, HIPAA, and UK GDPR security reviews.",
+    category: "Enterprise AI & Security",
+    readTime: "13 min read",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    displayDate: "December 7, 2026",
+    updatedDate: "December 7, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/ai_ready_enterprise_software_governance.jpg",
+    imageAlt: "Two senior software and security engineers reviewing enterprise AI data flow architecture at a glass whiteboard",
+    imageCaption: "How US and UK engineering teams ship private, permission-aware RAG and AI automation inside custom software that passes SOC 2, HIPAA, and UK GDPR security reviews.",
+    tags: [
+      "enterprise ai software development",
+      "private rag architecture security",
+      "ai governance enterprise software",
+      "soc 2 uk gdpr ai compliance",
+      "custom enterprise ai integration"
+    ],
+    quickAnswer: "Production enterprise AI requires zero-retention private VPC endpoints, pre-retrieval database Row-Level Access Control filtering, deterministic SQL/API tool execution for math, and immutable audit logs.",
+    keyTakeaways: [
+      "Enforce user document permissions at the vector/SQL retrieval layer before tokens ever hit an LLM.",
+      "Keep pricing, accounting, and inventory calculations in deterministic typed code—never prompt math.",
+      "Route traffic via AWS Bedrock or Azure OpenAI private VPCs with regional US/UK residency."
+    ]
+  },
+  {
+    id: "saas-mvp-architecture-scale-guide",
+    slug: "saas-mvp-architecture-scale-guide",
+    permalink: "./saas-mvp-architecture-scale-guide.html",
+    title: "How to Build a B2B SaaS MVP That Passes Enterprise Audits (Architecture & Cost)",
+    shortDescription: "Why US and UK SaaS startups lose $50k+ ACV enterprise contracts during InfoSec reviews—and how PostgreSQL Row-Level Security, SSO readiness, and modular monoliths pass from V1.",
+    category: "SaaS Product Engineering",
+    readTime: "14 min read",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    displayDate: "December 7, 2026",
+    updatedDate: "December 7, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/saas_mvp_architecture_scale.jpg",
+    imageAlt: "Startup founder and software developers collaborating around a laptop and database architecture notes in a sunlit office",
+    imageCaption: "Why US and UK SaaS startups lose $50k+ ACV enterprise contracts during InfoSec reviews—and how PostgreSQL Row-Level Security, SSO readiness, and modular monoliths pass from V1.",
+    tags: [
+      "b2b saas mvp architecture",
+      "multi tenant database design postgresql",
+      "saas enterprise security readiness",
+      "scalable mvp development for startups",
+      "saas modular monolith vs microservices"
+    ],
+    quickAnswer: "Launching on a Modular Monolith backed by PostgreSQL Row-Level Security (RLS), tenant-scoped worker queues, audit trails, and OIDC/SAML readiness lets startups ship V1 in 6-10 weeks and clear enterprise security reviews.",
+    keyTakeaways: [
+      "Modular monoliths ship 3x faster and cost 70% less to host than premature V1 microservices.",
+      "PostgreSQL Row-Level Security enforces cross-tenant data isolation directly inside the database engine.",
+      "Design append-only audit logs and SSO identity boundaries from Week 1 without delaying launch."
+    ]
+  },
+  {
+    id: "cloud-cost-optimization-finops-engineering",
+    slug: "cloud-cost-optimization-finops-engineering",
+    permalink: "./cloud-cost-optimization-finops-engineering.html",
+    title: "AWS & Azure Cost Optimization: Code-Level Cloud FinOps to Cut Your Bill by 45%",
+    shortDescription: "Technical Cloud FinOps guide for US and UK CTOs: cut AWS and Azure monthly spend by 40-55% by eliminating N+1 ORM queries, NAT Gateway egress fees, and memory-heavy runtimes.",
+    category: "Cloud FinOps & Performance",
+    readTime: "11 min read",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    displayDate: "December 7, 2026",
+    updatedDate: "December 7, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/cloud_cost_optimization_finops.jpg",
+    imageAlt: "Cloud architect and engineering manager analyzing infrastructure telemetry and FinOps savings in a bright office",
+    imageCaption: "Technical Cloud FinOps guide for US and UK CTOs: cut AWS and Azure monthly spend by 40-55% by eliminating N+1 ORM queries, NAT Gateway egress fees, and memory-heavy runtimes.",
+    tags: [
+      "aws azure cloud cost optimization",
+      "finops software engineering guide",
+      "reduce cloud infrastructure spend",
+      "database query optimization cloud cost",
+      "nat gateway cross az egress fees"
+    ],
+    quickAnswer: "Reserved Instances cap savings at 15%-25%. True 40%-55% AWS/Azure bill cuts come from fixing N+1 ORM queries forcing oversized RDS tiers, adding S3 VPC Gateway Endpoints, and switching heavy workers to compiled runtimes.",
+    keyTakeaways: [
+      "Oversized $2,500/mo RDS instances usually mask unindexed queries and N+1 loops fixable in hours.",
+      "VPC Gateway Endpoints and AZ colocation eliminate hidden NAT Gateway and cross-AZ egress taxes.",
+      "Moving hot queue workers from interpreted runtimes to Alpine .NET/Go cuts container RAM needs by 60%."
+    ]
+  },
+  {
+    id: "dedicated-engineering-team-scaling-playbook",
+    slug: "dedicated-engineering-team-scaling-playbook",
+    permalink: "./dedicated-engineering-team-scaling-playbook.html",
+    title: "Dedicated Software Development Team Playbook: Scaling Velocity & Code Quality Globally",
+    shortDescription: "How US and UK VPs of Engineering beat $190k+ local hiring bottlenecks using dedicated full-stack pods, 4-hour timezone overlap rituals, automated CI/CD PR gates, and DORA metrics.",
+    category: "Engineering Leadership",
+    readTime: "12 min read",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    displayDate: "December 7, 2026",
+    updatedDate: "December 7, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/dedicated_engineering_team_playbook.jpg",
+    imageAlt: "Engineering lead on a live video sprint planning call with distributed software developers in a modern bright office",
+    imageCaption: "How US and UK VPs of Engineering beat $190k+ local hiring bottlenecks using dedicated full-stack pods, 4-hour timezone overlap rituals, automated CI/CD PR gates, and DORA metrics.",
+    tags: [
+      "dedicated software engineering team",
+      "remote engineering pod management",
+      "scale software development velocity",
+      "staff augmentation vs dedicated team",
+      "hire dedicated full stack developers"
+    ],
+    quickAnswer: "Remote scaling succeeds with Dedicated Cross-Functional Pods working natively inside your Git/Jira/Slack workspace with a strict 4-hour EST/GMT live overlap, automated SAST/test PR gates, and DORA outcome metrics.",
+    keyTakeaways: [
+      "Embed dedicated engineers directly into your Slack, daily standups, and PR review workflow.",
+      "Maintain a strict 4-hour live overlap window (8 AM-12 PM EST / 1 PM-5 PM GMT) plus async Loom demos.",
+      "Measure DORA velocity metrics and code test coverage rather than invasive screenshot trackers."
+    ]
+  },
+  {
     id: "aspnet-core-enterprise-development-guide",
     slug: "aspnet-core-enterprise-development-guide",
     permalink: "./aspnet-core-enterprise-development-guide.html",

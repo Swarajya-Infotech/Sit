@@ -73,5 +73,11 @@
 
 ## In-Depth Technical Engineering Guides
 
+- [Custom Software vs SaaS: Build vs Buy Cost & ROI Guide](https://swarajyainfotech.in/custom-software-vs-saas-roi-guide.html): Candid 5-year TCO breakdown comparing recurring per-seat SaaS renewals vs owned custom enterprise software in USD & GBP, including shadow spreadsheet costs and M&A IP valuation.
+- [Enterprise AI Solutions: Private RAG, Security & Governance](https://swarajyainfotech.in/ai-ready-enterprise-software-governance-guide.html): How US and UK engineering teams ship private, permission-aware RAG and AI automation inside custom software that passes SOC 2, HIPAA, and UK GDPR security reviews.
+- [SaaS MVP Development: Multi-Tenant Architecture, Cost & Scale](https://swarajyainfotech.in/saas-mvp-architecture-scale-guide.html): Why US and UK SaaS startups lose $50k+ ACV enterprise contracts during InfoSec reviews—and how PostgreSQL Row-Level Security, SSO readiness, and modular monoliths pass from V1.
+- [AWS Cost Optimization & Cloud FinOps: Cut Bills by 45%](https://swarajyainfotech.in/cloud-cost-optimization-finops-engineering.html): Technical Cloud FinOps guide for US and UK CTOs: cut AWS and Azure monthly spend by 40-55% by eliminating N+1 ORM queries, NAT Gateway egress fees, and memory-heavy runtimes.
+- [Dedicated Software Development Team: Cost & Scaling Playbook](https://swarajyainfotech.in/dedicated-engineering-team-scaling-playbook.html): How US and UK VPs of Engineering beat $190k+ local hiring bottlenecks using dedicated full-stack pods, 4-hour timezone overlap rituals, automated CI/CD PR gates, and DORA metrics.
+
 - [Enterprise ASP.NET Core Development Guide (2026)](https://swarajyainfotech.in/aspnet-core-enterprise-development-guide.html): Clean Architecture, CQRS with MediatR, high-performance EF Core query tuning, native AOT, and zero-downtime Strangler Fig migration from legacy .NET Framework 4.8 to Linux Docker containers.
 - [Manufacturing Execution System (MES) & Shop-Floor Guide (2026)](https://swarajyainfotech.in/mes-manufacturing-execution-system-pune-guide.html): Shop-floor digitization for discrete and auto-ancillary factories in Pune, Chakan & Bhosari. Eliminates paper job cards, tracks real-time OEE, automates RS-232 weighing scale & Zebra barcode thermal dispatch.
