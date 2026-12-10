@@ -173,7 +173,7 @@
   <!-- End Google Tag Manager (noscript) -->
 
 
-  <!-- Sticky Header -->
+    <!-- Sticky Header -->
   <header class="header-swarajya">
     <div class="container d-flex align-items-center justify-content-between">
       <div class="header-brand-wrapper">
@@ -186,57 +186,85 @@
         </a>
       </div>
 
-      <nav class="nav-desktop d-none d-lg-flex align-items-center gap-1" aria-label="Main Navigation">
-        <a href="./index.html" class="nav-link-swarajya">Home</a>
-        <a href="./about.html" class="nav-link-swarajya">About Us</a>
-        <a href="./services.html" class="nav-link-swarajya">Services</a>
-        <a href="./products.html" class="nav-link-swarajya">Products</a>
-        <a href="./portfolio.html" class="nav-link-swarajya">Portfolio</a>
-        <a href="./blog.html" class="nav-link-swarajya active">Blog</a>
-        <a href="./careers.html" class="nav-link-swarajya">Careers</a>
-        <a href="./contact.html" class="nav-link-swarajya">Contact</a>
+      <nav class="navmenu d-none d-lg-block" aria-label="Main Navigation">
+        <ul class="d-flex align-items-center gap-2 list-unstyled m-0">
+          <li><a href="/" class="nav-link-swarajya">Home</a></li>
+          <li><a href="./about.html" class="nav-link-swarajya">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link-swarajya dropdown-toggle" href="./services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Services <i class="bi bi-chevron-down ms-1 fs-8"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="./services.html"><i class="bi bi-grid-fill text-info me-2"></i>All Services Overview</a></li>
+              <li><hr class="dropdown-divider border-secondary opacity-25 my-1"></li>
+              <li><a class="dropdown-item" href="./custom-software-development.html"><i class="bi bi-code-slash text-info me-2"></i>Custom Software Development</a></li>
+              <li><a class="dropdown-item" href="./custom-software-development-services.html"><i class="bi bi-file-earmark-code text-info me-2"></i>Custom Software Guide</a></li>
+              <li><a class="dropdown-item" href="./web-application-development.html"><i class="bi bi-globe2 text-info me-2"></i>Web Applications</a></li>
+              <li><a class="dropdown-item" href="./mobile-app-development.html"><i class="bi bi-phone-fill text-info me-2"></i>Mobile App Development</a></li>
+              <li><a class="dropdown-item" href="./erp-crm-solutions.html"><i class="bi bi-gear-wide-connected text-info me-2"></i>ERP &amp; CRM Solutions</a></li>
+              <li><a class="dropdown-item" href="./billing-inventory-software.html"><i class="bi bi-receipt text-info me-2"></i>Billing &amp; Inventory Software</a></li>
+              <li><a class="dropdown-item" href="./automation-integration.html"><i class="bi bi-cpu-fill text-info me-2"></i>Automation &amp; API Integration</a></li>
+            </ul>
+          </li>
+          <li><a href="./products.html" class="nav-link-swarajya">Products</a></li>
+          <li><a href="./portfolio.html" class="nav-link-swarajya">Portfolio</a></li>
+          <li><a href="./blog.html" class="nav-link-swarajya active">Blog</a></li>
+          <li><a href="./contact.html" class="nav-link-swarajya">Contact</a></li>
+        </ul>
       </nav>
 
-      <div class="header-actions d-flex align-items-center gap-3">
-        <a href="./contact.html" class="btn btn-swarajya-primary d-none d-sm-inline-flex align-items-center gap-2">
-          <span>Get Quote</span>
-          <i class="bi bi-arrow-right"></i>
-        </a>
-        <button class="btn btn-icon-mobile d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation menu">
-          <i class="bi bi-list fs-2 text-white"></i>
+      <div class="header-actions-wrapper gap-3">
+        <button type="button" class="btn btn-swarajya-primary d-none d-sm-inline-flex" data-bs-toggle="modal" data-bs-target="#demoModal" aria-label="Book Demo Modal">
+          <i class="bi bi-calendar-check-fill me-1"></i> Book Demo
+        </button>
+        <button class="btn d-lg-none text-white fs-3 border-0 bg-transparent" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Open Mobile Menu">
+          <i class="bi bi-list"></i>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer -->
-  <div class="offcanvas offcanvas-start bg-surface-dark text-white" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
-    <div class="offcanvas-header border-bottom border-secondary border-opacity-25 py-3">
-      <div class="d-flex align-items-center gap-2" id="mobileMenuLabel">
-        <img width="36" height="36" src="./Logo.png" alt="Swarajya Infotech Logo" class="brand-logo">
-        <span class="fw-bold text-white fs-6">SWARAJYA INFOTECH</span>
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="mobileMenu" aria-label="Mobile Navigation Drawer">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <div class="d-flex flex-column">
+        <img width="48" height="48" fetchpriority="high" decoding="async" src="./Logo.png" alt="SWARAJYA INFOTECH Logo" class="brand-logo mb-1" style="max-height: 40px; width: auto; object-fit: contain;">
+        <span class="text-white fw-bold lh-1" style="font-size: 16px;">SWARAJYA INFOTECH</span>
       </div>
-      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close Mobile Navigation Menu"></button>
     </div>
-    <div class="offcanvas-body p-4 d-flex flex-column justify-content-between">
-      <ul class="nav flex-column gap-2">
-        <li class="nav-item"><a href="./index.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-house-door me-2 text-primary"></i>Home</a></li>
-        <li class="nav-item"><a href="./about.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-building me-2 text-primary"></i>About Us</a></li>
-        <li class="nav-item"><a href="./services.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-gear-wide-connected me-2 text-primary"></i>Services</a></li>
-        <li class="nav-item"><a href="./products.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-box-seam me-2 text-primary"></i>Products</a></li>
-        <li class="nav-item"><a href="./portfolio.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-briefcase me-2 text-primary"></i>Portfolio</a></li>
-        <li class="nav-item"><a href="./blog.html" class="nav-link active text-white py-2 px-3 rounded-2 bg-primary bg-opacity-25"><i class="bi bi-journal-text me-2 text-primary"></i>Blog</a></li>
-        <li class="nav-item"><a href="./careers.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-person-badge me-2 text-primary"></i>Careers</a></li>
-        <li class="nav-item"><a href="./contact.html" class="nav-link text-white py-2 px-3 rounded-2"><i class="bi bi-envelope me-2 text-primary"></i>Contact</a></li>
+    <div class="offcanvas-body">
+      <ul class="list-unstyled">
+        <li class="mb-3"><a href="/" class="text-white text-decoration-none fs-5 fw-semibold">Home</a></li>
+        <li class="mb-3"><a href="./about.html" class="text-white text-decoration-none fs-5 fw-semibold">About</a></li>
+        <li class="mb-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <a href="./services.html" class="text-white text-decoration-none fs-5 fw-semibold">Services</a>
+            <button class="btn btn-sm text-info p-0" type="button" data-bs-toggle="collapse" data-bs-target="#mobileServicesNav" aria-expanded="true" aria-label="Toggle Services Menu">
+              <i class="bi bi-chevron-down fs-6"></i>
+            </button>
+          </div>
+          <div class="collapse show ps-3 mt-2" id="mobileServicesNav">
+            <ul class="list-unstyled border-start border-info border-2 ps-2 fs-7">
+              <li class="mb-2"><a href="./services.html" class="text-info text-decoration-none">All Services Overview</a></li>
+              <li class="mb-2"><a href="./custom-software-development.html" class="text-white text-decoration-none">Custom Software</a></li>
+              <li class="mb-2"><a href="./custom-software-development-services.html" class="text-white text-decoration-none">Custom Software Guide</a></li>
+              <li class="mb-2"><a href="./web-application-development.html" class="text-white text-decoration-none">Web Applications</a></li>
+              <li class="mb-2"><a href="./mobile-app-development.html" class="text-white text-decoration-none">Mobile Apps</a></li>
+              <li class="mb-2"><a href="./erp-crm-solutions.html" class="text-white text-decoration-none">ERP &amp; CRM</a></li>
+              <li class="mb-2"><a href="./billing-inventory-software.html" class="text-white text-decoration-none">Billing &amp; Inventory</a></li>
+              <li class="mb-2"><a href="./automation-integration.html" class="text-white text-decoration-none">Automation &amp; API</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="mb-3"><a href="./products.html" class="text-white text-decoration-none fs-5 fw-semibold">Products</a></li>
+        <li class="mb-3"><a href="./portfolio.html" class="text-white text-decoration-none fs-5 fw-semibold">Portfolio</a></li>
+        <li class="mb-3"><a href="./blog.html" class="text-white text-decoration-none fs-5 fw-semibold">Blog</a></li>
+        <li class="mb-3"><a href="./contact.html" class="text-white text-decoration-none fs-5 fw-semibold">Contact</a></li>
       </ul>
-      <div class="pt-4 border-top border-secondary border-opacity-25">
-        <a href="./contact.html" class="btn btn-swarajya-primary w-100 justify-content-center py-2">
-          <span>Get In Touch</span>
-          <i class="bi bi-arrow-right ms-2"></i>
-        </a>
-      </div>
     </div>
   </div>
+
 
   <!-- Breadcrumb -->
   <div class="container mt-3">
@@ -712,68 +740,89 @@
     </div>
   </article>
 
-  <!-- Sticky Footer -->
+    <!-- Modern Footer -->
   <footer class="footer-swarajya">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-4 col-md-6">
-          <div class="footer-brand mb-3">
-            <span class="brand-title text-white fw-bold fs-4">SWARAJYA INFOTECH</span>
-            <span class="brand-tagline d-block text-cyan fs-7 mt-1">Innovate &bull; Automate &bull; Elevate</span>
-          </div>
-          <p class="text-light-secondary fs-7 mb-3">
-            Pioneering digital excellence through bespoke web architecture, enterprise software engineering, and strategic search intelligence. Empowering Pune enterprises with 100% data sovereignty.
-          </p>
-          <div class="d-flex align-items-center gap-3">
-            <a href="https://www.linkedin.com/company/swarajya-info-tech/" class="footer-social-icon" target="_blank" rel="noopener noreferrer" aria-label="Swarajya Infotech LinkedIn"><i class="bi bi-linkedin"></i></a>
-            <a href="https://www.instagram.com/swarajyainfotech" class="footer-social-icon" target="_blank" rel="noopener noreferrer" aria-label="Swarajya Infotech Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="https://wa.me/919404190417" class="footer-social-icon text-success" target="_blank" rel="noopener noreferrer" aria-label="Chat with Swarajya Infotech on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      <div class="row g-4 mb-5">
+        <div class="col-lg-3 col-md-6">
+          <a href="/" class="d-inline-flex flex-column text-decoration-none mb-3">
+            <img width="48" height="48" loading="lazy" decoding="async" src="./Logo.png" alt="SWARAJYA INFOTECH Logo" class="footer-brand-logo">
+            <span class="footer-brand-title fw-bold text-white lh-1 mt-2">SWARAJYA INFOTECH</span>
+            <span class="footer-brand-tagline text-info lh-1 mt-1">Innovate &bull; Automate &bull; Elevate</span>
+          </a>
+          <p class="fs-7 mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Pune, Maharashtra, India</p>
+          <p class="fs-7 mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i><a href="tel:+919404190417" class="text-decoration-none text-reset">+91 9404190417</a></p>
+          <p class="fs-7 mb-3"><i class="bi bi-envelope-fill text-primary me-2"></i><a href="mailto:sales.swarajyainfotech@gmail.com" class="text-decoration-none text-reset">sales.swarajyainfotech@gmail.com</a></p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://www.linkedin.com/company/swarajya-info-tech/" class="social-icon-btn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i><span class="visually-hidden">LinkedIn</span></a>
+            <a href="https://www.youtube.com/@swarajya_info_tech" class="social-icon-btn" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube"></i><span class="visually-hidden">YouTube</span></a>
+            <a href="https://www.instagram.com/swarajya_info_tech?igsh=NDRscmZvdXhlcmx2&igsi=NDRscmZvdXhlcmx2" class="social-icon-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i><span class="visually-hidden">Instagram</span></a>
+            <a href="https://wa.me/919404190417" class="social-icon-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i><span class="visually-hidden">WhatsApp</span></a>
+            <a href="https://www.facebook.com/share/1JwJnSbPMu/" class="social-icon-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i><span class="visually-hidden">Facebook</span></a>
+            <a href="https://x.com/SWARAJYAINFOTE" class="social-icon-btn" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x"></i><span class="visually-hidden">X (Twitter)</span></a>
           </div>
         </div>
 
-        <div class="col-lg-2 col-md-6">
-          <h4 class="text-white fw-semibold fs-6 mb-3">Core Services</h4>
-          <ul class="list-unstyled footer-links fs-7 d-grid gap-2">
+        <div class="col-6 col-lg-2 col-md-6">
+          <h3 class="h5 text-white">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./products.html">Products</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+            <li><a href="./blog.html">Blog &amp; Insights</a></li>
+            <li><a href="./careers.html">Careers</a></li>
+            <li><a href="./faq.html">FAQ / Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2 col-md-6">
+          <h3 class="h5 text-white">Core Services</h3>
+          <ul class="footer-links">
             <li><a href="./custom-software-development.html">Custom Software</a></li>
             <li><a href="./web-application-development.html">Web Applications</a></li>
             <li><a href="./mobile-app-development.html">Mobile App Dev</a></li>
-            <li><a href="./erp-crm-solutions.html">ERP &amp; CRM Systems</a></li>
+            <li><a href="./erp-crm-solutions.html">ERP &amp; CRM Solutions</a></li>
             <li><a href="./billing-inventory-software.html">Billing &amp; Inventory</a></li>
-            <li><a href="./automation-integration.html">Industrial IoT &amp; Automation</a></li>
+            <li><a href="./automation-integration.html">Automation &amp; API</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2 col-md-6">
+          <h3 class="h5 text-white">Engineering Guides</h3>
+          <ul class="footer-links">
+            <li><a href="./custom-software-development-services.html">Custom Software Guide</a></li>
+            <li><a href="./custom-inventory-management-software.html">Inventory Software Guide</a></li>
+            <li><a href="./website-development-cost-pune.html">Website Cost in Pune</a></li>
+            <li><a href="./author-prasad-nimbalkar.html">Lead Author Bio</a></li>
+            <li><a href="./blog.html">All Technical Articles</a></li>
           </ul>
         </div>
 
         <div class="col-lg-3 col-md-6">
-          <h4 class="text-white fw-semibold fs-6 mb-3">Technical Guides</h4>
-          <ul class="list-unstyled footer-links fs-7 d-grid gap-2">
-            <li><a href="./legacy-software-modernization-guide.html">Software Modernization Guide</a></li>
-            <li><a href="./dpdp-act-2023-compliance-guide-india.html">DPDP Act Compliance Guide</a></li>
-            <li><a href="./google-core-update-november-2026-guide.html">Google Core Update Analysis</a></li>
-            <li><a href="./custom-label-printing-software.html">Label &amp; Barcode Printing</a></li>
-            <li><a href="./rfid-solution-provider-pune.html">RFID Tracking &amp; Portals</a></li>
-            <li><a href="./author-prasad-nimbalkar.html">Engineering Insights</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-3 col-md-6">
-          <h4 class="text-white fw-semibold fs-6 mb-3">Pune Technical Center</h4>
-          <ul class="list-unstyled text-light-secondary fs-7 d-grid gap-2">
-            <li><i class="bi bi-geo-alt-fill text-danger me-2"></i>Pune, Maharashtra, India - 411038</li>
-            <li><i class="bi bi-envelope-fill text-cyan me-2"></i>swarajyainfotech24@gmail.com</li>
-            <li><i class="bi bi-telephone-fill text-success me-2"></i>+91 9404190417</li>
-            <li><i class="bi bi-clock-fill text-warning me-2"></i>Mon - Sat: 9:00 AM - 7:00 PM IST</li>
-          </ul>
+          <h3 class="h5 text-white">Newsletter &amp; Demo</h3>
+          <p class="fs-7">Subscribe for enterprise tech updates and engineering insights.</p>
+          <form id="newsletterForm" class="mt-2 mb-3">
+            <div class="input-group">
+              <input type="hidden" name="formType" value="newsletter">
+              <input type="email" name="email" class="form-control bg-dark border-secondary text-white" placeholder="Enter your email" required aria-label="Newsletter Email Input">
+              <button class="btn btn-swarajya-primary" type="submit" aria-label="Subscribe to Newsletter"><i class="bi bi-send-fill"></i></button>
+            </div>
+          </form>
+          <button type="button" class="btn btn-swarajya-outline btn-sm w-100" data-bs-toggle="modal" data-bs-target="#demoModal">
+            <i class="bi bi-calendar-check-fill me-1"></i> Request Live Demo
+          </button>
+          <div class="form-text fs-8 text-muted mt-2"><i class="bi bi-shield-lock-fill text-cyan me-1"></i>Zero spam. Read our <a href="./privacy.html" class="text-cyan text-decoration-underline">Privacy Policy</a>.</div>
         </div>
       </div>
 
-      <div class="pt-4 mt-4 border-top border-secondary border-opacity-25 d-flex flex-wrap justify-content-between align-items-center gap-2 fs-8 text-light-secondary">
-        <div>
-          &copy; 2026 Swarajya Infotech. All Rights Reserved.
-        </div>
-        <div class="d-flex gap-3">
-          <a href="./privacy.html" class="text-light-secondary text-decoration-none hover-cyan">Privacy Policy</a>
-          <a href="./terms.html" class="text-light-secondary text-decoration-none hover-cyan">Terms of Service</a>
-          <a href="./sitemap.xml" class="text-light-secondary text-decoration-none hover-cyan">Sitemap</a>
+      <div class="border-top border-secondary border-opacity-25 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center fs-7 text-muted">
+        <div>&copy; 2026 SWARAJYA INFOTECH. All rights reserved.</div>
+        <div class="d-flex gap-3 mt-2 mt-md-0">
+          <a href="./privacy.html" class="text-muted">Privacy Policy</a>
+          <a href="./terms.html" class="text-muted">Terms of Service</a>
+          <a href="./sitemap.xml" class="text-muted">Sitemap</a>
         </div>
       </div>
     </div>
