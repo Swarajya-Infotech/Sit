@@ -73,6 +73,7 @@
 
 ## In-Depth Technical Engineering Guides
 
+- [PLC Integration in Software: ERP, MES, Tally, Billing & Cloud Guide](https://swarajyainfotech.in/plc-integration-in-software-guide.html): All-India engineering guide to PLC integration across ERP, MES, Tally Prime, GST billing, SQL/PostgreSQL databases, and cloud dashboards using OPC UA, Modbus TCP/RTU, S7comm & MQTT.
 - [Custom Software vs SaaS: Build vs Buy Cost & ROI Guide](https://swarajyainfotech.in/custom-software-vs-saas-roi-guide.html): Candid 5-year TCO breakdown comparing recurring per-seat SaaS renewals vs owned custom enterprise software in USD & GBP, including shadow spreadsheet costs and M&A IP valuation.
 - [Enterprise AI Solutions: Private RAG, Security & Governance](https://swarajyainfotech.in/ai-ready-enterprise-software-governance-guide.html): How US and UK engineering teams ship private, permission-aware RAG and AI automation inside custom software that passes SOC 2, HIPAA, and UK GDPR security reviews.
 - [SaaS MVP Development: Multi-Tenant Architecture, Cost & Scale](https://swarajyainfotech.in/saas-mvp-architecture-scale-guide.html): Why US and UK SaaS startups lose $50k+ ACV enterprise contracts during InfoSec reviews—and how PostgreSQL Row-Level Security, SSO readiness, and modular monoliths pass from V1.

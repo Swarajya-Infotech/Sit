@@ -5,6 +5,55 @@
 
 const SWARAJYA_BLOG_POSTS = [
   {
+    id: "plc-integration-in-software-guide",
+    slug: "plc-integration-in-software-guide",
+    permalink: "./plc-integration-in-software-guide.html",
+    title: "PLC Integration in Software: Complete Engineering Guide to Connecting PLCs With ERP, MES, Tally, Billing & Cloud Systems",
+    shortDescription: "All-India engineering guide to PLC integration across ERP, MES, Tally Prime, GST billing, SQL/PostgreSQL databases, and cloud dashboards using OPC UA, Modbus TCP/RTU, S7comm & MQTT.",
+    category: "Industrial Automation & PLC",
+    readTime: "15 min read",
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    displayDate: "December 10, 2026",
+    updatedDate: "December 10, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building PLC-to-ERP bridges, shop-floor MES software, and cloud enterprise platforms.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        whatsapp: "https://wa.me/919404190417"
+      }
+    },
+    reviewer: {
+      name: "Shubham Walekar",
+      role: "COO & CMO",
+      avatar: "./assets/img/team/shubham.png"
+    },
+    featuredImage: "./assets/img/blog/plc_integration_in_software_guide.jpg",
+    imageAlt: "Software automation engineer connecting a laptop to an industrial PLC control panel on a manufacturing shop floor",
+    imageCaption: "All-India engineering guide to PLC integration across ERP, MES, Tally Prime, GST billing, SQL/PostgreSQL databases, and cloud dashboards using OPC UA, Modbus TCP/RTU, S7comm & MQTT.",
+    tags: [
+      "plc integration in software",
+      "plc to erp integration",
+      "plc to database integration",
+      "plc to tally integration",
+      "modbus opc ua software",
+      "siemens allen bradley delta plc"
+    ],
+    quickAnswer: "PLC integration in software connects shop-floor Siemens, Allen-Bradley, Delta, Mitsubishi, and Omron controllers to ERP, MES, Tally Prime, billing software, PostgreSQL/SQL databases, and cloud web dashboards using OPC UA, Modbus TCP/RTU, S7comm, and Edge Store-and-Forward buffering.",
+    keyTakeaways: [
+      "Works across ERP, MES, Tally Prime, GST billing, SQL/PostgreSQL databases & Flutter/Web dashboards.",
+      "Supports OPC UA, Modbus TCP/RTU, Siemens S7, Rockwell EtherNet/IP, and MQTT Sparkplug B.",
+      "Local Store-and-Forward SQLite caching guarantees zero lost production counts during network cuts.",
+      "100% source code ownership eliminates costly annual Kepware and SCADA tag licenses."
+    ]
+  },
+  {
     id: "custom-software-vs-saas-roi-guide",
     slug: "custom-software-vs-saas-roi-guide",
     permalink: "./custom-software-vs-saas-roi-guide.html",
