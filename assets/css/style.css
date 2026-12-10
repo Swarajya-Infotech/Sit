@@ -1267,19 +1267,9 @@ body.light-mode .in-article-cta {
 /* =========================================================
  * Swarajya Infotech - Unified Keyframe Animations & Utilities
  * ========================================================= */
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-@keyframes pulseGlow {
-  0%, 100% {
-    box-shadow: 0 0 25px rgba(37, 99, 235, 0.25), 0 0 50px rgba(6, 182, 212, 0.15);
-  }
-  50% {
-    box-shadow: 0 0 40px rgba(37, 99, 235, 0.45), 0 0 75px rgba(99, 102, 241, 0.35);
-  }
+/* Compositor-safe static & transform-only effects */
+.glow-effect {
+  box-shadow: 0 0 32px rgba(37, 99, 235, 0.32), 0 0 64px rgba(6, 182, 212, 0.18);
 }
 
 @keyframes floatElement {
@@ -1299,24 +1289,19 @@ body.light-mode .in-article-cta {
 
 .animated-bg-mesh {
   background: linear-gradient(-45deg, #0f172a, #1e1b4b, #0f2b48, #041d38);
-  background-size: 400% 400%;
-  animation: gradientShift 15s ease infinite;
+  background-size: 100% 100%;
 }
 
 [data-theme="light"] .animated-bg-mesh,
 body.light-mode .animated-bg-mesh {
   background: linear-gradient(-45deg, #f8fafc, #eff6ff, #f0fdf4, #e0f2fe);
-  background-size: 400% 400%;
-  animation: gradientShift 15s ease infinite;
+  background-size: 100% 100%;
 }
 
 .floating-anim {
   animation: floatElement 6s ease-in-out infinite;
 }
 
-.glow-effect {
-  animation: pulseGlow 4s ease-in-out infinite;
-}
 
 .typed-cursor {
   font-weight: 300;
