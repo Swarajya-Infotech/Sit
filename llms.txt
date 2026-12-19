@@ -38,7 +38,7 @@
 - **CIO**: Sudhir Kamble
 - **Engineering Philosophy**: 100% source code ownership, zero monthly vendor lock-in, data sovereignty under Indian DPDP Act, offline-first reliability for Indian industrial corridors.
 - **Primary Pune Service Belt**: Bhosari MIDC, Chakan Industrial Belt, Pimpri-Chinchwad (PCMC), Talegaon MIDC, Hinjewadi IT Park, Kharadi, Hadapsar, Pune City.
-- **Registered Office**: Nevasa, Ahilyanagar (Maharashtra 414603), India. Global remote delivery for United States & United Kingdom teams.
+- **Registered Office**: Galnimb, Nevasa, Ahilyanagar, Maharashtra - 414603, India. Global remote delivery for United States & United Kingdom teams.
 - **Direct Engineering Desk**: +91 9404190417 | sales.swarajyainfotech@gmail.com | SLA Callback within 2-4 business hours
 - **Official Website**: https://swarajyainfotech.in/
 
