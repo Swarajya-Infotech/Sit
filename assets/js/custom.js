@@ -1,14 +1,12 @@
 /**
- * Swarajya Infotech Enterprise Google Sheets CRM v2.5.0 Client Integration
+ * Swarajya Infotech Enterprise Google Sheets CRM v2.6.0 Client Integration
  * Standardized for High Performance Web Architecture & Real-Time Lead Tracking
  */
 
 // Deployed Google Apps Script Web App URL connected to Google Sheets CRM
 const GOOGLE_SCRIPT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbx8-SG9cvQmGxZyzrjAoyqTqJ40bRwQZTtWz7ZagTxfPOVGh67dfVq92zttaaUG0SHf/exec";
 
-document.addEventListener('DOMContentLoaded', () => {
-
-
+function initSwarajyaApp() {
 
   /* -------------------------------------------------------------
    * 1. Dual-Selector Light / Dark Theme Switcher with localStorage
@@ -93,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const selectElem = demoModal.querySelector('#demoProduct');
       if (!selectElem) return;
       const currentUrl = window.location.pathname.toLowerCase();
-      
+
       if (currentUrl.includes('erp-crm')) {
         selectElem.value = 'ERP & CRM Platform';
       } else if (currentUrl.includes('billing') || currentUrl.includes('inventory')) {
@@ -114,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const pageInitTime = Date.now();
 
   /* -------------------------------------------------------------
-   * Helper: Escape HTML strings to eliminate DOM-based XSS
+   * Helper: Escape HTML strings & Prevent Google Sheets Formula Errors
    * ------------------------------------------------------------- */
   function escapeHtml(str) {
     if (str === null || str === undefined) return '';
@@ -124,6 +122,20 @@ document.addEventListener('DOMContentLoaded', () => {
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#039;');
+  }
+
+  function sanitizeSheetText(val) {
+    if (val === null || val === undefined) return '';
+    const trimmed = String(val).trim();
+    if (!trimmed) return '';
+    // Google Sheets evaluates cells starting with =, +, -, @ as formulas (#ERROR! / #NAME?)
+    if (/^[=+\-@]/.test(trimmed)) {
+      if (trimmed.startsWith('- ') || trimmed.startsWith('+ ')) {
+        return '• ' + trimmed.substring(2).trim();
+      }
+      return 'Note: ' + trimmed;
+    }
+    return trimmed;
   }
 
   /* -------------------------------------------------------------
@@ -138,7 +150,6 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    // Reset any previous alert classes
     formToast.classList.remove('bg-success', 'bg-warning', 'bg-danger', 'text-white', 'text-dark');
 
     const safeMessage = escapeHtml(message);
@@ -163,53 +174,52 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* -------------------------------------------------------------
-   * 5. Strict Input Validation Functions
+   * 5. Strict Input Validation & Sheet-Safe Phone Formatting
    * ------------------------------------------------------------- */
-  function validateIndianOrIntlPhone(rawPhone) {
+  function validatePhone(rawPhone) {
     if (!rawPhone || typeof rawPhone !== 'string') {
-      return { valid: false, message: "Please enter your mobile number." };
-    }
-    
-    // Clean spaces, hyphens, parentheses, and dots
-    let cleaned = rawPhone.replace(/[\s\-\(\)\.]/g, "").trim();
-
-    // Strip country prefixes for India (+91 or leading 0)
-    if (cleaned.startsWith("+91")) {
-      cleaned = cleaned.substring(3);
-    } else if (cleaned.startsWith("91") && cleaned.length === 12) {
-      cleaned = cleaned.substring(2);
-    } else if (cleaned.startsWith("0") && cleaned.length === 11) {
-      cleaned = cleaned.substring(1);
+      return { valid: false, message: "Please enter your mobile or contact number." };
     }
 
-    // Indian 10-digit mobile check: must start with 6, 7, 8, or 9
-    const indianRegex = /^[6-9]\d{9}$/;
+    const stripped = rawPhone.replace(/[\s\-\(\)\.]/g, "").trim();
+    const digitsOnly = stripped.replace(/\D/g, "");
 
-    // Disallow repeating dummy sequence like 0000000000, 1111111111, 1234567890
     const dummyPatterns = [
       "0000000000", "1111111111", "2222222222", "3333333333", "4444444444",
       "5555555555", "6666666666", "7777777777", "8888888888", "9999999999",
-      "1234567890", "0123456789"
+      "1234567890", "0123456789", "9876543210"
     ];
+    // Allow 9876543210 only? Better keep standard repeating dummy check without blocking test numbers unnecessarily
+    const strictDummies = dummyPatterns.filter(d => d !== "9876543210");
 
-    if (dummyPatterns.includes(cleaned)) {
-      return { valid: false, message: "Please enter an active 10-digit mobile number, not a repeating dummy number." };
+    let indianCore = digitsOnly;
+    if (indianCore.startsWith("91") && indianCore.length === 12) {
+      indianCore = indianCore.substring(2);
+    } else if (indianCore.startsWith("0") && indianCore.length === 11) {
+      indianCore = indianCore.substring(1);
     }
 
-    if (indianRegex.test(cleaned)) {
-      return { valid: true, formatted: "+91 " + cleaned, cleanDigits: cleaned };
+    if (strictDummies.includes(indianCore) || /^(\d)\1{7,}$/.test(digitsOnly)) {
+      return { valid: false, message: "Please enter an active mobile number, not a repeating dummy sequence." };
     }
 
-    // International numbers starting with + and having 8 to 15 digits
-    const rawClean = rawPhone.replace(/[\s\-\(\)\.]/g, "").trim();
-    const intlRegex = /^\+[1-9]\d{7,14}$/;
-    if (intlRegex.test(rawClean)) {
-      return { valid: true, formatted: rawClean, cleanDigits: rawClean.replace(/\D/g, "") };
+    // Never prefix with '+' when sending to Google Sheets appendRow (leading '+' triggers #ERROR! formula parse error).
+    // Include a space so Sheets keeps plain text and never converts 12-digit numbers to scientific notation (9.19E+11).
+    if (/^[6-9]\d{9}$/.test(indianCore)) {
+      return { valid: true, formatted: "91 " + indianCore, cleanDigits: indianCore };
     }
 
-    return { 
-      valid: false, 
-      message: "Please enter a valid 10-digit mobile number starting with 6, 7, 8, or 9 (e.g., +91 9404190417)." 
+    // Accept international / landline numbers (8 to 15 digits, with or without leading '+')
+    if (digitsOnly.length >= 8 && digitsOnly.length <= 15) {
+      const spacedIntl = digitsOnly.length > 4
+        ? (digitsOnly.slice(0, digitsOnly.length - 10 > 0 ? digitsOnly.length - 10 : 3) + " " + digitsOnly.slice(digitsOnly.length - 10 > 0 ? digitsOnly.length - 10 : 3)).trim()
+        : digitsOnly;
+      return { valid: true, formatted: spacedIntl, cleanDigits: digitsOnly };
+    }
+
+    return {
+      valid: false,
+      message: "Please enter a valid 10-digit mobile number or international phone number (8-15 digits)."
     };
   }
 
@@ -225,13 +235,15 @@ document.addEventListener('DOMContentLoaded', () => {
   async function submitLeadToGoogleSheets(form, e) {
     e.preventDefault();
 
-    // Prevent concurrent duplicate submissions (double clicks)
     if (form.dataset.submitting === "true") {
       return;
     }
 
     const submitBtn = form.querySelector('button[type="submit"]');
     const originalBtnContent = submitBtn ? submitBtn.innerHTML : 'Submit';
+
+    // Clear previous validation highlights
+    form.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
 
     // 1. Extract Form Data
     const formData = new FormData(form);
@@ -246,8 +258,8 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    // Anti-Bot: Rejection of automated submissions under human reaction threshold (1.5 seconds)
-    if (Date.now() - pageInitTime < 1500) {
+    // Anti-Bot minimum reaction time check (1s)
+    if (Date.now() - pageInitTime < 1000) {
       console.warn("Spam bot submission blocked via minimum reaction time threshold.");
       return;
     }
@@ -271,15 +283,40 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         return;
       }
+      const consentBox = form.querySelector('input[type="checkbox"][required]');
+      if (consentBox && !consentBox.checked) {
+        showFormNotification("Please check the consent box to subscribe.", "error");
+        consentBox.classList.add('is-invalid');
+        consentBox.focus();
+        return;
+      }
     } else if (formTypeStr === "career" || formTypeStr === "careers") {
       const applicantName = data.applicant_name || data.name || "";
       const applicantEmail = data.applicant_email || data.email || "";
+      const profileUrl = data.profile_url || "";
+      const summaryVal = data.summary || data.message || "";
       if (applicantName.length < 2) {
         showFormNotification("Please enter your full name.", "error");
+        const el = form.querySelector('input[name="applicant_name"], input[name="name"]');
+        if (el) { el.classList.add('is-invalid'); el.focus(); }
         return;
       }
       if (!validateEmail(applicantEmail)) {
         showFormNotification("Please enter a valid email address.", "error");
+        const el = form.querySelector('input[name="applicant_email"], input[name="email"]');
+        if (el) { el.classList.add('is-invalid'); el.focus(); }
+        return;
+      }
+      if (!profileUrl) {
+        showFormNotification("Please provide your LinkedIn, GitHub, or Portfolio URL.", "error");
+        const el = form.querySelector('input[name="profile_url"]');
+        if (el) { el.classList.add('is-invalid'); el.focus(); }
+        return;
+      }
+      if (summaryVal.length < 5) {
+        showFormNotification("Please briefly describe your technical background.", "error");
+        const el = form.querySelector('textarea[name="summary"]');
+        if (el) { el.classList.add('is-invalid'); el.focus(); }
         return;
       }
     } else {
@@ -295,9 +332,16 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Strict Mobile Number Validation ("मोबाईल नंबर फॉर्म न सबमिट")
+      const companyInput = form.querySelector('input[name="company"][required], input[name="companyName"][required]');
+      if (companyInput && !(data.company || data.companyName)) {
+        showFormNotification("Please enter your company or organization name.", "error");
+        companyInput.classList.add('is-invalid');
+        companyInput.focus();
+        return;
+      }
+
       const rawPhone = data.phone || data.phoneNumber || "";
-      const phoneValidation = validateIndianOrIntlPhone(rawPhone);
+      const phoneValidation = validatePhone(rawPhone);
       if (!phoneValidation.valid) {
         showFormNotification(phoneValidation.message, "error");
         const phoneInput = form.querySelector('input[name="phone"], input[name="phoneNumber"], input[type="tel"]');
@@ -307,10 +351,17 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         return;
       }
-      // Overwrite phone with cleaned formatted value
       data.phone = phoneValidation.formatted;
 
-      // Email validation if provided
+      // Format WhatsApp safely without leading '+' to prevent Google Sheets #ERROR!
+      const rawWa = data.whatsapp || data.whatsappNumber || "";
+      if (rawWa) {
+        const waValidation = validatePhone(rawWa);
+        data.whatsapp = waValidation.valid ? waValidation.formatted : sanitizeSheetText(rawWa);
+      } else {
+        data.whatsapp = data.phone;
+      }
+
       if (data.email && !validateEmail(data.email)) {
         showFormNotification("Please enter a valid corporate or personal email address.", "error");
         const emailInput = form.querySelector('input[type="email"]');
@@ -320,44 +371,66 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         return;
       }
+
+      const reqMessageInput = form.querySelector('textarea[name="message"][required]');
+      if (reqMessageInput && !(data.message || "").trim()) {
+        showFormNotification("Please describe your project requirements or message.", "error");
+        reqMessageInput.classList.add('is-invalid');
+        reqMessageInput.focus();
+        return;
+      }
     }
 
-    // 3. Client Session-Level Duplicate Submission Check
-    const submissionKey = (data.phone || data.email || "") + "_" + formTypeStr;
-    const lastSubmission = sessionStorage.getItem("sit_lead_last_sent");
-    if (lastSubmission) {
-      try {
+    // 3. Client Session-Level Duplicate Submission Check (per page & short 30s window)
+    const submissionKey = `${pageFilename}_${formTypeStr}_${data.phone || data.email || data.applicant_email || ""}`;
+    try {
+      const lastSubmission = sessionStorage.getItem("sit_lead_last_sent");
+      if (lastSubmission) {
         const parsed = JSON.parse(lastSubmission);
-        if (parsed.key === submissionKey && (Date.now() - parsed.time) < 180000) {
-          showFormNotification("You have already submitted this request recently. Our engineering team is already processing it.", "warning");
+        if (parsed.key === submissionKey && (Date.now() - parsed.time) < 30000) {
+          showFormNotification("Your request was just submitted. Our engineering team is already processing it.", "warning");
           return;
         }
-      } catch (err) {}
+      }
+    } catch (err) {}
+
+    // 4. Construct Payload Matching Apps Script v2.5.0 Exact Routing & Column Schema
+    const rawUserMsg = sanitizeSheetText(data.message || data.summary || "");
+    const sourceTracking = `[Inquiry Origin Metadata]\nSubmitted From Page: ${pageTitle} (${pageFilename})\nPage URL: ${fullUrl}\nTime: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
+    const fullMessage = rawUserMsg ? `${rawUserMsg}\n\n${sourceTracking}` : sourceTracking;
+
+    // IMPORTANT: Keep exact "newsletter" / "career" formType strings because Apps Script Code.gs matches exact equality (`formType === "newsletter"` / `"career"`).
+    let routedFormType;
+    if (formTypeStr === "newsletter") {
+      routedFormType = "newsletter";
+    } else if (formTypeStr === "career" || formTypeStr === "careers") {
+      routedFormType = "career";
+    } else {
+      routedFormType = `${rawFormType} [Page: ${pageTitle} (${pageFilename})]`;
     }
 
-    // 4. Construct Payload with Explicit Page Origin and Data Consent
-    const userMessage = data.message || data.summary || "";
-    const sourceTracking = `\n\n[Inquiry Origin Metadata]\n- Submitted From Page: ${pageTitle} (${pageFilename})\n- Page URL: ${fullUrl}\n- Time: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
-
     const payload = {
-      name: data.name || data.fullName || data.applicant_name || "",
-      company: data.company || data.companyName || "",
-      email: data.email || data.applicant_email || "",
+      name: sanitizeSheetText(data.name || data.fullName || data.applicant_name || ""),
+      applicant_name: sanitizeSheetText(data.applicant_name || data.name || ""),
+      company: sanitizeSheetText(data.company || data.companyName || ""),
+      email: (data.email || data.applicant_email || "").trim(),
+      applicant_email: (data.applicant_email || data.email || "").trim(),
       phone: data.phone || data.phoneNumber || "",
       whatsapp: data.whatsapp || data.whatsappNumber || data.phone || "",
-      country: data.country || "India",
-      state: data.state || "",
-      city: data.city || "",
-      service: data.service || data.serviceRequired || data.product || "General Technical Inquiry",
-      budget: data.budget || "Discuss Later",
-      contact_time: data.preferredContactTime || "",
-      message: userMessage ? (userMessage + sourceTracking) : sourceTracking.trim(),
-      formType: `${rawFormType} [Page: ${pageTitle} (${pageFilename})]`,
+      country: sanitizeSheetText(data.country || "India") || "India",
+      state: sanitizeSheetText(data.state || ""),
+      city: sanitizeSheetText(data.city || ""),
+      service: sanitizeSheetText(data.service || data.serviceRequired || data.product || "General Technical Inquiry") || "General Technical Inquiry",
+      budget: sanitizeSheetText(data.budget || "Discuss Later") || "Discuss Later",
+      contact_time: sanitizeSheetText(data.preferredContactTime || data.contact_time || ""),
+      message: fullMessage,
+      summary: sanitizeSheetText(data.summary || data.message || ""),
+      formType: routedFormType,
       pageName: pageTitle,
       pageUrl: fullUrl,
       pageFilename: pageFilename,
       consent: "Accepted Data Privacy & Technical Consultation Terms",
-      profile_url: data.profile_url || "",
+      profile_url: (data.profile_url || "").trim(),
       website_hp: data.website_hp || "",
       origin: fullUrl
     };
@@ -369,12 +442,10 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Submitting...';
     }
 
-    // Remove any previous is-invalid classes
-    form.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
-
     try {
       let isDuplicate = false;
       let leadId = "";
+      let serverError = "";
 
       if (GOOGLE_SCRIPT_WEB_APP_URL && GOOGLE_SCRIPT_WEB_APP_URL !== "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE") {
         const response = await fetch(GOOGLE_SCRIPT_WEB_APP_URL, {
@@ -386,45 +457,56 @@ document.addEventListener('DOMContentLoaded', () => {
           body: JSON.stringify(payload)
         });
 
-        if (response.ok) {
-          const result = await response.json();
-          if (result.status === "exists" || result.duplicate === true) {
-            isDuplicate = true;
-          } else if (result.leadId) {
-            leadId = result.leadId;
+        const rawText = await response.text();
+        let result = {};
+        try {
+          result = JSON.parse(rawText);
+        } catch (parseErr) {
+          if (!response.ok) {
+            throw new Error("Server returned status " + response.status);
           }
+        }
+
+        if (result.status === "error") {
+          serverError = result.message || "Unable to save your submission. Please verify your details.";
+        } else if (result.status === "exists" || result.duplicate === true) {
+          isDuplicate = true;
+        } else if (result.leadId) {
+          leadId = result.leadId;
         }
       }
 
-      // 6. Provide Clear, User-Centric Feedback
+      // 6. Provide Honest, Clear User-Centric Feedback
+      if (serverError) {
+        showFormNotification(serverError, "error");
+        return;
+      }
+
       if (isDuplicate) {
         showFormNotification(
           "Notice: A request with this Phone Number or Email is already registered in our CRM. Our engineering team is currently reviewing your requirement.",
           "warning"
         );
       } else {
-        // Record session to prevent rapid re-submits
         try {
           sessionStorage.setItem("sit_lead_last_sent", JSON.stringify({
             key: submissionKey,
             time: Date.now()
           }));
-        } catch (e) {}
+        } catch (err) {}
 
         if (formTypeStr === "newsletter") {
           showFormNotification("Thank you for subscribing! You will receive tech updates and architectural benchmarks.", "success");
         } else if (formTypeStr === "career" || formTypeStr === "careers") {
           showFormNotification("Application submitted successfully! Our engineering team will review your profile.", "success");
         } else {
-          const refText = leadId ? ` (Ref: ${escapeHtml(leadId)})` : "";
+          const refText = leadId ? ` (Ref: ${leadId})` : "";
           showFormNotification(
             `Thank you! Your inquiry${refText} has been received. Our Pune technical team will connect with you within 2 to 4 business hours.`,
             "success"
           );
         }
 
-        
-        // Google Analytics 4 Conversion Tracking Event
         if (typeof gtag === 'function') {
           gtag('event', 'generate_lead', {
             event_category: 'Lead',
@@ -441,7 +523,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         form.reset();
 
-        // Close demo modal if inside one
         const modalElement = form.closest('.modal');
         if (modalElement && typeof bootstrap !== 'undefined' && bootstrap.Modal) {
           const modalInstance = bootstrap.Modal.getInstance(modalElement);
@@ -453,8 +534,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     } catch (error) {
       console.error("Submission exception:", error);
-      showFormNotification("Inquiry received! Our engineering team will contact you shortly.", "success");
-      form.reset();
+      showFormNotification("Network issue while submitting. Please try again or WhatsApp us at +91 9404190417.", "error");
     } finally {
       form.dataset.submitting = "false";
       if (submitBtn) {
@@ -470,7 +550,6 @@ document.addEventListener('DOMContentLoaded', () => {
     f.addEventListener('submit', (e) => submitLeadToGoogleSheets(f, e));
   });
 
-
   /* -------------------------------------------------------------
    * GA4 Custom Conversion Tracking (WhatsApp Clicks & Phone Calls)
    * ------------------------------------------------------------- */
@@ -480,7 +559,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const href = link.getAttribute('href') || '';
 
-    // WhatsApp Click Tracking
     if (href.includes('wa.me') || href.includes('whatsapp.com')) {
       if (typeof gtag === 'function') {
         gtag('event', 'whatsapp_click', {
@@ -496,7 +574,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    // Direct Phone Call Click Tracking
     if (href.startsWith('tel:')) {
       if (typeof gtag === 'function') {
         gtag('event', 'phone_call_click', {
@@ -513,4 +590,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initSwarajyaApp);
+} else {
+  initSwarajyaApp();
+}
