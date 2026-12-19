@@ -71,12 +71,20 @@
     });
   }
 
+  function sortPostsByNewest(posts) {
+    return [...posts].sort((a, b) => {
+      const da = new Date(a.datePublished || a.publishDate || "2026-01-01").getTime();
+      const db = new Date(b.datePublished || b.publishDate || "2026-01-01").getTime();
+      return db - da;
+    });
+  }
+
   function renderBlogGrid() {
     const grid = document.getElementById("blogPostsGrid");
     const noResults = document.getElementById("noBlogsFound");
     if (!grid) return;
 
-    const allPosts = typeof getAllBlogPosts === "function" ? getAllBlogPosts() : [];
+    const allPosts = sortPostsByNewest(typeof getAllBlogPosts === "function" ? getAllBlogPosts() : []);
     let filtered = allPosts;
 
     if (currentCategory !== "All") {
@@ -87,7 +95,7 @@
       const q = currentSearchQuery.toLowerCase();
       filtered = filtered.filter(p => 
         (p.title && p.title.toLowerCase().includes(q)) ||
-        (p.shortDescription && p.shortDescription.toLowerCase().includes(q)) ||
+        ((p.shortDescription || p.excerpt) && (p.shortDescription || p.excerpt).toLowerCase().includes(q)) ||
         (p.category && p.category.toLowerCase().includes(q)) ||
         (p.tags && p.tags.some(t => t.toLowerCase().includes(q)))
       );
@@ -104,10 +112,10 @@
     grid.innerHTML = filtered.map(post => {
       const postLink = encodeURI(post.permalink || `./${post.slug}.html`);
       const postImg = encodeURI(post.featuredImage || "./assets/img/blog/website_development_cost_pune.jpg");
-      const postDesc = escapeHtml(post.shortDescription || "");
+      const postDesc = escapeHtml(post.shortDescription || post.excerpt || "");
       const postTitle = escapeHtml(post.title || "Technical Guide");
       const postCat = escapeHtml(post.category || "Engineering");
-      const postDate = escapeHtml(post.displayDate || "April 10, 2026");
+      const postDate = escapeHtml(post.displayDate || post.publishDateFormatted || "April 10, 2026");
       const readTime = escapeHtml(post.readTime || "8 min read");
       const authorName = escapeHtml(post.author ? post.author.name : "Prasad Nimbalkar");
       const authorRole = escapeHtml(post.author ? post.author.role : "Lead Software Engineer");

@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-K3STNBMZ');</script>
+  <!-- End Google Tag Manager -->
+  <!-- Google tag (gtag.js) - Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ESJFF3KD1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0ESJFF3KD1');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Security Headers & Browser Hardening -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:; img-src 'self' data: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://formsubmit.co https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self' https://www.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self' https://swarajyainfotech.in https://formsubmit.co;">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <title>WhatsApp ERP &amp; CRM Integration Guide | Automating Orders</title>
+  <meta name="description" content="WhatsApp ERP & CRM integration guide using Business Cloud API & Flows. Automate B2B dealer orders, GST invoice PDFs, live stock checks & payment reminders.">
+  <meta name="keywords" content="whatsapp erp integration, whatsapp flows erp crm integration, whatsapp business api erp, whatsapp invoice automation, conversational commerce webhook erp">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="Prasad Nimbalkar">
+  <link rel="canonical" href="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+
+  <link rel="alternate" hreflang="en-in" href="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+  <link rel="alternate" hreflang="en-us" href="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+  <link rel="alternate" hreflang="en-gb" href="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+  <link rel="alternate" hreflang="en" href="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html">
+  <meta property="og:title" content="WhatsApp ERP & CRM Integration: Automating Orders, Stock & Invoices">
+  <meta property="og:description" content="WhatsApp ERP & CRM integration guide using Business Cloud API & Flows. Automate B2B dealer orders, GST invoice PDFs, live stock checks & payment reminders.">
+  <meta property="og:image" content="https://swarajyainfotech.in/assets/img/blog/whatsapp_erp_crm_integration_guide.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Swarajya Infotech">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WhatsApp ERP & CRM Integration: Automating Orders, Stock & Invoices">
+  <meta name="twitter:description" content="WhatsApp ERP & CRM integration guide using Business Cloud API & Flows. Automate B2B dealer orders, GST invoice PDFs, live stock checks & payment reminders.">
+  <meta name="twitter:image" content="https://swarajyainfotech.in/assets/img/blog/whatsapp_erp_crm_integration_guide.jpg">
+
+  <link rel="icon" href="./Logo.png" type="image/png">
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="Site Summary">
+
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/css/bootstrap-icons.css">
+  <link rel="stylesheet" href="./assets/css/aos.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html#article",
+      "headline": "WhatsApp ERP & CRM Integration: Automating Orders, Stock & Invoices",
+      "name": "WhatsApp ERP &amp; CRM Integration Guide",
+      "description": "WhatsApp ERP & CRM integration guide using Business Cloud API & Flows. Automate B2B dealer orders, GST invoice PDFs, live stock checks & payment reminders.",
+      "datePublished": "2026-12-15T10:00:00+05:30",
+      "dateModified": "2026-12-15T10:00:00+05:30",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://swarajyainfotech.in/assets/img/blog/whatsapp_erp_crm_integration_guide.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Prasad Nimbalkar",
+        "jobTitle": "Founder & Full Stack .NET Developer",
+        "url": "https://swarajyainfotech.in/author-prasad-nimbalkar.html",
+        "sameAs": [
+          "https://www.linkedin.com/in/prasad-nimbalkar"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Swarajya Infotech",
+        "url": "https://swarajyainfotech.in/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://swarajyainfotech.in/Logo.png"
+        }
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "CTOs, Operations Directors, Finance Controllers, and Growing Enterprises"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".aeo-summary",
+          "h1"
+        ]
+      },
+      "keywords": [
+        "whatsapp erp integration",
+        "whatsapp flows erp crm integration",
+        "whatsapp business api erp",
+        "whatsapp invoice automation",
+        "conversational commerce webhook erp"
+      ],
+      "articleSection": "ERP, Billing & Inventory"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://swarajyainfotech.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://swarajyainfotech.in/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WhatsApp ERP &amp; CRM Integration Guide"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does custom WhatsApp ERP and CRM integration cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A custom webhook bridge connecting official WhatsApp Business API alerts (invoices, dispatch updates, payment reminders) and CRM lead capture typically runs one-time engineering fees with zero monthly per-agent SaaS markups, while you pay official Meta conversation charges directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will connecting WhatsApp to our ERP risk getting our business number banned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not when built on the official WhatsApp Cloud Business API using opt-in templates and interactive Flows. Number bans occur only when teams run unauthorized browser automation or send unsolicited cold bulk spam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can dealers check live inventory stock and place orders directly inside WhatsApp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Using interactive WhatsApp Flows backed by secure REST APIs, verified buyers browse approved SKUs, see real-time warehouse availability, and submit orders that write directly to your ERP approval queue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can WhatsApp Business API integrate with Tally or legacy desktop ERPs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A lightweight local sync agent bridges your on-premise desktop or Tally database with the cloud webhook server so invoices and outstanding payment reminders go out automatically within seconds of billing."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-dark text-white font-sans">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3STNBMZ"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Sticky Header -->
+  <header class="header-swarajya">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="header-brand-wrapper">
+        <a href="/" class="navbar-brand-swarajya d-flex align-items-center text-decoration-none" aria-label="SWARAJYA INFOTECH Homepage">
+          <img width="110" height="110" fetchpriority="high" decoding="async" src="./assets/img/logo-110.webp" srcset="./assets/img/logo-110.webp 1x, ./assets/img/logo-220.webp 2x" alt="SWARAJYA INFOTECH Logo" class="brand-logo">
+          <div class="brand-text d-flex flex-column justify-content-center">
+            <span class="brand-title fw-bold text-white lh-1">SWARAJYA INFOTECH</span>
+            <span class="brand-tagline text-info lh-1 mt-1">Innovate &bull; Automate &bull; Elevate</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="navmenu d-none d-lg-block" aria-label="Main Navigation">
+        <ul class="d-flex align-items-center gap-2 list-unstyled m-0">
+          <li><a href="/" class="nav-link-swarajya">Home</a></li>
+          <li><a href="./about.html" class="nav-link-swarajya">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link-swarajya dropdown-toggle" href="./services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Services <i class="bi bi-chevron-down ms-1 fs-8"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="./services.html"><i class="bi bi-grid-fill text-info me-2"></i>All Services Overview</a></li>
+              <li><hr class="dropdown-divider border-secondary opacity-25 my-1"></li>
+              <li><a class="dropdown-item" href="./custom-software-development.html"><i class="bi bi-code-slash text-info me-2"></i>Custom Software Development</a></li>
+              <li><a class="dropdown-item" href="./custom-software-development-services.html"><i class="bi bi-file-earmark-code text-info me-2"></i>Custom Software Guide</a></li>
+              <li><a class="dropdown-item" href="./web-application-development.html"><i class="bi bi-globe2 text-info me-2"></i>Web Applications</a></li>
+              <li><a class="dropdown-item" href="./mobile-app-development.html"><i class="bi bi-phone-fill text-info me-2"></i>Mobile App Development</a></li>
+              <li><a class="dropdown-item" href="./erp-crm-solutions.html"><i class="bi bi-gear-wide-connected text-info me-2"></i>ERP &amp; CRM Solutions</a></li>
+              <li><a class="dropdown-item" href="./billing-inventory-software.html"><i class="bi bi-receipt text-info me-2"></i>Billing &amp; Inventory Software</a></li>
+              <li><a class="dropdown-item" href="./automation-integration.html"><i class="bi bi-cpu-fill text-info me-2"></i>Automation &amp; API Integration</a></li>
+            </ul>
+          </li>
+          <li><a href="./products.html" class="nav-link-swarajya">Products</a></li>
+          <li><a href="./portfolio.html" class="nav-link-swarajya">Portfolio</a></li>
+          <li><a href="./blog.html" class="nav-link-swarajya active">Blog</a></li>
+          <li><a href="./contact.html" class="nav-link-swarajya">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions-wrapper gap-3">
+        <button type="button" class="btn btn-swarajya-primary d-none d-sm-inline-flex" data-bs-toggle="modal" data-bs-target="#demoModal" aria-label="Book Demo Modal">
+          <i class="bi bi-calendar-check-fill me-1"></i> Book Demo
+        </button>
+        <button class="btn d-lg-none text-white fs-3 border-0 bg-transparent" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Open Mobile Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="mobileMenu" aria-label="Mobile Navigation Drawer">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <div class="d-flex flex-column">
+        <img width="40" height="40" fetchpriority="high" decoding="async" src="./assets/img/logo-110.webp" alt="SWARAJYA INFOTECH Logo" class="brand-logo mb-1" style="max-height: 40px; width: auto; object-fit: contain;">
+        <span class="text-white fw-bold lh-1" style="font-size: 16px;">SWARAJYA INFOTECH</span>
+      </div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close Mobile Navigation Menu"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="list-unstyled">
+        <li class="mb-3"><a href="/" class="text-white text-decoration-none fs-5 fw-semibold">Home</a></li>
+        <li class="mb-3"><a href="./about.html" class="text-white text-decoration-none fs-5 fw-semibold">About</a></li>
+        <li class="mb-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <a href="./services.html" class="text-white text-decoration-none fs-5 fw-semibold">Services</a>
+            <button class="btn btn-sm text-info p-0" type="button" data-bs-toggle="collapse" data-bs-target="#mobileServicesNav" aria-expanded="true" aria-label="Toggle Services Menu">
+              <i class="bi bi-chevron-down fs-6"></i>
+            </button>
+          </div>
+          <div class="collapse show ps-3 mt-2" id="mobileServicesNav">
+            <ul class="list-unstyled border-start border-info border-2 ps-2 fs-7">
+              <li class="mb-2"><a href="./services.html" class="text-info text-decoration-none">All Services Overview</a></li>
+              <li class="mb-2"><a href="./custom-software-development.html" class="text-white text-decoration-none">Custom Software</a></li>
+              <li class="mb-2"><a href="./custom-software-development-services.html" class="text-white text-decoration-none">Custom Software Guide</a></li>
+              <li class="mb-2"><a href="./web-application-development.html" class="text-white text-decoration-none">Web Applications</a></li>
+              <li class="mb-2"><a href="./mobile-app-development.html" class="text-white text-decoration-none">Mobile Apps</a></li>
+              <li class="mb-2"><a href="./erp-crm-solutions.html" class="text-white text-decoration-none">ERP &amp; CRM</a></li>
+              <li class="mb-2"><a href="./billing-inventory-software.html" class="text-white text-decoration-none">Billing &amp; Inventory</a></li>
+              <li class="mb-2"><a href="./automation-integration.html" class="text-white text-decoration-none">Automation &amp; API</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="mb-3"><a href="./products.html" class="text-white text-decoration-none fs-5 fw-semibold">Products</a></li>
+        <li class="mb-3"><a href="./portfolio.html" class="text-white text-decoration-none fs-5 fw-semibold">Portfolio</a></li>
+        <li class="mb-3"><a href="./blog.html" class="text-white text-decoration-none fs-5 fw-semibold">Blog</a></li>
+        <li class="mb-3"><a href="./contact.html" class="text-white text-decoration-none fs-5 fw-semibold">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="container mt-3">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb py-2 px-3 rounded-pill bg-surface-dark border border-secondary border-opacity-25 fs-7">
+        <li class="breadcrumb-item"><a href="./index.html" class="text-cyan text-decoration-none"><i class="bi bi-house-door me-1"></i>Home</a></li>
+        <li class="breadcrumb-item"><a href="./blog.html" class="text-cyan text-decoration-none">Blog</a></li>
+        <li class="breadcrumb-item active text-muted" aria-current="page">WhatsApp ERP &amp; CRM Integration Guide</li>
+      </ol>
+    </nav>
+  </div>
+
+  <!-- Article Hero -->
+  <article class="article-container py-4">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 col-xl-9">
+
+          <div class="mb-3">
+            <span class="badge bg-info text-dark fw-bold px-3 py-2 rounded-pill text-uppercase tracking-wider fs-8">
+              ERP, Billing &amp; Inventory
+            </span>
+          </div>
+
+          <h1 class="display-5 fw-bold text-white mb-3 lh-sm">
+            WhatsApp ERP &amp; CRM Integration: Automating Orders, Invoices &amp; Live Stock
+          </h1>
+
+          <p class="lead text-light-secondary mb-4 fs-5">
+            How growing distributors, manufacturers, and B2B teams replace manual WhatsApp screenshot forwarding with verified WhatsApp Flows, instant PDF GST billing alerts, and duplicate-safe ERP webhooks.
+          </p>
+
+          <div class="d-flex flex-wrap align-items-center justify-content-between py-3 border-top border-bottom border-secondary border-opacity-25 mb-4 gap-3 text-muted fs-7">
+            <div class="d-flex align-items-center gap-3">
+              <a href="./author-prasad-nimbalkar.html">
+                <img src="./assets/img/team/prasad_nimbalkar.jpg" alt="Prasad Nimbalkar" class="rounded-circle border border-info" width="46" height="46" style="object-fit: cover;">
+              </a>
+              <div>
+                <a href="./author-prasad-nimbalkar.html" class="text-white fw-bold text-decoration-none d-block">Prasad Nimbalkar</a>
+                <span class="text-cyan fs-8">Founder &amp; Full Stack .NET Developer &bull; Swarajya Infotech</span>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <span><i class="bi bi-calendar3 me-1 text-primary"></i>December 15, 2026</span>
+              <span>&bull;</span>
+              <span><i class="bi bi-clock me-1 text-info"></i>7 min read</span>
+            </div>
+          </div>
+
+          <!-- Featured Banner Graphic -->
+          <div class="mb-5 rounded-4 overflow-hidden shadow-lg border border-secondary border-opacity-25">
+            <img src="./assets/img/blog/whatsapp_erp_crm_integration_guide.jpg" alt="Indian warehouse dispatch manager and software engineer reviewing live automated WhatsApp order alerts and invoice status on mobile and tablet" width="1200" height="630" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
+          </div>
+
+          <!-- Quick Answer Box (AEO / GEO Direct Answer) -->
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info aeo-summary">
+            <div class="d-flex align-items-center mb-2">
+              <i class="bi bi-lightning-charge-fill text-info fs-5 me-2"></i>
+              <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Key Takeaways</h2>
+            </div>
+            <p class="text-light fs-7 mb-3">
+              Official WhatsApp ERP integration connects Cloud API webhooks and WhatsApp Flows directly to inventory, billing, and CRM databases—automating dealer orders, GST invoice PDFs, and payment reminders safely.
+            </p>
+            <div class="row g-2">
+              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Eliminate manual order re-typing errors from customer chat screenshots and voice notes.</span></div></div>
+<div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Deliver signed GST invoice PDFs, dispatch alerts, and payment reminders automatically on billing.</span></div></div>
+<div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Use interactive WhatsApp Flows for live stock lookups instead of brittle keyword bots.</span></div></div>
+<div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Verify HMAC webhook signatures and idempotency keys to stop duplicate Sales Orders.</span></div></div>
+            </div>
+          </div>
+
+          <!-- Table of Contents -->
+          <div class="p-4 rounded-4 mb-5 bg-surface-dark border border-secondary border-opacity-25">
+            <h2 class="h5 fw-bold text-white mb-3"><i class="bi bi-list-nested text-info me-2"></i>Table of Contents</h2>
+            <div class="row g-2 fs-7">
+              <div class="col-md-6">
+                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                  <li><a href="#manual-whatsapp-chaos" class="text-light-secondary text-decoration-none hover-cyan">1. Why Manual WhatsApp Ordering Breaks</a></li>
+<li><a href="#flows-vs-templates" class="text-light-secondary text-decoration-none hover-cyan">2. WhatsApp Flows vs Chatbots vs Webhooks</a></li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                  <li><a href="#five-automation-workflows" class="text-light-secondary text-decoration-none hover-cyan">3. Five High-ROI Workflows to Automate</a></li>
+<li><a href="#reliability-architecture" class="text-light-secondary text-decoration-none hover-cyan">4. Duplicate-Free ERP Sync Architecture</a></li>
+<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">5. Frequently Asked Questions</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Article Content -->
+          <div class="article-content fs-6 lh-lg text-light">
+
+            
+            <section id="manual-whatsapp-chaos" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                1. Why Forwarding Order Screenshots on WhatsApp Breaks Scaling Teams
+              </h2>
+              <p>Walk into any busy wholesale distributor or B2B manufacturing office around 5:00 PM. You will spot the exact same bottleneck: three dispatch clerks staring at personal WhatsApp Web tabs, scrolling past voice notes and blurry photo slips to re-type orders into billing software.</p>
+              <p>That manual copy-paste loop looks harmless at twenty orders a day. Once volume hits two hundred inquiries daily, missed quantities, wrong SKU grades, and unbilled sample dispatches quietly eat two to four percent of gross margin. Worse, when a sales executive resigns, three years of dealer pricing negotiations walk out of the gate on their personal phone.</p>
+              <p>Proper <strong>WhatsApp ERP integration</strong> fixes this at the database layer. Every customer interaction flows directly over encrypted API webhooks into your backend inventory, order desk, and <a href="./erp-crm-solutions.html" class="text-cyan text-decoration-underline">custom CRM pipeline</a> with a full audit trail.</p>
+            </section>
+
+            <section id="flows-vs-templates" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                2. WhatsApp Flows vs Chatbots vs ERP Webhooks
+              </h2>
+              <p>Many agencies pitch basic broadcast tools that blast promotional flyers and leave incoming replies stranded in a shared inbox. Real operational teams need structured data entry inside WhatsApp rather than messy free-text guessing.</p>
+              <div class="table-responsive my-4">
+                <table class="table table-dark table-striped table-bordered border-secondary fs-7">
+                  <thead class="text-info">
+                    <tr>
+                      <th>Integration Pattern</th>
+                      <th>Best Operational Use Case</th>
+                      <th>ERP Accuracy &amp; Error Risk</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-bold">Transactional Webhook Alerts</td>
+                      <td>Instant GST invoice PDFs, dispatch LR copies, payment links, and low-stock notifications.</td>
+                      <td>100% deterministic; triggered directly by SQL commit events.</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-bold text-success">Interactive WhatsApp Flows</td>
+                      <td>Multi-screen dealer order forms, service ticket booking, and RMA return claims inside chat.</td>
+                      <td class="text-success fw-bold">Zero typos; validated SKUs, live stock check, and instant Order ID.</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-bold">Unstructured Keyword Bots</td>
+                      <td>Basic FAQ replies such as office hours or branch directions.</td>
+                      <td>High drop-off for complex B2B SKUs with size, grade, or tax rules.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Using interactive Flows inside the official Business API lets registered dealers pick product categories, view their tier-specific price list pulled straight from your ERP, confirm delivery addresses, and lock orders in under forty seconds.</p>
+            </section>
+
+            <!-- Mid-Article Action CTA -->
+            <div class="in-article-cta text-start">
+              <div class="row align-items-center g-3">
+                <div class="col-md-8">
+                  <h3 class="h5 fw-bold text-white mb-1">Need Live Order Booking &amp; PDF Dispatch Alerts on WhatsApp?</h3>
+                  <p class="fs-7 text-light-secondary mb-0">We connect official WhatsApp Business API webhooks directly to your custom ERP, Tally database, or SQL portal without per-seat subscription markup.</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                  <button type="button" class="btn btn-swarajya-primary btn-sm rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#demoModal">
+                    <i class="bi bi-lightning-charge me-1"></i>Book Workflow Demo
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <section id="five-automation-workflows" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                3. Five High-ROI Workflows Every Business Automates First
+              </h2>
+              <p>Instead of boiling the ocean on day one, start with the five touchpoints that currently burn employee hours every afternoon:</p>
+              <ul class="d-flex flex-column gap-2 text-light-secondary ps-3">
+                <li><strong class="text-white">One-Tap Invoice &amp; Dispatch PDF Delivery:</strong> The moment a warehouse clerk posts an invoice or scans a dispatch manifest, the ERP generates a signed PDF and delivers it with tracking details on WhatsApp.</li>
+                <li><strong class="text-white">Automated Payment Due Reminders:</strong> Scheduled cron workers query aged receivables (30, 45, or 60 days overdue) and dispatch itemized ledger statements with an instant UPI or payment link.</li>
+                <li><strong class="text-white">Real-Time Dealer Order Placement:</strong> Approved B2B buyers open an in-chat catalog, check warehouse stock availability, and create draft Sales Orders inside your <a href="./billing-inventory-software.html" class="text-cyan text-decoration-underline">inventory software</a> without calling the back office.</li>
+                <li><strong class="text-white">CRM Lead Routing Within 10 Seconds:</strong> When a prospect messages from an ad or website inquiry, the webhook logs the lead into CRM, assigns a territory representative, and blocks duplicate entries.</li>
+                <li><strong class="text-white">Service Ticket &amp; Warranty Tracking:</strong> Field engineers or customers submit machine serial numbers and site photos inside WhatsApp, creating numbered support tickets linked to customer history.</li>
+              </ul>
+            </section>
+
+            <section id="reliability-architecture" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                4. Engineering Safe, Duplicate-Free ERP Sync Behind the Scenes
+              </h2>
+              <p>Connecting messaging to financial or warehouse databases demands real backend discipline. Cloud webhooks frequently retry delivery during mobile network blips. If your endpoint inserts a fresh Sales Order on every HTTP POST without checking the unique <code>wamid</code> message identifier, a single customer tap can accidentally book two truckloads.</p>
+              <p>A production-grade <a href="./automation-integration.html" class="text-cyan text-decoration-underline">automation integration pipeline</a> prevents this with four non-negotiable guardrails:</p>
+              <ul class="d-flex flex-column gap-2 text-light-secondary ps-3">
+                <li><strong class="text-white">HMAC Signature Verification:</strong> Reject every incoming webhook whose cryptographic <code>X-Hub-Signature-256</code> header fails verification against your app secret.</li>
+                <li><strong class="text-white">Idempotency Keys in SQL:</strong> Store each inbound WhatsApp message ID in a unique-indexed queue table so retries immediately no-op after returning HTTP 200.</li>
+                <li><strong class="text-white">Rate-Limited Outbound Queues:</strong> Push bulk payment reminders through Redis or database worker queues rather than calling APIs inside web request threads.</li>
+                <li><strong class="text-white">Human Escalation State Machine:</strong> Pause automated prompts automatically whenever a live sales manager replies from the unified CRM web inbox.</li>
+              </ul>
+              <p>Most importantly, avoid unofficial browser-scraping WhatsApp plugins. Unofficial scripts routinely trigger sudden business number bans right during peak festival or month-end billing cycles. Building directly on the official Cloud API guarantees compliance, verified green-tick eligibility, and predictable per-conversation pricing straight from Meta with zero middleman markup.</p>
+            </section>
+
+
+            <!-- FAQ Section -->
+            <section id="faq-section" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-4 border-start border-4 border-info ps-3">
+                Frequently Asked Questions
+              </h2>
+              <div class="accordion accordion-flush" id="faqAccordion">
+                <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
+                  <h3 class="accordion-header" id="faqHeading1">
+                    <button class="accordion-button collapsed bg-transparent text-white fw-semibold fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                      How much does custom WhatsApp ERP and CRM integration cost?
+                    </button>
+                  </h3>
+                  <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
+                      A custom webhook bridge connecting official WhatsApp Business API alerts (invoices, dispatch updates, payment reminders) and CRM lead capture typically runs one-time engineering fees with zero monthly per-agent SaaS markups, while you pay official Meta conversation charges directly.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
+                  <h3 class="accordion-header" id="faqHeading2">
+                    <button class="accordion-button collapsed bg-transparent text-white fw-semibold fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                      Will connecting WhatsApp to our ERP risk getting our business number banned?
+                    </button>
+                  </h3>
+                  <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
+                      Not when built on the official WhatsApp Cloud Business API using opt-in templates and interactive Flows. Number bans occur only when teams run unauthorized browser automation or send unsolicited cold bulk spam.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
+                  <h3 class="accordion-header" id="faqHeading3">
+                    <button class="accordion-button collapsed bg-transparent text-white fw-semibold fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                      Can dealers check live inventory stock and place orders directly inside WhatsApp?
+                    </button>
+                  </h3>
+                  <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
+                      Yes. Using interactive WhatsApp Flows backed by secure REST APIs, verified buyers browse approved SKUs, see real-time warehouse availability, and submit orders that write directly to your ERP approval queue.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
+                  <h3 class="accordion-header" id="faqHeading4">
+                    <button class="accordion-button collapsed bg-transparent text-white fw-semibold fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                      Can WhatsApp Business API integrate with Tally or legacy desktop ERPs?
+                    </button>
+                  </h3>
+                  <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
+                      Yes. A lightweight local sync agent bridges your on-premise desktop or Tally database with the cloud webhook server so invoices and outstanding payment reminders go out automatically within seconds of billing.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Related Guides -->
+            <section class="mb-5">
+              <h3 class="h5 fw-bold text-white mb-3"><i class="bi bi-journals text-info me-2"></i>Related Engineering &amp; Software Guides</h3>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <a href="./erp-crm-solutions.html" class="text-decoration-none">
+                    <div class="glass-card p-3 rounded-3 border border-secondary border-opacity-25 h-100 hover-border-cyan">
+                      <span class="badge bg-info text-dark fs-8 mb-2">ERP & CRM Engineering</span>
+                      <h5 class="h6 fw-bold text-white mb-1">Custom ERP & CRM Development Solutions</h5>
+                      <p class="fs-8 text-muted mb-0">Read Engineering Guide &rarr;</p>
+                    </div>
+                  </a>
+                </div>
+                <div class="col-md-6">
+                  <a href="./automation-integration.html" class="text-decoration-none">
+                    <div class="glass-card p-3 rounded-3 border border-secondary border-opacity-25 h-100 hover-border-cyan">
+                      <span class="badge bg-cyan text-dark fs-8 mb-2">APIs & Workflows</span>
+                      <h5 class="h6 fw-bold text-white mb-1">Industrial & Business Process Automation</h5>
+                      <p class="fs-8 text-muted mb-0">Read Engineering Guide &rarr;</p>
+                    </div>
+                  </a>
+                </div>
+                <div class="col-md-6">
+                  <a href="./custom-crm-software-development-pune.html" class="text-decoration-none">
+                    <div class="glass-card p-3 rounded-3 border border-secondary border-opacity-25 h-100 hover-border-cyan">
+                      <span class="badge bg-primary text-dark fs-8 mb-2">CRM Pipeline</span>
+                      <h5 class="h6 fw-bold text-white mb-1">Custom CRM Lead Pipeline & Field Sales Guide</h5>
+                      <p class="fs-8 text-muted mb-0">Read Engineering Guide &rarr;</p>
+                    </div>
+                  </a>
+                </div>
+                <div class="col-md-6">
+                  <a href="./billing-inventory-software.html" class="text-decoration-none">
+                    <div class="glass-card p-3 rounded-3 border border-secondary border-opacity-25 h-100 hover-border-cyan">
+                      <span class="badge bg-success text-dark fs-8 mb-2">GST Billing & Stock</span>
+                      <h5 class="h6 fw-bold text-white mb-1">Custom Billing & Inventory Software Systems</h5>
+                      <p class="fs-8 text-muted mb-0">Read Engineering Guide &rarr;</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+            <!-- Author Card -->
+            <div class="glass-card p-4 rounded-4 mb-5 border border-secondary border-opacity-25">
+              <div class="d-flex flex-column flex-sm-row align-items-center gap-4">
+                <img src="./assets/img/team/prasad_nimbalkar.jpg" alt="Prasad Nimbalkar" class="rounded-circle border border-info" width="90" height="90" style="object-fit: cover;">
+                <div>
+                  <h4 class="h5 fw-bold text-white mb-1">Written by Prasad Nimbalkar</h4>
+                  <p class="text-cyan fs-8 mb-2">Founder &amp; Full Stack .NET Developer &bull; Swarajya Infotech</p>
+                  <p class="text-light-secondary fs-7 mb-2">
+                    Prasad architects custom business software, real-time ERP integrations, and industrial automation platforms with 100% source code ownership and zero recurring per-seat SaaS lock-in.
+                  </p>
+                  <div class="d-flex gap-3">
+                    <a href="./author-prasad-nimbalkar.html" class="text-cyan text-decoration-none fs-8"><i class="bi bi-person-badge me-1"></i>View Full Profile</a>
+                    <a href="https://www.linkedin.com/in/prasad-nimbalkar" class="text-cyan text-decoration-none fs-8" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin me-1"></i>Connect on LinkedIn</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Primary Conversion CTA Card -->
+            <div class="glass-card p-4 p-md-5 rounded-4 text-center border-top border-4 border-info my-5">
+              <span class="badge bg-info text-dark fw-bold px-3 py-1 rounded-pill text-uppercase mb-3 fs-8">WhatsApp + ERP Automation</span>
+              <h3 class="display-6 fw-bold text-white mb-3">Turn WhatsApp Into Your Fastest Sales &amp; Dispatch Desk</h3>
+              <p class="text-light-secondary fs-6 max-w-700 mx-auto mb-4">
+                Ready to send instant PDF invoices, payment links, and live dealer order Flows straight from your ERP or CRM database? Book a technical scoping call with our integration team.
+              </p>
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <button type="button" class="btn btn-swarajya-primary rounded-pill px-4 py-2" data-bs-toggle="modal" data-bs-target="#demoModal">
+                  <i class="bi bi-calendar-check me-2"></i>Book Free Architecture Call
+                </button>
+                <a href="https://wa.me/919404190417?text=Hello%20Prasad%2C%20I%20read%20your%20WhatsApp%20ERP%20Integration%20guide%20and%20want%20to%20automate%20our%20orders%20and%20billing%20alerts." class="btn btn-outline-success rounded-pill px-4 py-2" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-whatsapp me-2"></i>Chat on WhatsApp
+                </a>
+                <a href="./contact.html" class="btn btn-outline-light rounded-pill px-4 py-2">
+                  <i class="bi bi-envelope me-2"></i>Request Project Quote
+                </a>
+              </div>
+            </div>
+
+          </div><!-- /.article-content -->
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Modern Footer -->
+  <footer class="footer-swarajya">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-3 col-md-6">
+          <a href="/" class="d-inline-flex flex-column text-decoration-none mb-3">
+            <img width="110" height="110" loading="lazy" decoding="async" src="./assets/img/logo-110.webp" srcset="./assets/img/logo-110.webp 1x, ./assets/img/logo-220.webp 2x" alt="SWARAJYA INFOTECH Logo" class="footer-brand-logo">
+            <span class="footer-brand-title fw-bold text-white lh-1 mt-2">SWARAJYA INFOTECH</span>
+            <span class="footer-brand-tagline text-info lh-1 mt-1">Innovate &bull; Automate &bull; Elevate</span>
+          </a>
+          <p class="fs-7 mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Pune, Maharashtra, India</p>
+          <p class="fs-7 mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i><a href="tel:+919404190417" class="text-decoration-none text-reset">+91 9404190417</a></p>
+          <p class="fs-7 mb-3"><i class="bi bi-envelope-fill text-primary me-2"></i><a href="mailto:sales.swarajyainfotech@gmail.com" class="text-decoration-none text-reset">sales.swarajyainfotech@gmail.com</a></p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://www.linkedin.com/company/swarajya-info-tech/" class="social-icon-btn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i><span class="visually-hidden">LinkedIn</span></a>
+            <a href="https://www.youtube.com/@swarajya_info_tech" class="social-icon-btn" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube"></i><span class="visually-hidden">YouTube</span></a>
+            <a href="https://www.instagram.com/swarajya_info_tech?igsh=NDRscmZvdXhlcmx2&igsi=NDRscmZvdXhlcmx2" class="social-icon-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i><span class="visually-hidden">Instagram</span></a>
+            <a href="https://wa.me/919404190417" class="social-icon-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i><span class="visually-hidden">WhatsApp</span></a>
+            <a href="https://www.facebook.com/share/1JwJnSbPMu/" class="social-icon-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i><span class="visually-hidden">Facebook</span></a>
+            <a href="https://x.com/SWARAJYAINFOTE" class="social-icon-btn" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x"></i><span class="visually-hidden">X (Twitter)</span></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2 col-md-6">
+          <h3 class="h5 text-white">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./products.html">Products</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+            <li><a href="./blog.html">Blog &amp; Insights</a></li>
+            <li><a href="./careers.html">Careers</a></li>
+            <li><a href="./faq.html">FAQ / Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2 col-md-6">
+          <h3 class="h5 text-white">Core Services</h3>
+          <ul class="footer-links">
+            <li><a href="./custom-software-development.html">Custom Software</a></li>
+            <li><a href="./web-application-development.html">Web Applications</a></li>
+            <li><a href="./mobile-app-development.html">Mobile App Dev</a></li>
+            <li><a href="./erp-crm-solutions.html">ERP &amp; CRM Solutions</a></li>
+            <li><a href="./billing-inventory-software.html">Billing &amp; Inventory</a></li>
+            <li><a href="./automation-integration.html">Automation &amp; API</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2 col-md-6">
+          <h3 class="h5 text-white">Engineering Guides</h3>
+          <ul class="footer-links">
+            <li><a href="./custom-software-development-services.html">Custom Software Guide</a></li>
+            <li><a href="./custom-inventory-management-software.html">Inventory Software Guide</a></li>
+            <li><a href="./website-development-cost-pune.html">Website Cost in Pune</a></li>
+            <li><a href="./author-prasad-nimbalkar.html">Lead Author Bio</a></li>
+            <li><a href="./blog.html">All Technical Articles</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h3 class="h5 text-white">Newsletter &amp; Demo</h3>
+          <p class="fs-7">Subscribe for enterprise tech updates and engineering insights.</p>
+          <form id="newsletterForm" class="mt-2 mb-3">
+            <div class="input-group">
+              <input type="hidden" name="formType" value="newsletter">
+              <input type="email" name="email" class="form-control bg-dark border-secondary text-white" placeholder="Enter your email" required aria-label="Newsletter Email Input">
+              <button class="btn btn-swarajya-primary" type="submit" aria-label="Subscribe to Newsletter"><i class="bi bi-send-fill"></i></button>
+            </div>
+          </form>
+          <button type="button" class="btn btn-swarajya-outline btn-sm w-100" data-bs-toggle="modal" data-bs-target="#demoModal">
+            <i class="bi bi-calendar-check-fill me-1"></i> Request Live Demo
+          </button>
+          <div class="form-text fs-8 text-muted mt-2"><i class="bi bi-shield-lock-fill text-cyan me-1"></i>Zero spam. Read our <a href="./privacy.html" class="text-cyan text-decoration-underline">Privacy Policy</a>.</div>
+        </div>
+      </div>
+
+      <div class="border-top border-secondary border-opacity-25 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center fs-7 text-muted">
+        <div>&copy; 2026 SWARAJYA INFOTECH. All rights reserved.</div>
+        <div class="d-flex gap-3 mt-2 mt-md-0">
+          <a href="./privacy.html" class="text-muted">Privacy Policy</a>
+          <a href="./terms.html" class="text-muted">Terms of Service</a>
+          <a href="./sitemap.xml" class="text-muted">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Controls -->
+  <div class="floating-controls">
+    <button type="button" class="float-btn" id="themeToggleBtn" aria-label="Toggle Light or Dark Theme">
+      <i class="bi bi-sun-fill" id="themeIcon"></i>
+    </button>
+    <a href="https://wa.me/919404190417" target="_blank" rel="noopener noreferrer" class="float-btn text-success" aria-label="Chat on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+    <button type="button" class="float-btn" id="backToTop" aria-label="Scroll Back to Top" style="display: none;">
+      <i class="bi bi-arrow-up-short"></i>
+    </button>
+  </div>
+
+  <!-- Live Demo Modal -->
+  <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white border-secondary">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title fw-bold" id="demoModalLabel"><i class="bi bi-calendar-check text-primary me-2"></i>Schedule Technical Demo</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close Modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="swarajyaContactForm" action="https://swarajyainfotech.in/contact.html" method="POST">
+            <input type="hidden" name="formType" value="Schedule Technical Demo">
+            <input type="hidden" name="pageName" value="WhatsApp ERP &amp; CRM Integration Guide">
+            <input type="text" name="website_hp" style="display:none;" tabindex="-1" autocomplete="off">
+            <div class="mb-3">
+              <label class="form-label fs-7">Full Name *</label>
+              <input type="text" name="name" class="form-control bg-surface-dark text-white border-secondary" placeholder="e.g. Rajesh Patil" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fs-7">Phone / WhatsApp *</label>
+              <input type="tel" name="phone" class="form-control bg-surface-dark text-white border-secondary" placeholder="+91 9404190417" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fs-7">Work Email Address</label>
+              <input type="email" name="email" class="form-control bg-surface-dark text-white border-secondary" placeholder="name@company.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fs-7">Interested System / Service</label>
+              <select name="service" id="demoProduct" class="form-select bg-surface-dark text-white border-secondary">
+                <option value="ERP & CRM Platform">ERP &amp; CRM Platform</option>
+                <option value="Custom Business Software">Custom Business Software</option>
+                <option value="Billing & Inventory System">Billing &amp; Inventory System</option>
+                <option value="Industrial Automation & IoT">Industrial Automation &amp; IoT</option>
+                <option value="Web & Mobile Applications">Web &amp; Mobile Applications</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fs-7">Project Goals &amp; Timeline</label>
+              <textarea name="message" rows="2" class="form-control bg-surface-dark text-white border-secondary" placeholder="Share your workflow or integration goals..."></textarea>
+            </div>
+            <div class="mb-3 p-2 rounded bg-dark border border-secondary border-opacity-50 text-muted fs-8">
+              <div class="d-flex align-items-center mb-1 text-light fw-semibold">
+                <i class="bi bi-shield-lock-fill text-cyan me-1"></i> Data Privacy &amp; Purpose Notice
+              </div>
+              Swarajya Infotech uses your contact details strictly to evaluate your technical requirements and prepare a fixed-scope proposal. By submitting, you agree to our <a href="./privacy.html" class="text-cyan text-decoration-underline" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+            </div>
+            <button type="submit" class="btn btn-primary w-100 py-2 mt-2">
+              <i class="bi bi-send-fill me-2"></i>Request Discovery Call
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Form Notification Toast -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999;">
+    <div id="formToast" class="toast align-items-center border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body d-flex align-items-center" id="toastMessage"></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="./assets/js/bootstrap.bundle.min.js"></script>
+  <script defer src="./assets/js/aos.js"></script>
+  <script defer src="./assets/js/main.js"></script>
+  <script defer src="./assets/js/custom.js"></script>
+</body>
+</html>

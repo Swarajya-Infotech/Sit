@@ -86,6 +86,11 @@
 - [Enterprise ASP.NET Core Development Guide (2026)](https://swarajyainfotech.in/aspnet-core-enterprise-development-guide.html): Clean Architecture, CQRS with MediatR, high-performance EF Core query tuning, native AOT, and zero-downtime Strangler Fig migration from legacy .NET Framework 4.8 to Linux Docker containers.
 - [Manufacturing Execution System (MES) & Shop-Floor Guide (2026)](https://swarajyainfotech.in/mes-manufacturing-execution-system-pune-guide.html): Shop-floor digitization for discrete and auto-ancillary factories in Pune, Chakan & Bhosari. Eliminates paper job cards, tracks real-time OEE, automates RS-232 weighing scale & Zebra barcode thermal dispatch.
 
+- [Automated E-Invoice (IRN) & E-Way Bill API Integration Guide](https://swarajyainfotech.in/einvoice-eway-bill-api-integration-guide.html): Combined IRP+EWB JSON generation, GSP auth token caching, HSN pre-flight checks, and 24-hour cancellation rules.
+- [Weighbridge ERP Integration Guide](https://swarajyainfotech.in/weighbridge-erp-integration-guide.html): RS-232/TCP weight indicator capture, zero-stability locks, CCTV photo binding, and offline SQLite gate queues.
+- [TallyPrime vs Custom ERP & Two-Way XML Sync Guide](https://swarajyainfotech.in/tally-prime-vs-custom-erp-guide.html): Multi-level BOM, barcode dispatch, and mobile sales in Custom Web ERP with idempotent Tally XML voucher sync.
+- [WhatsApp ERP & CRM Integration Guide](https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html): Official WhatsApp Cloud API webhooks, interactive Flows for dealer ordering, and duplicate-safe SQL idempotency.
+
 ## Corporate Overview & Latest News Briefings
 
 - [About Swarajya Infotech](https://swarajyainfotech.in/about.html): Government Registered (MSME / Udyam) and Authorized Indian IT company in Pune led by CEO Prasad Nimbalkar and CIO Sudhir Kamble with 100% source code ownership.
