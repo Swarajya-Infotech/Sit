@@ -127,7 +127,7 @@
         : "";
 
       return `
-        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="col-md-6 col-lg-4">
           <article class="glass-card blog-card">
             <div class="blog-card-img-wrapper">
               <img src="${postImg}" alt="${postTitle}" class="blog-card-img" loading="lazy" decoding="async">
@@ -164,6 +164,10 @@
         </div>
       `;
     }).join("");
+
+    if (typeof AOS !== "undefined" && typeof AOS.refreshHard === "function") {
+      AOS.refreshHard();
+    }
   }
 
   function setupSearch() {
