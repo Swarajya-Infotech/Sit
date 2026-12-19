@@ -23,20 +23,40 @@
       .replace(/'/g, "&#039;");
   }
 
+  const CATEGORY_ORDER = [
+    "All",
+    "News",
+    "ERP, Billing & Inventory",
+    "Custom Software & Cloud",
+    "Web & Mobile Apps",
+    "Industrial Automation & PLC",
+    "SEO, Compliance & Growth"
+  ];
+
   function renderCategoryFilters(posts) {
     const filterContainer = document.getElementById("blogFilterContainer");
     if (!filterContainer) return;
 
-    const rawCategories = ["All", ...new Set(posts.map(p => p.category))];
+    const existingCats = new Set(posts.map(p => p.category));
+    const orderedCats = CATEGORY_ORDER.filter(c => c === "All" || existingCats.has(c));
+    posts.forEach(p => {
+      if (p.category && !orderedCats.includes(p.category)) {
+        orderedCats.push(p.category);
+      }
+    });
 
-    filterContainer.innerHTML = rawCategories.map(cat => {
+    filterContainer.innerHTML = orderedCats.map(cat => {
       const count = cat === "All" ? posts.length : posts.filter(p => p.category === cat).length;
       const isActive = cat === currentCategory ? "active" : "";
+      const isNews = cat === "News";
       const safeCat = escapeHtml(cat);
       const safeCount = Number(count) || 0;
+      const newsStyle = isNews ? ' style="border-color: rgba(245, 158, 11, 0.55);"' : "";
+      const iconHtml = isNews ? '<i class="bi bi-broadcast me-1 text-warning"></i>' : "";
+      const labelText = cat === "All" ? "All Articles &amp; News" : safeCat;
       return `
-        <button type="button" class="blog-filter-btn ${isActive}" data-category="${safeCat}">
-          ${safeCat} <span class="badge rounded-pill bg-secondary ms-1 opacity-75">${safeCount}</span>
+        <button type="button" class="blog-filter-btn ${isActive}" data-category="${safeCat}"${newsStyle}>
+          ${iconHtml}${labelText} <span class="badge rounded-pill bg-secondary ms-1 opacity-75">${safeCount}</span>
         </button>
       `;
     }).join("");
@@ -92,13 +112,18 @@
       const authorName = escapeHtml(post.author ? post.author.name : "Prasad Nimbalkar");
       const authorRole = escapeHtml(post.author ? post.author.role : "Lead Software Engineer");
       const authorAvatar = encodeURI((post.author && post.author.avatar) ? post.author.avatar : "./assets/img/team/prasad_nimbalkar.jpg");
+      const authorProfileUrl = encodeURI((post.author && post.author.profileUrl) ? post.author.profileUrl : "./author-prasad-nimbalkar.html");
+      const isNews = post.category === "News";
+      const badgeStyle = isNews
+        ? ' style="background: rgba(245, 158, 11, 0.22); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.5);"'
+        : "";
 
       return `
         <div class="col-md-6 col-lg-4" data-aos="fade-up">
           <article class="glass-card blog-card">
             <div class="blog-card-img-wrapper">
               <img src="${postImg}" alt="${postTitle}" class="blog-card-img" loading="lazy" decoding="async">
-              <span class="blog-card-badge">${postCat}</span>
+              <span class="blog-card-badge"${badgeStyle}>${isNews ? '<i class="bi bi-broadcast me-1"></i>' : ""}${postCat}</span>
             </div>
             <div class="blog-card-body">
               <div class="blog-meta">
@@ -113,17 +138,17 @@
               </h3>
               <p class="blog-excerpt">${postDesc}</p>
               <div class="blog-author-wrapper">
-                <a href="./author-prasad-nimbalkar.html">
+                <a href="${authorProfileUrl}">
                   <img src="${authorAvatar}" alt="${authorName}" class="blog-author-avatar" style="object-fit: cover;" loading="lazy">
                 </a>
                 <div class="flex-grow-1">
                   <div class="blog-author-name">
-                    <a href="./author-prasad-nimbalkar.html" class="text-white text-decoration-none">${authorName}</a>
+                    <a href="${authorProfileUrl}" class="text-white text-decoration-none">${authorName}</a>
                   </div>
                   <div class="blog-read-time">${authorRole}</div>
                 </div>
                 <a href="${postLink}" class="btn btn-sm btn-outline-info rounded-pill" aria-label="Read ${postTitle}">
-                  Read Guide <i class="bi bi-arrow-right ms-1"></i>
+                  ${post.category === "News" ? "Read News" : "Read Guide"} <i class="bi bi-arrow-right ms-1"></i>
                 </a>
               </div>
             </div>

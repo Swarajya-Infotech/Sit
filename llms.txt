@@ -31,12 +31,15 @@
 - Barcode / QR Warehouse Inventory Software: ₹18,000 to ₹1,10,000 (3 to 6 weeks)
 - Targeted API & Webhook Automation: ₹20,000 to ₹55,000 (1 to 3 weeks)
 
-## Engineering Leadership & Authorship
+## Engineering Leadership, Entity Disambiguation & Local Coverage
 
-- **Founder & Principal Software Architect**: [Prasad Nimbalkar](https://swarajyainfotech.in/author-prasad-nimbalkar.html)
-- **Engineering Philosophy**: 100% source code ownership, zero monthly vendor lock-in, data sovereignty under Indian law, offline-first reliability for Indian industrial corridors.
-- **Headquarters**: Pune, Maharashtra, India
-- **Contact**: +91 9404190417 | sales.swarajyainfotech@gmail.com
+- **Entity Disambiguation**: SWARAJYA INFOTECH (`https://swarajyainfotech.in`) is an independent, Govt. Registered (MSME / Udyam) and Authorized software engineering firm founded by Prasad Nimbalkar. It is distinct from unrelated local Pune firms with similar names.
+- **Founder & CEO / Principal Architect**: [Prasad Nimbalkar](https://swarajyainfotech.in/author-prasad-nimbalkar.html)
+- **CIO**: Sudhir Kamble
+- **Engineering Philosophy**: 100% source code ownership, zero monthly vendor lock-in, data sovereignty under Indian DPDP Act, offline-first reliability for Indian industrial corridors.
+- **Primary Pune Service Belt**: Bhosari MIDC, Chakan Industrial Belt, Pimpri-Chinchwad (PCMC), Talegaon MIDC, Hinjewadi IT Park, Kharadi, Hadapsar, Pune City.
+- **Registered Office**: Nevasa, Ahilyanagar (Maharashtra 414603), India. Global remote delivery for United States & United Kingdom teams.
+- **Direct Engineering Desk**: +91 9404190417 | sales.swarajyainfotech@gmail.com | SLA Callback within 2-4 business hours
 - **Official Website**: https://swarajyainfotech.in/
 
 ## Knowledge Base & Engineering Guides
@@ -82,3 +85,12 @@
 
 - [Enterprise ASP.NET Core Development Guide (2026)](https://swarajyainfotech.in/aspnet-core-enterprise-development-guide.html): Clean Architecture, CQRS with MediatR, high-performance EF Core query tuning, native AOT, and zero-downtime Strangler Fig migration from legacy .NET Framework 4.8 to Linux Docker containers.
 - [Manufacturing Execution System (MES) & Shop-Floor Guide (2026)](https://swarajyainfotech.in/mes-manufacturing-execution-system-pune-guide.html): Shop-floor digitization for discrete and auto-ancillary factories in Pune, Chakan & Bhosari. Eliminates paper job cards, tracks real-time OEE, automates RS-232 weighing scale & Zebra barcode thermal dispatch.
+
+## Corporate Overview & Latest News Briefings
+
+- [About Swarajya Infotech](https://swarajyainfotech.in/about.html): Government Registered (MSME / Udyam) and Authorized Indian IT company in Pune led by CEO Prasad Nimbalkar and CIO Sudhir Kamble with 100% source code ownership.
+- [Portfolio & Live Software Demos](https://swarajyainfotech.in/portfolio.html): Production ERP, school, hospital, resort, and B2B e-commerce software platforms with live interactive previews.
+- [Engineering Blog & News Directory](https://swarajyainfotech.in/blog.html): Complete directory of engineering playbooks, TCO analyses, and regulatory & search news.
+- [Contact Swarajya Infotech](https://swarajyainfotech.in/contact.html): Direct engineering discovery desk, NDA consultations, and project scoping for India, US & UK clients.
+- [GST News: Mandatory E-Invoice (IRN) for RCM Self-Invoices (RCMDOM & RCMIMP)](https://swarajyainfotech.in/gst-rcm-self-invoice-irn-guide.html): Official briefing on Notifications 04/2026-CT & 05/2026-CT taking mandatory effect January 1, 2027 for taxpayers above ₹5 crore AATO (Published by Swarajya Infotech Team).
+- [Google Core Update & AI Search Shifts Briefing](https://swarajyainfotech.in/google-core-update-ai-search-strategy.html): Technical analysis of the completed December 2–18 Core Update, pre-announced January update, complex query ranking, and AEO/GEO recovery steps (Published by Swarajya Infotech Team).

@@ -1,12 +1,48 @@
 /**
- * Swarajya Infotech Enterprise Google Sheets CRM v2.6.0 Client Integration
- * Standardized for High Performance Web Architecture & Real-Time Lead Tracking
+ * Swarajya Infotech Enterprise Google Sheets CRM v2.7.0 Client Integration
+ * Standardized for High Performance Web Architecture, Real-Time Lead Tracking & PPC UTM Attribution
  */
 
 // Deployed Google Apps Script Web App URL connected to Google Sheets CRM
 const GOOGLE_SCRIPT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbx8-SG9cvQmGxZyzrjAoyqTqJ40bRwQZTtWz7ZagTxfPOVGh67dfVq92zttaaUG0SHf/exec";
 
 function initSwarajyaApp() {
+
+  /* -------------------------------------------------------------
+   * 0. Capture & Persist PPC / UTM / Click-ID Attribution
+   * ------------------------------------------------------------- */
+  function captureMarketingAttribution() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const keys = ['gclid', 'wbraid', 'gbraid', 'fbclid', 'msclkid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      const storedRaw = sessionStorage.getItem('sit_ppc_attribution');
+      const stored = storedRaw ? JSON.parse(storedRaw) : {};
+      let updated = false;
+      keys.forEach((k) => {
+        const v = params.get(k);
+        if (v) {
+          stored[k] = v.trim();
+          updated = true;
+        }
+      });
+      if (!stored.landing_page) {
+        stored.landing_page = window.location.pathname || '/';
+        updated = true;
+      }
+      if (!stored.referrer && document.referrer) {
+        stored.referrer = document.referrer;
+        updated = true;
+      }
+      if (updated) {
+        sessionStorage.setItem('sit_ppc_attribution', JSON.stringify(stored));
+      }
+      return stored;
+    } catch (err) {
+      return {};
+    }
+  }
+
+  const ppcAttribution = captureMarketingAttribution();
 
   /* -------------------------------------------------------------
    * 1. Dual-Selector Light / Dark Theme Switcher with localStorage
@@ -87,24 +123,33 @@ function initSwarajyaApp() {
    * ------------------------------------------------------------- */
   const demoModal = document.querySelector('#demoModal');
   if (demoModal) {
-    demoModal.addEventListener('show.bs.modal', () => {
+    demoModal.addEventListener('show.bs.modal', (event) => {
       const selectElem = demoModal.querySelector('#demoProduct');
-      if (!selectElem) return;
-      const currentUrl = window.location.pathname.toLowerCase();
+      if (selectElem) {
+        const currentUrl = window.location.pathname.toLowerCase();
 
-      if (currentUrl.includes('erp-crm')) {
-        selectElem.value = 'ERP & CRM Platform';
-      } else if (currentUrl.includes('billing') || currentUrl.includes('inventory')) {
-        selectElem.value = 'Billing & Inventory System';
-      } else if (currentUrl.includes('mobile-app')) {
-        selectElem.value = 'Web & Mobile Applications';
-      } else if (currentUrl.includes('automation') || currentUrl.includes('iot')) {
-        selectElem.value = 'Industrial Automation & IoT';
-      } else if (currentUrl.includes('web-application') || currentUrl.includes('website')) {
-        selectElem.value = 'Web & Mobile Applications';
-      } else if (currentUrl.includes('custom-software')) {
-        selectElem.value = 'Custom Business Software';
+        if (currentUrl.includes('erp-crm')) {
+          selectElem.value = 'ERP & CRM Platform';
+        } else if (currentUrl.includes('billing') || currentUrl.includes('inventory')) {
+          selectElem.value = 'Billing & Inventory System';
+        } else if (currentUrl.includes('mobile-app')) {
+          selectElem.value = 'Web & Mobile Applications';
+        } else if (currentUrl.includes('automation') || currentUrl.includes('iot')) {
+          selectElem.value = 'Industrial Automation & IoT';
+        } else if (currentUrl.includes('web-application') || currentUrl.includes('website')) {
+          selectElem.value = 'Web & Mobile Applications';
+        } else if (currentUrl.includes('custom-software')) {
+          selectElem.value = 'Custom Business Software';
+        }
       }
+
+      const triggerLabel = event && event.relatedTarget ? (event.relatedTarget.textContent || '').trim() : 'Button';
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'swarajya_demo_modal_open',
+        cta_label: triggerLabel,
+        page_path: window.location.pathname
+      });
     });
   }
 
@@ -394,9 +439,18 @@ function initSwarajyaApp() {
       }
     } catch (err) {}
 
-    // 4. Construct Payload Matching Apps Script v2.5.0 Exact Routing & Column Schema
+    // 4. Construct Payload Matching Apps Script v2.5.0 Exact Routing & Column Schema + PPC Attribution
+    const attrib = captureMarketingAttribution();
+    const attribParts = [];
+    if (attrib.utm_source) attribParts.push(`Source=${attrib.utm_source}`);
+    if (attrib.utm_medium) attribParts.push(`Medium=${attrib.utm_medium}`);
+    if (attrib.utm_campaign) attribParts.push(`Campaign=${attrib.utm_campaign}`);
+    if (attrib.utm_term) attribParts.push(`Keyword=${attrib.utm_term}`);
+    if (attrib.gclid) attribParts.push(`GCLID=${attrib.gclid}`);
+    const attribLine = attribParts.length ? `\nAttribution: ${attribParts.join(' | ')}` : '';
+
     const rawUserMsg = sanitizeSheetText(data.message || data.summary || "");
-    const sourceTracking = `[Inquiry Origin Metadata]\nSubmitted From Page: ${pageTitle} (${pageFilename})\nPage URL: ${fullUrl}\nTime: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
+    const sourceTracking = `[Inquiry Origin Metadata]\nSubmitted From Page: ${pageTitle} (${pageFilename})\nPage URL: ${fullUrl}${attribLine}\nTime: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
     const fullMessage = rawUserMsg ? `${rawUserMsg}\n\n${sourceTracking}` : sourceTracking;
 
     // IMPORTANT: Keep exact "newsletter" / "career" formType strings because Apps Script Code.gs matches exact equality (`formType === "newsletter"` / `"career"`).
@@ -429,6 +483,11 @@ function initSwarajyaApp() {
       pageName: pageTitle,
       pageUrl: fullUrl,
       pageFilename: pageFilename,
+      utm_source: sanitizeSheetText(attrib.utm_source || ""),
+      utm_medium: sanitizeSheetText(attrib.utm_medium || ""),
+      utm_campaign: sanitizeSheetText(attrib.utm_campaign || ""),
+      utm_term: sanitizeSheetText(attrib.utm_term || ""),
+      gclid: sanitizeSheetText(attrib.gclid || ""),
       consent: "Accepted Data Privacy & Technical Consultation Terms",
       profile_url: (data.profile_url || "").trim(),
       website_hp: data.website_hp || "",
@@ -507,11 +566,25 @@ function initSwarajyaApp() {
           );
         }
 
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'swarajya_lead_conversion',
+          lead_id: leadId || '',
+          form_type: rawFormType || 'Website Inquiry',
+          service_interest: payload.service,
+          page_name: pageTitle,
+          page_filename: pageFilename,
+          utm_source: attrib.utm_source || '',
+          utm_campaign: attrib.utm_campaign || '',
+          gclid: attrib.gclid || ''
+        });
+
         if (typeof gtag === 'function') {
           gtag('event', 'generate_lead', {
             event_category: 'Lead',
             event_label: rawFormType || 'Website Inquiry',
             lead_id: leadId || '',
+            service_interest: payload.service,
             page_title: pageTitle,
             page_location: window.location.href
           });
@@ -560,6 +633,12 @@ function initSwarajyaApp() {
     const href = link.getAttribute('href') || '';
 
     if (href.includes('wa.me') || href.includes('whatsapp.com')) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'swarajya_contact_click',
+        contact_channel: 'WhatsApp',
+        page_location: window.location.href
+      });
       if (typeof gtag === 'function') {
         gtag('event', 'whatsapp_click', {
           event_category: 'Lead Engagement',
@@ -575,6 +654,12 @@ function initSwarajyaApp() {
     }
 
     if (href.startsWith('tel:')) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'swarajya_contact_click',
+        contact_channel: 'Phone Call',
+        page_location: window.location.href
+      });
       if (typeof gtag === 'function') {
         gtag('event', 'phone_call_click', {
           event_category: 'Lead Engagement',
