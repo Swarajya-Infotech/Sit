@@ -5,6 +5,30 @@
 
 const SWARAJYA_BLOG_POSTS = [
   {
+    id: "enterprise-mcp-gateway-erp-crm-guide",
+    slug: "enterprise-mcp-gateway-erp-crm-guide",
+    permalink: "./enterprise-mcp-gateway-erp-crm-guide.html",
+    title: "Enterprise MCP Gateway Pattern: Connecting AI Agents to ERP & CRM Safely",
+    shortDescription: "Production MCP gateway blueprint for connecting AI agents to ERP & CRM safely: Entra ID / Okta RBAC, write-locks, curated tool allowlists & SIEM audit trails.",
+    category: "Custom Software & Cloud",
+    readTime: "8 min read",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    displayDate: "December 23, 2026",
+    updatedDate: "December 23, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building private AI gateways, custom ERPs, and zero-trust enterprise software."
+    },
+    featuredImage: "./assets/img/blog/enterprise_mcp_gateway_erp_crm_guide.jpg",
+    imageAlt: "Two senior enterprise software architects reviewing AI gateway security architecture and ERP integration diagrams",
+    tags: ["enterprise mcp gateway erp crm", "model context protocol security", "mcp rbac okta entra id", "prevent ai erp mutation"]
+  },
+  {
     id: "einvoice-eway-bill-api-integration-guide",
     slug: "einvoice-eway-bill-api-integration-guide",
     permalink: "./einvoice-eway-bill-api-integration-guide.html",

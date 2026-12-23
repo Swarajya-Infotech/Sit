@@ -1,5 +1,5 @@
 /**
- * Swarajya Infotech Enterprise Google Sheets CRM v2.7.0 Client Integration
+ * Swarajya Infotech Enterprise Google Sheets CRM v2.8.0 Client Integration
  * Standardized for High Performance Web Architecture, Real-Time Lead Tracking & PPC UTM Attribution
  */
 
@@ -218,6 +218,11 @@ function initSwarajyaApp() {
     }
   }
 
+  function sanitizeSheetPhone(val) {
+    if (val === null || val === undefined) return '';
+    return String(val).trim().replace(/^[=+\-@']+/, '').trim();
+  }
+
   /* -------------------------------------------------------------
    * 5. Strict Input Validation & Sheet-Safe Phone Formatting
    * ------------------------------------------------------------- */
@@ -303,8 +308,8 @@ function initSwarajyaApp() {
       return;
     }
 
-    // Anti-Bot minimum reaction time check (1s)
-    if (Date.now() - pageInitTime < 1000) {
+    // Anti-Bot minimum reaction time check (300ms)
+    if (Date.now() - pageInitTime < 300) {
       console.warn("Spam bot submission blocked via minimum reaction time threshold.");
       return;
     }
@@ -469,8 +474,8 @@ function initSwarajyaApp() {
       company: sanitizeSheetText(data.company || data.companyName || ""),
       email: (data.email || data.applicant_email || "").trim(),
       applicant_email: (data.applicant_email || data.email || "").trim(),
-      phone: data.phone || data.phoneNumber || "",
-      whatsapp: data.whatsapp || data.whatsappNumber || data.phone || "",
+      phone: sanitizeSheetPhone(data.phone || data.phoneNumber || ""),
+      whatsapp: sanitizeSheetPhone(data.whatsapp || data.whatsappNumber || data.phone || ""),
       country: sanitizeSheetText(data.country || "India") || "India",
       state: sanitizeSheetText(data.state || ""),
       city: sanitizeSheetText(data.city || ""),
@@ -617,10 +622,12 @@ function initSwarajyaApp() {
     }
   }
 
-  // Attach submit listeners to all forms on the page
-  const allForms = document.querySelectorAll('form');
-  allForms.forEach(f => {
-    f.addEventListener('submit', (e) => submitLeadToGoogleSheets(f, e));
+  // Delegated submit listener catches all existing and dynamic forms reliably
+  document.addEventListener('submit', (e) => {
+    const targetForm = e.target;
+    if (targetForm && targetForm.tagName === 'FORM') {
+      return submitLeadToGoogleSheets(targetForm, e);
+    }
   });
 
   /* -------------------------------------------------------------

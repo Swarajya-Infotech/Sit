@@ -91,6 +91,8 @@
 - [TallyPrime vs Custom ERP & Two-Way XML Sync Guide](https://swarajyainfotech.in/tally-prime-vs-custom-erp-guide.html): Multi-level BOM, barcode dispatch, and mobile sales in Custom Web ERP with idempotent Tally XML voucher sync.
 - [WhatsApp ERP & CRM Integration Guide](https://swarajyainfotech.in/whatsapp-erp-crm-integration-guide.html): Official WhatsApp Cloud API webhooks, interactive Flows for dealer ordering, and duplicate-safe SQL idempotency.
 
+- [Enterprise MCP Gateway Pattern for ERP & CRM AI Agents](https://swarajyainfotech.in/enterprise-mcp-gateway-erp-crm-guide.html): Production MCP gateway architecture enforcing Entra ID / Okta RBAC, curated tool allowlists, human-in-the-loop write locks, and SIEM audit logging.
+
 ## Corporate Overview & Latest News Briefings
 
 - [About Swarajya Infotech](https://swarajyainfotech.in/about.html): Government Registered (MSME / Udyam) and Authorized Indian IT company in Pune led by CEO Prasad Nimbalkar and CIO Sudhir Kamble with 100% source code ownership.

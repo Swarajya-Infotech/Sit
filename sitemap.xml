@@ -104,13 +104,13 @@
   </url>
   <url>
     <loc>https://swarajyainfotech.in/blog.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://swarajyainfotech.in/author-prasad-nimbalkar.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -333,6 +333,12 @@
   <url>
     <loc>https://swarajyainfotech.in/einvoice-eway-bill-api-integration-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://swarajyainfotech.in/enterprise-mcp-gateway-erp-crm-guide.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
