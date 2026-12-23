@@ -75,7 +75,7 @@
       "name": "Enterprise MCP Gateway Guide",
       "description": "Production MCP gateway blueprint for connecting AI agents to ERP & CRM safely: Entra ID / Okta RBAC, write-locks, tool allowlists & audit trails.",
       "datePublished": "2026-12-23T11:00:00+05:30",
-      "dateModified": "2026-12-23T11:00:00+05:30",
+      "dateModified": "2026-12-23T19:35:00+05:30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "mainEntityOfPage": {
@@ -373,7 +373,7 @@
                 <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
                   <li><a href="#write-lock-pattern" class="text-light-secondary text-decoration-none hover-cyan">3. Human-in-the-Loop Write Locks for ERP Commits</a></li>
 <li><a href="#shadow-mcp-auditing" class="text-light-secondary text-decoration-none hover-cyan">4. Stopping Shadow MCP &amp; Ensuring Full Auditing</a></li>
-<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">5. Frequently Asked Questions</a></li>
+<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">6. Frequently Asked Questions</a></li>
                 </ul>
               </div>
             </div>
@@ -485,6 +485,14 @@
               <p>Teams looking to bring legacy desktop ERPs, Tally ledgers, or custom SQL portals safely into AI-assisted workflows without giving up <a href="./custom-software-development.html" class="text-cyan text-decoration-underline">100% source code ownership</a> or exposing raw databases should start by wrapping just three read-only lookup tools behind an identity-aware MCP gateway first, measuring audit log completeness, and only then introducing human-confirmed draft workflows.</p>
             </section>
 
+
+                        <section id="rollout-checklist-summary" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                5. Phased Production Rollout Checklist for Engineering &amp; Security Teams
+              </h2>
+              <p>Trying to wire twenty ERP and CRM write operations behind LLM tool definitions during Week 1 almost guarantees prolonged security blocks. High-trust engineering leaders phase their Model Context Protocol gateway over three predictable stages: first shipping read-only lookup tools (<code>invoice.status</code>, <code>order.track</code>, <code>ticket.summary</code>) bound strictly to existing Entra ID / Okta user scopes; second wiring signed SIEM telemetry logs into existing security dashboards; and third unlocking human-confirmed <code>DRAFT_MUTATION</code> flows backed by ACID database locks.</p>
+              <p>To prevent data privacy pitfalls while routing employee prompts across regional offices, validate telemetry retention against our <a href="./dpdp-act-2023-compliance-guide-india.html" class="text-cyan text-decoration-underline">DPDP Act engineering compliance checklist</a> and keep inference and gateway hosting costs predictable via <a href="./cloud-cost-optimization-finops-engineering.html" class="text-cyan text-decoration-underline">cloud FinOps controls</a>. Teams connecting legacy FoxPro/desktop ledgers or building bespoke internal connectors can also leverage our <a href="./legacy-software-modernization-guide.html" class="text-cyan text-decoration-underline">legacy software modernization playbook</a> and <a href="./dedicated-engineering-team-scaling-playbook.html" class="text-cyan text-decoration-underline">dedicated engineering pod delivery model</a>.</p>
+            </section>
 
             <!-- FAQ Section -->
             <section id="faq-section" class="mb-5">

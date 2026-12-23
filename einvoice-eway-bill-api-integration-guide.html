@@ -75,7 +75,7 @@
       "name": "E-Invoice &amp; E-Way Bill API Guide",
       "description": "Engineering guide for automated GST E-Invoice IRN and E-Way Bill API integration. Combined IRP+EWB JSON payloads, GSP token caching & HSN validation.",
       "datePublished": "2026-12-20T10:30:00+05:30",
-      "dateModified": "2026-12-23T19:20:00+05:30",
+      "dateModified": "2026-12-23T19:35:00+05:30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "mainEntityOfPage": {
@@ -374,7 +374,7 @@
                   <li><a href="#pre-flight-validation" class="text-light-secondary text-decoration-none hover-cyan">3. Five Checks Stopping 95% of Rejections</a></li>
 <li><a href="#queues-cancellation" class="text-light-secondary text-decoration-none hover-cyan">4. Retry Queues &amp; 24-Hour Cancellation Locks</a></li>
 <li><a href="#irp-payload-error-codes" class="text-light-secondary text-decoration-none hover-cyan">5. Combined IRP + EwbDtls JSON &amp; NIC Error Codes</a></li>
-<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">6. Frequently Asked Questions</a></li>
+<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">7. Frequently Asked Questions</a></li>
                 </ul>
               </div>
             </div>
@@ -514,10 +514,18 @@
             </section>
 
 
+                        <section id="tally-label-handover" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                6. Connecting Signed IRN Output to Thermal QR Printers &amp; Multi-Branch ERPs
+              </h2>
+              <p>Once NIC IRP returns your signed 64-character IRN string and signed QR payload, speed at the packing bench depends on automatic downstream handoffs. Instead of forcing clerks to download an A4 PDF and staple barcodes manually, modern ERPs pipe signed QR data straight into <a href="./custom-label-printing-software.html" class="text-cyan text-decoration-underline">ZPL/TSPL thermal label printers</a> for carton tagging while archiving immutable audit logs inside your SQL ledger.</p>
+              <p>Businesses scaling across regional depots also combine chained E-Way Bill automation with <a href="./weighbridge-erp-integration-guide.html" class="text-cyan text-decoration-underline">automated factory gate weighbridge capture</a> and <a href="./erp-crm-solutions.html" class="text-cyan text-decoration-underline">unified custom ERP platforms</a>, ensuring finance controllers reconcile every GSTR-1 return cleanly without month-end overtime.</p>
+            </section>
+
             <!-- FAQ Section -->
             <section id="faq-section" class="mb-5">
               <h2 class="h3 fw-bold text-white mb-4 border-start border-4 border-info ps-3">
-                6. Frequently Asked Questions
+                7. Frequently Asked Questions
               </h2>
               <div class="accordion accordion-flush" id="faqAccordion">
                 <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
