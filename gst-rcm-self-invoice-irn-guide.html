@@ -75,7 +75,7 @@
       "name": "GST RCM Self-Invoice IRN Mandate",
       "description": "GST compliance news update: Mandatory E-Invoice IRN generation for RCM self-invoices (RCMDOM & RCMIMP) starts January 1, 2027 under Notifications 04/2026-CT & 05/2026-CT. Learn ERP schema, Rule 47A & billing upgrades.",
       "datePublished": "2026-12-19T23:10:00+05:30",
-      "dateModified": "2026-12-19T23:10:00+05:30",
+      "dateModified": "2026-12-23T19:05:00+05:30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "mainEntityOfPage": {
@@ -372,7 +372,8 @@
                 <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
                   <li><a href="#rollout-timeline" class="text-light-secondary text-decoration-none hover-cyan">3. Rollout Dates &amp; Business Impact</a></li>
 <li><a href="#erp-readiness-checklist" class="text-light-secondary text-decoration-none hover-cyan">4. Five ERP Upgrades Required Now</a></li>
-<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">5. Frequently Asked Questions</a></li>
+<li><a href="#irp-json-mapping" class="text-light-secondary text-decoration-none hover-cyan">5. Sample RCMDOM / RCMIMP JSON &amp; Error Fixes</a></li>
+<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">6. Frequently Asked Questions</a></li>
                 </ul>
               </div>
             </div>
@@ -469,11 +470,77 @@
               <p>If your business still relies on rigid desktop tools lacking automated IRP API updates, migrating your compliance layer via <a href="./custom-software-development.html" class="text-cyan text-decoration-underline">custom web software development</a> eliminates year-end compliance chaos permanently. Finance leaders who test voluntary RCMDOM and RCMIMP vouchers during the current December window ensure smooth GST filing before January’s mandatory audit enforcement.</p>
             </section>
 
+            <section id="irp-json-mapping" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                5. Sample IRP JSON Schema Mapping &amp; Common Rejection Fixes
+              </h2>
+              <p>Most ERP validation rejections on reverse charge self-invoices happen because billing code reuses regular B2B seller logic where the taxpayer is simultaneously the recipient and the tax depositor. On <code>RCMDOM</code> and <code>RCMIMP</code> calls, your GSP middleware must align <code>TranDtls</code>, <code>SellerDtls</code>, and <code>BuyerDtls</code> carefully:</p>
+<pre class="bg-black bg-opacity-50 border border-secondary border-opacity-25 rounded-3 p-3 fs-8 text-info my-4"><code>{
+  "Version": "1.1",
+  "TranDtls": {
+    "TaxSch": "GST",
+    "SupTyp": "RCMDOM",
+    "RegRev": "Y",
+    "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+    "Typ": "INV",
+    "No": "RCM/26-27/0142",
+    "Dt": "21/12/2026"
+  },
+  "SellerDtls": {
+    "Gstin": "URP",
+    "LglNm": "Unregistered Freight Carrier",
+    "Loc": "Chakan, Pune",
+    "Pin": 410501,
+    "Stcd": "27"
+  },
+  "BuyerDtls": {
+    "Gstin": "27AABCS1429B1Z1",
+    "LglNm": "Recipient Manufacturing Pvt Ltd",
+    "Pos": "27",
+    "Loc": "Pune",
+    "Pin": 411001,
+    "Stcd": "27"
+  }
+}</code></pre>
+              <p>When posting <code>RCMIMP</code> vouchers for overseas SaaS tools or consulting invoices, set the supplier state code cleanly to <code>96</code> (Other Country) and mark the transaction interstate so IGST calculates accurately. Before going live in January, verify these three frequent sandbox failures inside your billing queue:</p>
+              <div class="table-responsive my-4">
+                <table class="table table-dark table-striped table-bordered border-secondary fs-7">
+                  <thead class="text-info">
+                    <tr>
+                      <th>Common IRP Validation Failure</th>
+                      <th>Root Cause in Billing Data</th>
+                      <th>Deterministic ERP Guardrail</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-bold text-warning">Invalid Supply &amp; Reverse Flag Combination</td>
+                      <td>Sending <code>SupTyp: "RCMDOM"</code> while leaving <code>RegRev: "N"</code> or posting outward vendor GSTIN in Buyer.</td>
+                      <td>Lock <code>RegRev = "Y"</code> automatically whenever self-invoice document series is selected.</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-bold text-warning">Imported Service State Code Error</td>
+                      <td>Using buyer’s local state code inside <code>SellerDtls.Stcd</code> on foreign vendor invoices.</td>
+                      <td>Force state code <code>96</code> and pin <code>999999</code> for non-resident service vendors under <code>RCMIMP</code>.</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-bold text-warning">GSTR-2B vs Book Self-Invoice Mismatch</td>
+                      <td>Duplicate self-invoice number reused across branches or missing IRN acknowledgment storage.</td>
+                      <td>Maintain branch-scoped series keys and tie IRN + QR hash directly to the SQL purchase journal; see our <a href="./einvoice-eway-bill-api-integration-guide.html" class="text-cyan text-decoration-underline">E-Invoice &amp; E-Way Bill API Architecture Guide</a> and <a href="./tally-prime-vs-custom-erp-guide.html" class="text-cyan text-decoration-underline">Two-Way Tally ERP Sync Guide</a>.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Running sandbox dry runs against real domestic unregistered vendor bills and overseas cloud receipts right now gives finance controllers confidence that Input Tax Credit reconciliation will reconcile cleanly from the very first filing cycle of 2027.</p>
+            </section>
+
 
             <!-- FAQ Section -->
             <section id="faq-section" class="mb-5">
               <h2 class="h3 fw-bold text-white mb-4 border-start border-4 border-info ps-3">
-                Frequently Asked Questions
+                6. Frequently Asked Questions
               </h2>
               <div class="accordion accordion-flush" id="faqAccordion">
                 <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
@@ -697,7 +764,6 @@
         <div class="d-flex gap-3 mt-2 mt-md-0">
           <a href="./privacy.html" class="text-muted">Privacy Policy</a>
           <a href="./terms.html" class="text-muted">Terms of Service</a>
-          <a href="./sitemap.xml" class="text-muted">Sitemap</a>
         </div>
       </div>
     </div>

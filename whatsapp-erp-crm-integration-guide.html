@@ -75,7 +75,7 @@
       "name": "WhatsApp ERP &amp; CRM Integration Guide",
       "description": "WhatsApp ERP & CRM integration guide using Business Cloud API & Flows. Automate B2B dealer orders, GST invoice PDFs, live stock checks & payment reminders.",
       "datePublished": "2026-12-15T10:00:00+05:30",
-      "dateModified": "2026-12-15T10:00:00+05:30",
+      "dateModified": "2026-12-23T19:15:00+05:30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "mainEntityOfPage": {
@@ -373,7 +373,8 @@
                 <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
                   <li><a href="#five-automation-workflows" class="text-light-secondary text-decoration-none hover-cyan">3. Five High-ROI Workflows to Automate</a></li>
 <li><a href="#reliability-architecture" class="text-light-secondary text-decoration-none hover-cyan">4. Duplicate-Free ERP Sync Architecture</a></li>
-<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">5. Frequently Asked Questions</a></li>
+<li><a href="#cloud-api-payload-governance" class="text-light-secondary text-decoration-none hover-cyan">5. Cloud API Webhook Payload &amp; Template Cost Control</a></li>
+<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">6. Frequently Asked Questions</a></li>
                 </ul>
               </div>
             </div>
@@ -472,11 +473,31 @@
               <p>Most importantly, avoid unofficial browser-scraping WhatsApp plugins. Unofficial scripts routinely trigger sudden business number bans right during peak festival or month-end billing cycles. Building directly on the official Cloud API guarantees compliance, verified green-tick eligibility, and predictable per-conversation pricing straight from Meta with zero middleman markup.</p>
             </section>
 
+            <section id="cloud-api-payload-governance" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                5. Official Cloud API Webhook Payload &amp; Meta Template Cost Control
+              </h2>
+              <p>When a registered dealer submits an order inside an interactive WhatsApp Flow, Meta posts a signed JSON payload straight to your ERP webhook endpoint. Notice how cleanly <code>interactive.nfm_reply.response_json</code> binds structured SKU quantities and credit-check status into SQL:</p>
+<pre class="bg-black bg-opacity-50 border border-secondary border-opacity-25 rounded-3 p-3 fs-8 text-info my-4"><code>{
+  "wamid": "wamid.HBgMOTE5NDA0MTkwNDE3FQIAERgSRkY3",
+  "from": "919822012345",
+  "type": "interactive",
+  "interactive": {
+    "type": "nfm_reply",
+    "nfm_reply": {
+      "name": "dealer_order_flow",
+      "response_json": "{\"sku\":\"BRG-6205-2RS\",\"qty\":120,\"godown\":\"Chakan-01\"}"
+    }
+  }
+}</code></pre>
+              <p>Two governance practices keep your messaging budget lean as monthly order volume scales into tens of thousands of alerts. First, classify all dispatch manifests, OTP logins, and GST invoice PDFs strictly as Meta <strong>Utility</strong> templates—never mixing promotional festival banners inside transactional messages, which triggers Meta reclassification to expensive Marketing pricing. Second, write failed outbound webhooks into a replayable Dead-Letter Queue paired with instant template telemetry inside your admin dashboard. For end-to-end fulfillment automation, combine dispatch confirmations with our <a href="./einvoice-eway-bill-api-integration-guide.html" class="text-cyan text-decoration-underline">automated E-Invoice IRN API workflow</a> and <a href="./tally-prime-vs-custom-erp-guide.html" class="text-cyan text-decoration-underline">real-time TallyPrime XML sync connector</a>.</p>
+            </section>
+
 
             <!-- FAQ Section -->
             <section id="faq-section" class="mb-5">
               <h2 class="h3 fw-bold text-white mb-4 border-start border-4 border-info ps-3">
-                Frequently Asked Questions
+                6. Frequently Asked Questions
               </h2>
               <div class="accordion accordion-flush" id="faqAccordion">
                 <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
@@ -700,7 +721,6 @@
         <div class="d-flex gap-3 mt-2 mt-md-0">
           <a href="./privacy.html" class="text-muted">Privacy Policy</a>
           <a href="./terms.html" class="text-muted">Terms of Service</a>
-          <a href="./sitemap.xml" class="text-muted">Sitemap</a>
         </div>
       </div>
     </div>

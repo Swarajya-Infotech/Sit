@@ -75,7 +75,7 @@
       "name": "TallyPrime vs Custom ERP Guide",
       "description": "TallyPrime vs Custom ERP comparison for growing manufacturers & wholesalers. Connect multi-level BOM, inventory & mobile apps via real-time Tally XML sync.",
       "datePublished": "2026-12-17T10:00:00+05:30",
-      "dateModified": "2026-12-17T10:00:00+05:30",
+      "dateModified": "2026-12-23T19:10:00+05:30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "mainEntityOfPage": {
@@ -373,7 +373,8 @@
                 <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
                   <li><a href="#two-way-sync-architecture" class="text-light-secondary text-decoration-none hover-cyan">3. Real-Time Two-Way Tally XML Sync</a></li>
 <li><a href="#zero-downtime-rollout" class="text-light-secondary text-decoration-none hover-cyan">4. Hybrid Sync vs Full Replacement</a></li>
-<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">5. Frequently Asked Questions</a></li>
+<li><a href="#xml-payload-error-handling" class="text-light-secondary text-decoration-none hover-cyan">5. Sample Tally XML Envelope &amp; Sync Error Handling</a></li>
+<li><a href="#faq-section" class="text-light-secondary text-decoration-none hover-cyan">6. Frequently Asked Questions</a></li>
                 </ul>
               </div>
             </div>
@@ -478,11 +479,69 @@
               <p>In both paths, owning 100% of your custom software source code guarantees you never get trapped by rising per-user SaaS license renewals as your plant, warehouse, or regional sales headcount doubles—and lets your engineering team connect barcode printers, weighbridges, and WhatsApp dispatch alerts whenever operations expand.</p>
             </section>
 
+            <section id="xml-payload-error-handling" class="mb-5">
+              <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
+                5. Sample TallyPrime XML Import Envelope &amp; Conflict Recovery
+              </h2>
+              <p>Reliable custom ERP integration never writes brittle flat CSVs that force accountants to press Import manually every evening. Instead, a lightweight background Windows agent listens on your Tally LAN host and streams idempotent HTTP XML requests straight into TallyPrime’s port <code>9000</code> endpoint:</p>
+<pre class="bg-black bg-opacity-50 border border-secondary border-opacity-25 rounded-3 p-3 fs-8 text-info my-4"><code>&lt;ENVELOPE&gt;
+  &lt;HEADER&gt;
+    &lt;TALLYREQUEST&gt;Import Data&lt;/TALLYREQUEST&gt;
+  &lt;/HEADER&gt;
+  &lt;BODY&gt;
+    &lt;IMPORTDATA&gt;
+      &lt;REQUESTDESC&gt;
+        &lt;REPORTNAME&gt;Vouchers&lt;/REPORTNAME&gt;
+      &lt;/REQUESTDESC&gt;
+      &lt;REQUESTDATA&gt;
+        &lt;TALLYMESSAGE&gt;
+          &lt;VOUCHER REMOTEID="SWJ-INV-2026-0842" VCHTYPE="Sales" ACTION="Create"&gt;
+            &lt;DATE&gt;20261221&lt;/DATE&gt;
+            &lt;VOUCHERNUMBER&gt;INV/26-27/0842&lt;/VOUCHERNUMBER&gt;
+            &lt;PARTYLEDGERNAME&gt;Acme Precision Auto Pvt Ltd&lt;/PARTYLEDGERNAME&gt;
+          &lt;/VOUCHER&gt;
+        &lt;/TALLYMESSAGE&gt;
+      &lt;/REQUESTDATA&gt;
+    &lt;/IMPORTDATA&gt;
+  &lt;/BODY&gt;
+&lt;/ENVELOPE&gt;</code></pre>
+              <p>Notice the <code>REMOTEID</code> attribute inside the <code>VOUCHER</code> tag. Because your cloud ERP stamps every invoice with its deterministic primary UUID, retrying a timed-out HTTP call never double-posts sales figures inside your trial balance. Just as critical is handling edge-case exceptions gracefully when accountants rename customer ledgers or lock financial periods inside Tally:</p>
+              <div class="table-responsive my-4">
+                <table class="table table-dark table-striped table-bordered border-secondary fs-7">
+                  <thead class="text-info">
+                    <tr>
+                      <th>Tally XML Exception</th>
+                      <th>Why Naive Connectors Fail</th>
+                      <th>Production Outbox Fix</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-bold text-warning">Ledger Does Not Exist</td>
+                      <td>Sales voucher fails silently when a new dealer was created on mobile CRM before master sync.</td>
+                      <td>Connector automatically creates missing Sundry Debtor ledger (with GSTIN + State) prior to voucher commit.</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-bold text-warning">Company Closed / Tally PC Off</td>
+                      <td>Web billing screen hangs waiting on local desktop LAN timeout.</td>
+                      <td>Cloud ERP commits billing in milliseconds to PostgreSQL; local Windows service replays pending queue on reconnect.</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-bold text-warning">Tax &amp; Round-Off Penny Variance</td>
+                      <td>One-paisa rounding mismatch causes GST portal / Tally GSTR-1 discrepancy.</td>
+                      <td>Sync exact tax breakup plus explicit <code>Round Off</code> ledger line inside the XML ledger entries list; also see <a href="./einvoice-eway-bill-api-integration-guide.html" class="text-cyan text-decoration-underline">automated E-Invoice IRN APIs</a> and <a href="./whatsapp-erp-crm-integration-guide.html" class="text-cyan text-decoration-underline">WhatsApp dispatch notifications</a>.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>With this queue-first hybrid pattern, factory dispatches and field reps operate 24/7 from web browsers or Android apps while your Chartered Accountant retains 100% familiar statutory trial balances and audit trails inside TallyPrime.</p>
+            </section>
+
 
             <!-- FAQ Section -->
             <section id="faq-section" class="mb-5">
               <h2 class="h3 fw-bold text-white mb-4 border-start border-4 border-info ps-3">
-                Frequently Asked Questions
+                6. Frequently Asked Questions
               </h2>
               <div class="accordion accordion-flush" id="faqAccordion">
                 <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
@@ -706,7 +765,6 @@
         <div class="d-flex gap-3 mt-2 mt-md-0">
           <a href="./privacy.html" class="text-muted">Privacy Policy</a>
           <a href="./terms.html" class="text-muted">Terms of Service</a>
-          <a href="./sitemap.xml" class="text-muted">Sitemap</a>
         </div>
       </div>
     </div>
