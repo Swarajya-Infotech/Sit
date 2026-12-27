@@ -431,6 +431,15 @@ function initSwarajyaApp() {
       }
     }
 
+    // 2B. Universal DPDP Consent Verification Across All Form Types
+    const dpdpConsentBox = form.querySelector('input[type="checkbox"][required]');
+    if (dpdpConsentBox && !dpdpConsentBox.checked) {
+      showFormNotification("Please agree to our Privacy Policy and consent checkbox before submitting.", "error");
+      dpdpConsentBox.classList.add('is-invalid');
+      dpdpConsentBox.focus();
+      return;
+    }
+
     // 3. Client Session-Level Duplicate Submission Check (per page & short 30s window)
     const submissionKey = `${pageFilename}_${formTypeStr}_${data.phone || data.email || data.applicant_email || ""}`;
     try {

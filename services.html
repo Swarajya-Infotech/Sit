@@ -1397,7 +1397,15 @@
                 <div class="col-12">
                   <input type="text" name="message" class="form-control bg-dark text-white border-secondary form-control-sm" placeholder="Briefly describe modules needed (e.g. GST billing, Flutter app, Chakan plant ERP)..." aria-label="Brief Requirement">
                 </div>
-              </form>
+              <div class="col-12">
+                <div class="form-check mt-1 mb-0 text-start">
+              <input class="form-check-input" type="checkbox" id="dpdpConsent_form_1" name="dpdpConsent" value="accepted" required>
+              <label class="form-check-label fs-8 text-muted" for="dpdpConsent_form_1">
+                I agree to the <a href="./privacy.html" class="text-cyan text-decoration-underline" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and consent to be contacted regarding this inquiry.
+              </label>
+            </div>
+              </div>
+            </form>
             </div>
           </div>
         </div>
@@ -1475,6 +1483,12 @@
               <input type="hidden" name="formType" value="newsletter">
               <input type="email" name="email" class="form-control bg-dark border-secondary text-white" placeholder="Enter your email" required aria-label="Newsletter Email Input">
               <button class="btn btn-swarajya-primary" type="submit" aria-label="Subscribe to Newsletter"><i class="bi bi-send-fill"></i></button>
+            </div>
+            <div class="form-check mt-2 mb-0 text-start">
+              <input class="form-check-input" type="checkbox" id="dpdpConsent_newsletterForm_2" name="dpdpConsent" value="accepted" required>
+              <label class="form-check-label fs-8 text-muted" for="dpdpConsent_newsletterForm_2">
+                I agree to the <a href="./privacy.html" class="text-cyan text-decoration-underline" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and consent to be contacted regarding this inquiry.
+              </label>
             </div>
           </form>
           <button type="button" class="btn btn-swarajya-outline btn-sm w-100" data-bs-toggle="modal" data-bs-target="#demoModal">
@@ -1554,6 +1568,12 @@
               </div>
               Swarajya Infotech uses your contact details strictly to evaluate your technical requirements and provide consultation or quotation. We respect your confidentiality and never share data with third parties. By submitting, you agree to our <a href="./privacy.html" class="text-cyan text-decoration-underline" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
             </div>
+            <div class="form-check mb-3 mt-2 text-start">
+              <input class="form-check-input" type="checkbox" id="dpdpConsent_swarajyaContactForm_3" name="dpdpConsent" value="accepted" required>
+              <label class="form-check-label fs-8 text-muted" for="dpdpConsent_swarajyaContactForm_3">
+                I agree to the <a href="./privacy.html" class="text-cyan text-decoration-underline" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and consent to be contacted regarding this inquiry.
+              </label>
+            </div>
             <button type="submit" class="btn btn-swarajya-primary w-100 py-2 mt-2">
               <i class="bi bi-send-fill me-2"></i>Submit Booking Request
             </button>
@@ -1579,7 +1599,7 @@
   <script defer src="./assets/js/bootstrap.bundle.min.js"></script>
   <script defer src="./assets/js/aos.js"></script>
   <script defer src="./assets/js/main.js"></script>
-  <script defer src="./assets/js/custom.js?v=20261223"></script>
+  <script defer src="./assets/js/custom.js?v=20261227"></script>
 
 </body>
 </html>
