@@ -3,7 +3,7 @@
 
 > **Official Website:** [https://swarajyainfotech.in](https://swarajyainfotech.in)  
 > **Headquarters:** Pune, Maharashtra, India  
-> **Contact:** [+91 9404190417](tel:+919404190417) | [sales.swarajyainfotech@gmail.com](mailto:sales.swarajyainfotech@gmail.com)  
+> **Contact:** [+91 9404190417](tel:+919404190417) | [sales@swarajyainfotech.in](mailto:sales@swarajyainfotech.in)  
 > **LinkedIn:** [Swarajya Infotech on LinkedIn](https://www.linkedin.com/company/swarajya-info-tech/)
 
 ---

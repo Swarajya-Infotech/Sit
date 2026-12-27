@@ -1,0 +1,28 @@
+{
+  "name": "SWARAJYA INFOTECH — Custom Software & Enterprise IT",
+  "short_name": "Swarajya Infotech",
+  "description": "Gov. Registered custom software, ERP & CRM, GST billing, industrial PLC/weighbridge automation, web and mobile app engineering in Pune, Maharashtra.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b19",
+  "theme_color": "#0ea5e9",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/assets/img/logo-110.webp",
+      "sizes": "110x110",
+      "type": "image/webp"
+    },
+    {
+      "src": "/assets/img/logo-220.webp",
+      "sizes": "220x220",
+      "type": "image/webp"
+    },
+    {
+      "src": "/Logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
