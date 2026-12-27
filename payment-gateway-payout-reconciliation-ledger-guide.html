@@ -122,7 +122,7 @@
         "cssSelector": [
           "h1",
           ".lead",
-          ".aeo-summary"
+          ".page-intro"
         ]
       }
     },
@@ -317,7 +317,7 @@
           </h1>
 
           <p class="lead text-light-secondary mb-4 fs-5">
-            Why simple payment status flags fail real finance audits—and how engineering teams build immutable double-entry PostgreSQL ledgers, idempotent Razorpay/Stripe/UPI webhook receivers, and automated UTR settlement matching.
+            Why simple payment status flags fail real finance audits, and how engineering teams build immutable double-entry PostgreSQL ledgers, idempotent Razorpay/Stripe/UPI webhook receivers, and automated UTR settlement matching.
           </p>
 
           <div class="d-flex flex-wrap align-items-center justify-content-between py-3 border-top border-bottom border-secondary border-opacity-25 mb-4 gap-3 text-muted fs-7">
@@ -341,16 +341,16 @@
             <img src="./assets/img/blog/payment_reconciliation_ledger_guide.webp" alt="Two software engineers reviewing financial SQL ledger tables and payment webhook logs on dual monitors in a bright office" width="1200" height="630" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-info fs-5 me-2"></i>
-              <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Key Takeaways</h2>
+              <h2 class="h5 fw-bold text-white mb-0">Summary &amp; Key Points</h2>
             </div>
             <p class="text-light fs-7 mb-3">
               Zero-drift payment reconciliation replaces mutable order status flags with an append-only double-entry SQL ledger in integer minor units, idempotent webhook ingestion keyed by gateway event ID, and automated three-way settlement matching across ERP invoices, gateway payouts, and bank UTR credits.
             </p>
             <div class="row g-2">
-              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Store every monetary line in integer paisa/cents (BIGINT)—never float or double precision decimals.</span></div></div>
+              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Store every monetary line in integer paisa/cents (BIGINT), never float or double precision decimals.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Isolate customer capture, gateway MDR fees, GST on processing fees, refunds, and bank payouts across dedicated clearing accounts.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Guarantee webhook idempotency using unique gateway event constraints + transactional outbox processing.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Reconcile daily bank UTR deposits automatically against settled payment batches and push clean journal vouchers to ERP or Tally.</span></div></div>
@@ -384,7 +384,7 @@
                 1. Why Simple <code>status = 'paid'</code> Checkout Code Fails Month-End Finance Audits
               </h2>
               <p>Most SaaS and e-commerce MVPs handle payments cleanly on day one: redirect the customer to Stripe, Razorpay, or a UPI QR intent, verify the success callback, and flip <code>orders.payment_status = 'paid'</code> in the database. During testing with ten transactions, everything looks spotless.</p>
-              <p>Six months later—when your platform processes thousands of UPI micropayments, international card captures, partial refunds, chargeback holds, and T+2 batched bank settlements—your accounting team discovers a painful ₹42,000 unexplained gap between order dashboards and actual bank statements. Worse, two identical webhook retries fired within 40 milliseconds both credited the same customer wallet twice because the endpoint lacked transactional idempotency.</p>
+              <p>Six months later, when your platform processes thousands of UPI micropayments, international card captures, partial refunds, chargeback holds, and T+2 batched bank settlements, your accounting team discovers a painful ₹42,000 unexplained gap between order dashboards and actual bank statements. Worse, two identical webhook retries fired within 40 milliseconds both credited the same customer wallet twice because the endpoint lacked transactional idempotency.</p>
               <p>Gateway payouts rarely equal gross customer charges. Razorpay deducts 2% MDR plus 18% GST on that fee; Stripe withholds multi-currency FX conversion spreads; UPI reversals settle back asynchronously days after the original invoice. Without a deterministic <strong>multi-gateway reconciliation engine</strong>, finance teams burn days every month cross-checking downloaded CSV spreadsheets line by line.</p>
             </section>
 
@@ -431,7 +431,7 @@
                   </tbody>
                 </table>
               </div>
-              <p>Notice how splitting <code>Gateway_Receivable_Clearing</code> from <code>Operating_Bank_Account</code> immediately reveals where money sits at any second. When a customer pays ₹10,000 via UPI on Friday night, your system credits Customer Accounts Receivable ₹10,000 and debits Gateway Clearing ₹10,000. When Monday's bank settlement lands via UTR minus ₹118 processing cost (₹100 fee + ₹18 GST), your ledger debits Bank ₹9,882, debits Fee Expense ₹100, debits GST Input ₹18, and credits Gateway Clearing ₹10,000—zeroing the clearing balance cleanly.</p>
+              <p>Notice how splitting <code>Gateway_Receivable_Clearing</code> from <code>Operating_Bank_Account</code> immediately reveals where money sits at any second. When a customer pays ₹10,000 via UPI on Friday night, your system credits Customer Accounts Receivable ₹10,000 and debits Gateway Clearing ₹10,000. When Monday's bank settlement lands via UTR minus ₹118 processing cost (₹100 fee + ₹18 GST), your ledger debits Bank ₹9,882, debits Fee Expense ₹100, debits GST Input ₹18, and credits Gateway Clearing ₹10,000, zeroing the clearing balance cleanly.</p>
             </section>
 
             <section id="idempotent-webhooks-sql" class="mb-5">
@@ -467,13 +467,13 @@ CREATE TABLE journal_lines (
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 4. Three-Way Settlement Matching Across Gateways, Bank Statements &amp; ERP
               </h2>
-              <p>True financial reliability requires reconciling three independent sources of truth rather than trusting webhooks alone—because webhooks can miss silent server outages if you do not run scheduled pull sweeps:</p>
+              <p>True financial reliability requires reconciling three independent sources of truth rather than trusting webhooks alone, because webhooks can miss silent server outages if you do not run scheduled pull sweeps:</p>
               <ul>
-                <li><strong class="text-white">Source 1 — Internal Checkout &amp; Invoice Intent:</strong> Your ERP or SaaS application's customer order total, tax breakdown, and payment intent reference.</li>
-                <li><strong class="text-white">Source 2 — Gateway Settlement Reconciliation API:</strong> Overnight polling jobs calling Stripe Balance Transactions or Razorpay Settlements API to pull exact payout batches, net fees, taxes, and chargeback adjustments.</li>
-                <li><strong class="text-white">Source 3 — Bank Account UTR Feed:</strong> Automated corporate bank MT940, CAMT.053, or SFTP statement imports confirming that the exact net settlement UTR actually landed inside the operating bank account.</li>
+                <li><strong class="text-white">Source 1, Internal Checkout &amp; Invoice Intent:</strong> Your ERP or SaaS application's customer order total, tax breakdown, and payment intent reference.</li>
+                <li><strong class="text-white">Source 2, Gateway Settlement Reconciliation API:</strong> Overnight polling jobs calling Stripe Balance Transactions or Razorpay Settlements API to pull exact payout batches, net fees, taxes, and chargeback adjustments.</li>
+                <li><strong class="text-white">Source 3, Bank Account UTR Feed:</strong> Automated corporate bank MT940, CAMT.053, or SFTP statement imports confirming that the exact net settlement UTR actually landed inside the operating bank account.</li>
               </ul>
-              <p>Whenever a customer reports a debited UPI amount that missed real-time callback confirmation, the hourly pull sweeper catches the orphaned authorization, writes the balanced journal entry idempotently, and dispatches instant confirmation via our <a href="./whatsapp-erp-crm-integration-guide.html" class="text-cyan text-decoration-underline">WhatsApp ERP and CRM automation pipeline</a>—saving support desks hours of manual ticket triage.</p>
+              <p>Whenever a customer reports a debited UPI amount that missed real-time callback confirmation, the hourly pull sweeper catches the orphaned authorization, writes the balanced journal entry idempotently, and dispatches instant confirmation via our <a href="./whatsapp-erp-crm-integration-guide.html" class="text-cyan text-decoration-underline">WhatsApp ERP and CRM automation pipeline</a>, saving support desks hours of manual ticket triage.</p>
             </section>
 
             <section id="tally-erp-closing-alerts" class="mb-5">
@@ -483,7 +483,7 @@ CREATE TABLE journal_lines (
               <p>Real finance operations rarely look like happy-path single captures. When a wholesale buyer cancels three line items out of ten after paying via card or UPI, naive code simply flips the order back to <code>partially_refunded</code> without creating offsetting fee and tax postings. Depending on your gateway contract, processing MDR fees may not be refunded back to the merchant even when principal revenue returns to the customer.</p>
               <p>Inside an append-only ledger, partial refunds reverse only the unearned portion of <code>Revenue_Receivable</code> and reduce <code>Gateway_Clearing</code> by the refundable minor units, while separately posting disputed chargebacks into a dedicated <code>Dispute_Hold_Escrow</code> asset account until arbitration concludes. If a buyer wins a UPI dispute sixty days later, clearing escrow immediately moves the loss into <code>Chargeback_Writeoff</code> without touching closed monthly tax summaries.</p>
               <p>Instead of waiting until the 30th of the month to hunt for broken transactions, execute an automated nightly closing assertion at 11:30 PM IST. This check sums every Gateway Clearing account older than T+3 days, pins USD-to-INR FX conversion spreads into dedicated FX variance lines, and verifies zero unmatched UTR deposits or stuck pending captures remain.</p>
-              <p>For Indian B2B distributors and SaaS companies maintaining statutory books inside Tally alongside web operations, our <a href="./tally-prime-vs-custom-erp-guide.html" class="text-cyan text-decoration-underline">Tally Prime XML and custom ERP sync bridge</a> posts clean daily summary vouchers—separating gross sales receipts, gateway MDR deductions, GST input credits on processing charges, and net bank deposits automatically so chartered accountants reconcile monthly GST returns in minutes rather than days.</p>
+              <p>For Indian B2B distributors and SaaS companies maintaining statutory books inside Tally alongside web operations, our <a href="./tally-prime-vs-custom-erp-guide.html" class="text-cyan text-decoration-underline">Tally Prime XML and custom ERP sync bridge</a> posts clean daily summary vouchers, separating gross sales receipts, gateway MDR deductions, GST input credits on processing charges, and net bank deposits automatically so chartered accountants reconcile monthly GST returns in minutes rather than days.</p>
             </section>
 
 

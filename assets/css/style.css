@@ -1047,7 +1047,7 @@ body.light-mode .blog-card-badge {
   color: var(--text-secondary);
 }
 
-.quick-answer-card {
+.summary-card {
   background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(6, 182, 212, 0.04) 100%);
   border-left: 4px solid var(--primary);
   border-top: 1px solid var(--border);
@@ -1056,8 +1056,8 @@ body.light-mode .blog-card-badge {
   border-radius: 12px;
   padding: 24px;
 }
-[data-theme="light"] .quick-answer-card,
-body.light-mode .quick-answer-card {
+[data-theme="light"] .summary-card,
+body.light-mode .summary-card {
   background: linear-gradient(135deg, rgba(255, 122, 0, 0.08) 0%, rgba(255, 194, 71, 0.05) 100%);
   border-left-color: var(--primary);
 }

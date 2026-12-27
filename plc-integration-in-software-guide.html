@@ -31,7 +31,6 @@
   <meta name="author" content="Prasad Nimbalkar">
   <link rel="canonical" href="https://swarajyainfotech.in/plc-integration-in-software-guide.html">
 
-  <!-- Geo & International Hreflang -->
   <link rel="alternate" hreflang="en-in" href="https://swarajyainfotech.in/plc-integration-in-software-guide.html">
   <link rel="alternate" hreflang="en-us" href="https://swarajyainfotech.in/plc-integration-in-software-guide.html">
   <link rel="alternate" hreflang="en-gb" href="https://swarajyainfotech.in/plc-integration-in-software-guide.html">
@@ -133,7 +132,7 @@
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
-          ".aeo-summary",
+          ".page-intro",
           "h1"
         ]
       },
@@ -279,7 +278,7 @@
           "name": "Can old machines with non-Ethernet PLCs (RS-232 or RS-485 serial only) still be integrated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Older Delta, Mitsubishi FX, and legacy controllers without RJ45 Ethernet ports connect seamlessly using industrial RS-485-to-Ethernet converters (such as Moxa NPort or isolated industrial gateways) or direct USB-to-RS485 interfaces connected to a shop-floor mini-PC running our edge collector service."
+            "text": "Yes. Older Delta, Mitsubishi FX, and legacy controllers without RJ45 Ethernet ports connect directly using industrial RS-485-to-Ethernet converters (such as Moxa NPort or isolated industrial gateways) or direct USB-to-RS485 interfaces connected to a shop-floor mini-PC running our edge collector service."
           }
         },
         {
@@ -459,20 +458,19 @@
             <img height="630" width="1200" src="./assets/img/blog/plc_integration_in_software_guide.webp" alt="Software automation engineer connecting a laptop to an industrial PLC control panel on a manufacturing shop floor" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <!-- AEO Quick Answer Box -->
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-cyan aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-cyan page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-warning fs-5 me-2"></i>
               <h2 class="h5 fw-bold text-white mb-0">Fast Answer &bull; How PLC Integration Works Across All Software</h2>
             </div>
             <p class="text-light fs-7 mb-3">
-              <strong>PLC integration in software</strong> bridges shop-floor controllers (Siemens, Allen-Bradley, Delta, Mitsubishi, Omron) with business applications like ERP, MES, Tally Prime, billing software, SQL/PostgreSQL databases, and cloud dashboards. Instead of polling raw registers directly from an ERP, a lightweight Edge Middleware reads tags via OPC UA, Modbus TCP/RTU, S7comm, or EtherNet/IP, buffers packets locally with Store-and-Forward resilience, and pushes clean transactions upward via REST APIs, XML, or MQTT—giving real-time visibility with zero machine downtime and zero recurring tag licenses.
+              <strong>PLC integration in software</strong> bridges shop-floor controllers (Siemens, Allen-Bradley, Delta, Mitsubishi, Omron) with business applications like ERP, MES, Tally Prime, billing software, SQL/PostgreSQL databases, and cloud dashboards. Instead of polling raw registers directly from an ERP, a lightweight Edge Middleware reads tags via OPC UA, Modbus TCP/RTU, S7comm, or EtherNet/IP, buffers packets locally with Store-and-Forward resilience, and pushes clean transactions upward via REST APIs, XML, or MQTT, giving real-time visibility with zero machine downtime and zero recurring tag licenses.
             </p>
             <div class="row g-2">
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Works across ERP, MES, Tally Prime, custom GST billing, web dashboards &amp; Flutter mobile apps.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Supports OPC UA, Modbus TCP/RTU, Siemens S7, Rockwell EtherNet/IP, and MQTT Sparkplug B.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Local Store-and-Forward SQLite caching guarantees zero lost records during internet or power cuts.</span></div></div>
-              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>100% source code ownership—eliminating ₹4L–₹18L third-party Kepware &amp; SCADA tag fees.</span></div></div>
+              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>100% source code ownership, eliminating ₹4L–₹18L third-party Kepware &amp; SCADA tag fees.</span></div></div>
             </div>
           </div>
 
@@ -509,7 +507,7 @@
                 1. The Real Problem on Factory Floors: Great Machines Trapped in Offline Silos
               </h2>
               <p>
-                Walk into almost any high-output plant across India—whether it is an automotive stamping unit in Chakan, a chemical batching facility in Ankleshwar, a textile mill in Coimbatore, or a food packaging line in Baddi—and you see the exact same contradiction. Inside the control panels, ₹40-lakh automated lines run smoothly on Siemens, Allen-Bradley, or Delta PLCs, counting cycles down to the millisecond, tracking exact temperatures, and controlling servo drives with pinpoint accuracy.
+                Walk into almost any high-output plant across India, whether it is an automotive stamping unit in Chakan, a chemical batching facility in Ankleshwar, a textile mill in Coimbatore, or a food packaging line in Baddi, and you see the exact same contradiction. Inside the control panels, ₹40-lakh automated lines run smoothly on Siemens, Allen-Bradley, or Delta PLCs, counting cycles down to the millisecond, tracking exact temperatures, and controlling servo drives with pinpoint accuracy.
               </p>
               <p>
                 Yet three steps away from that panel, an operator stands with a grease-stained clipboard, copies numbers off a 7-inch HMI screen onto paper, and walks it to a data entry clerk who types those figures into Tally Prime, SAP, or Excel the next morning.
@@ -518,10 +516,10 @@
                 I have lost count of how many plant heads have told me over shop-floor tea: <em>"We spent ₹3 Crore on new machinery and ₹25 Lakhs on ERP software, so why am I still finding out about a 3-hour press breakdown fourteen hours late?"</em>
               </p>
               <p>
-                The missing piece isn't another machine or another expensive ERP module. It is <strong>PLC integration in software</strong>—the engineering bridge that lets your physical PLCs talk directly, safely, and automatically to every piece of business software your company relies on.
+                The missing piece isn't another machine or another expensive ERP module. It is <strong>PLC integration in software</strong>, the engineering bridge that lets your physical PLCs talk directly, safely, and automatically to every piece of business software your company relies on.
               </p>
               <p>
-                And let's be honest about why many earlier PLC-to-software attempts failed in Indian factories. Usually, someone plugged a cheap ₹250 USB cable into an ungrounded control panel, ran a flaky Visual Basic script from 2009 on a dusty office Windows 7 desktop, watched the driver hang whenever a heavy welding transformer kicked in, and eventually went back to paper. Done properly—with isolated industrial gateways, store-and-forward edge buffering, and modern typed code—PLC software integration runs quietly 24/7 for years without losing a single cycle count.
+                And let's be honest about why many earlier PLC-to-software attempts failed in Indian factories. Usually, someone plugged a cheap ₹250 USB cable into an ungrounded control panel, ran a flaky Visual Basic script from 2009 on a dusty office Windows 7 desktop, watched the driver hang whenever a heavy welding transformer kicked in, and eventually went back to paper. Done properly, with isolated industrial gateways, store-and-forward edge buffering, and modern typed code, PLC software integration runs quietly 24/7 for years without losing a single cycle count.
               </p>
             </section>
 
@@ -595,7 +593,7 @@
               </div>
 
               <p>
-                Notice the golden architectural rule in row one: <strong>never connect an ERP like SAP or Tally Prime directly to raw millisecond PLC tag polling.</strong> If an accounting server stalls during backup or someone reboots the office Tally PC, your machine line must never feel it—and vice versa, a noisy temperature sensor writing 3,600 rows an hour shouldn't bloat your financial ledger tables. Let an edge historian store fast telemetry, and send clean business transactions upward.
+                Notice the golden architectural rule in row one: <strong>never connect an ERP like SAP or Tally Prime directly to raw millisecond PLC tag polling.</strong> If an accounting server stalls during backup or someone reboots the office Tally PC, your machine line must never feel it, and vice versa, a noisy temperature sensor writing 3,600 rows an hour shouldn't bloat your financial ledger tables. Let an edge historian store fast telemetry, and send clean business transactions upward.
               </p>
             </section>
 
@@ -608,7 +606,7 @@
                 When a factory hires an IT vendor who has only ever built e-commerce websites, the first shock they hit is hardware diversity. One bay has brand-new Siemens S7-1500 controllers on Profinet; two aisles over, an imported Taiwanese machine runs a 2014 Mitsubishi FX3U with only an RS-422 programming port; and the packaging line uses compact Delta DVP PLCs talking Modbus RTU.
               </p>
               <p>
-                You cannot force a 20-year-old machine to suddenly speak REST JSON—so your integration software has to speak every major industrial dialect fluently:
+                You cannot force a 20-year-old machine to suddenly speak REST JSON, so your integration software has to speak every major industrial dialect fluently:
               </p>
 
               <div class="table-responsive my-4">
@@ -656,7 +654,7 @@
                       <td class="fw-bold text-primary">MQTT (Sparkplug B)</td>
                       <td>Edge Gateways, IIoT Bridges (Node-RED, C# Edge, Advantech)</td>
                       <td>TCP/TLS over LAN / 4G</td>
-                      <td>Lightweight publish-subscribe architecture with last-will disconnect alerts—ideal for pushing multi-plant data to AWS/Azure cloud apps.</td>
+                      <td>Lightweight publish-subscribe architecture with last-will disconnect alerts, ideal for pushing multi-plant data to AWS/Azure cloud apps.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -716,10 +714,10 @@
                 5. Real Engineering Implementation: Reading Modbus TCP &amp; Fixing Word-Order Bugs
               </h2>
               <p>
-                One bug trips up nearly every software developer connecting to a PLC or digital weighbridge for the first time: <strong>IEEE 754 32-bit Floating Point Word Swapping</strong>. PLCs store data in 16-bit registers (`ushort`). A floating-point batch weight like `482.55 kg` spans two consecutive 16-bit registers—and Siemens, Delta, and Modicon devices frequently store the High Word and Low Word in opposite order compared to standard x86 Windows/Linux CPUs!
+                One bug trips up nearly every software developer connecting to a PLC or digital weighbridge for the first time: <strong>IEEE 754 32-bit Floating Point Word Swapping</strong>. PLCs store data in 16-bit registers (`ushort`). A floating-point batch weight like `482.55 kg` spans two consecutive 16-bit registers, and Siemens, Delta, and Modicon devices frequently store the High Word and Low Word in opposite order compared to standard x86 Windows/Linux CPUs!
               </p>
               <p>
-                If you ignore word-order endianness, your software won't crash—it will quietly insert `1.42E-38 kg` or `99482104 kg` into your ERP invoice. Here is a real, clean C# (.NET) worker snippet demonstrating resilient Modbus TCP reading, explicit word-swap decoding, and safe database persistence:
+                If you ignore word-order endianness, your software won't crash, it will quietly insert `1.42E-38 kg` or `99482104 kg` into your ERP invoice. Here is a real, clean C# (.NET) worker snippet demonstrating resilient Modbus TCP reading, explicit word-swap decoding, and safe database persistence:
               </p>
 
               <div class="glass-card p-3 rounded-4 my-3 font-monospace fs-8 text-light overflow-auto">
@@ -779,7 +777,7 @@
               <ol class="d-flex flex-column gap-2 text-light-secondary ps-3">
                 <li><strong class="text-white">PLC Weighbridge &amp; Batch-Fill Lock:</strong> When a tanker or jumbo bag hits target fill weight, the PLC sets a `Batch_Ready` flag and locks the discharge valve until verified.</li>
                 <li><strong class="text-white">Instant Barcode Sticker Generation:</strong> Our C# middleware detects the rising edge on `Batch_Ready`, pulls part number and heat code from the active work order, and streams raw ZPL/TSPL commands straight to a Zebra/TSC thermal printer at the packing table.</li>
-                <li><strong class="text-white">One-Click Tally Prime Sync:</strong> Every verified production receipt or dispatch note pushes cleanly over Tally's local XML HTTP Server (Port `9000`) to generate Stock Journals or Sales Vouchers—no duplicate entry by accounts clerks, and zero manual typos on HSN codes or weights.</li>
+                <li><strong class="text-white">One-Click Tally Prime Sync:</strong> Every verified production receipt or dispatch note pushes cleanly over Tally's local XML HTTP Server (Port `9000`) to generate Stock Journals or Sales Vouchers, no duplicate entry by accounts clerks, and zero manual typos on HSN codes or weights.</li>
               </ol>
               <p>
                 For plants wanting full shop-floor scheduling alongside PLC signals, see our <a href="./mes-manufacturing-execution-system-pune-guide.html" class="text-cyan text-decoration-underline">Manufacturing Execution System (MES) &amp; Shop-Floor Guide</a> and <a href="./custom-label-printing-software.html" class="text-cyan text-decoration-underline">Custom Label Printing Software Guide</a>.
@@ -891,7 +889,7 @@
                   </h3>
                   <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
                     <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
-                      No—never connect an accounting ERP directly to raw millisecond PLC tag polling. High-frequency requests can bog down the PLC scan cycle or overload ERP tables. Always place an Edge Middleware or MES Historian layer between the PLC and ERP to capture fast machine telemetry locally and push clean, verified batch summaries (job completion, weight, scrap, downtime) upward.
+                      No, never connect an accounting ERP directly to raw millisecond PLC tag polling. High-frequency requests can bog down the PLC scan cycle or overload ERP tables. Always place an Edge Middleware or MES Historian layer between the PLC and ERP to capture fast machine telemetry locally and push clean, verified batch summaries (job completion, weight, scrap, downtime) upward.
                     </div>
                   </div>
                 </div>
@@ -943,7 +941,7 @@
                   </h3>
                   <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#faqAccordion">
                     <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
-                      Yes. Older Delta, Mitsubishi FX, and legacy controllers without RJ45 Ethernet ports connect seamlessly using industrial RS-485-to-Ethernet converters (such as Moxa NPort or isolated industrial gateways) or direct USB-to-RS485 interfaces connected to a shop-floor mini-PC running our edge collector service.
+                      Yes. Older Delta, Mitsubishi FX, and legacy controllers without RJ45 Ethernet ports connect directly using industrial RS-485-to-Ethernet converters (such as Moxa NPort or isolated industrial gateways) or direct USB-to-RS485 interfaces connected to a shop-floor mini-PC running our edge collector service.
                     </div>
                   </div>
                 </div>
@@ -956,7 +954,7 @@
                   </h3>
                   <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7" data-bs-parent="#faqAccordion">
                     <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
-                      Enterprise OPC servers and per-tag SCADA/MES suites often require ₹4 Lakhs to ₹18 Lakhs in upfront plus annual recurring seat/tag licensing. A custom-built C#/.NET or Python Edge Middleware + Web/ERP integration built by Swarajya Infotech starts around ₹45,000 to ₹2,20,000 depending on machine count and target ERP/billing workflows—with 100% source code ownership and zero recurring license fees.
+                      Enterprise OPC servers and per-tag SCADA/MES suites often require ₹4 Lakhs to ₹18 Lakhs in upfront plus annual recurring seat/tag licensing. A custom-built C#/.NET or Python Edge Middleware + Web/ERP integration built by Swarajya Infotech starts around ₹45,000 to ₹2,20,000 depending on machine count and target ERP/billing workflows, with 100% source code ownership and zero recurring license fees.
                     </div>
                   </div>
                 </div>
@@ -1052,8 +1050,7 @@
           </ul>
         </div>
 
-<!-- PILLAR6-SERVICE-CTA -->
-        <div class="quick-answer-card my-4">
+        <div class="summary-card my-4">
           <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
             <div>
               <span class="badge-swarajya text-cyan mb-2 d-inline-block"><i class="bi bi-briefcase-fill me-1"></i> Official Swarajya Infotech Service</span>

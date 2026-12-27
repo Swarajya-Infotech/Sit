@@ -24,7 +24,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
   <title>GS1 Digital Link QR &amp; ERP POS Migration Engineering Guide</title>
-  <meta name="description" content="Engineering guide for GS1 Digital Link 2D QR codes in legacy POS &amp; ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO &amp; thermal dual-label sync.">
+  <meta name="description" content="Engineering guide for GS1 Digital Link 2D QR codes in legacy POS &amp; ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO &amp; thermal dual-label">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="author" content="Prasad Nimbalkar">
   <link rel="canonical" href="https://swarajyainfotech.in/gs1-digital-link-qr-erp-pos-guide.html">
@@ -38,7 +38,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://swarajyainfotech.in/gs1-digital-link-qr-erp-pos-guide.html">
   <meta property="og:title" content="GS1 Digital Link QR &amp; ERP POS Migration Engineering Guide">
-  <meta property="og:description" content="Engineering guide for GS1 Digital Link 2D QR codes in legacy POS &amp; ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO &amp; thermal dual-label sync.">
+  <meta property="og:description" content="Engineering guide for GS1 Digital Link 2D QR codes in legacy POS &amp; ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO &amp; thermal dual-label">
   <meta property="og:image" content="https://swarajyainfotech.in/assets/img/blog/gs1_digital_link_qr_erp_pos_guide.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -49,7 +49,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@SWARAJYAINFOTE">
   <meta name="twitter:title" content="GS1 Digital Link QR &amp; ERP POS Migration Engineering Guide">
-  <meta name="twitter:description" content="Engineering guide for GS1 Digital Link 2D QR codes in legacy POS &amp; ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO &amp; thermal dual-label sync.">
+  <meta name="twitter:description" content="Engineering guide for GS1 Digital Link 2D QR codes in legacy POS &amp; ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO &amp; thermal dual-label">
   <meta name="twitter:image" content="https://swarajyainfotech.in/assets/img/blog/gs1_digital_link_qr_erp_pos_guide.webp">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -122,7 +122,7 @@
         "cssSelector": [
           "h1",
           ".lead",
-          ".aeo-summary"
+          ".page-intro"
         ]
       }
     },
@@ -341,17 +341,17 @@
             <img src="./assets/img/blog/gs1_digital_link_qr_erp_pos_guide.webp" alt="Indian supply-chain engineer and warehouse supervisor scanning a 2D QR carton label with a rugged handheld scanner beside an ERP laptop" width="1200" height="630" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-info fs-5 me-2"></i>
-              <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Key Takeaways</h2>
+              <h2 class="h5 fw-bold text-white mb-0">Summary &amp; Key Points</h2>
             </div>
             <p class="text-light fs-7 mb-3">
-              Migrating legacy retail POS and warehouse ERPs to GS1 Digital Link 2D QR codes requires deterministic local URI and element-string parsing under 2 milliseconds—extracting GTIN (01), batch/lot (10), and expiry (17) offline without blocking billing lanes on external HTTP calls.
+              Migrating legacy retail POS and warehouse ERPs to GS1 Digital Link 2D QR codes requires deterministic local URI and element-string parsing under 2 milliseconds, extracting GTIN (01), batch/lot (10), and expiry (17) offline without blocking billing lanes on external HTTP calls.
             </p>
             <div class="row g-2">
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Parse both HTTP GS1 Digital Link URIs and raw ]Q3 GS1 Element Strings inside one deterministic POS state machine.</span></div></div>
-              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Extract GTIN (01), Lot/Batch (10), Expiry (17), and Serial (21) locally in memory—never make remote network lookups at checkout.</span></div></div>
+              <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Extract GTIN (01), Lot/Batch (10), Expiry (17), and Serial (21) locally in memory, never make remote network lookups at checkout.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Split single-row SKU tables into Product Master + Batch Inventory Ledger to support automated FIFO picks and expiry markdowns.</span></div></div>
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Keep dual-marking coexistence (1D EAN-13 + 2D GS1 QR) on Zebra/TSC thermal labels until all downstream distributors upgrade scanners.</span></div></div>
             </div>
@@ -384,7 +384,7 @@
                 1. Why Legacy Retail POS and Warehouse ERPs Choke on 2D GS1 QR Codes
               </h2>
               <p>For nearly four decades, supermarket checkout lanes and dispatch docks operated on simple arithmetic: read a 13-digit EAN-13 or 12-digit UPC-A 1D barcode over keyboard wedge, query <code>SELECT * FROM items WHERE barcode = ?</code>, and ring up the price. That lookup carried zero batch history, zero expiry date, and zero serial provenance.</p>
-              <p>With global retail and manufacturing supply chains moving toward <strong>GS1 Digital Link 2D QR codes</strong> ahead of the GS1 Sunrise transition, that single SQL query breaks instantly. When a cashier or forklift operator scans a modern 2D carton label, the scanner delivers a structured web URI such as <code>https://id.gs1.org/01/08901234567890/10/LOT48A?17=270630&amp;21=SN99214</code>—or an unformatted GS1 element string with ASCII Group Separator bytes (ASCII 29).</p>
+              <p>With global retail and manufacturing supply chains moving toward <strong>GS1 Digital Link 2D QR codes</strong> ahead of the GS1 Sunrise transition, that single SQL query breaks instantly. When a cashier or forklift operator scans a modern 2D carton label, the scanner delivers a structured web URI such as <code>https://id.gs1.org/01/08901234567890/10/LOT48A?17=270630&amp;21=SN99214</code>, or an unformatted GS1 element string with ASCII Group Separator bytes (ASCII 29).</p>
               <p>Naive POS software passes that entire 75-character string straight into the old item search box and throws a <em>"Product Not Found"</em> popup while the billing queue stalls. Worse, some developer teams attempt to forward every scan to an external HTTP GS1 resolver over store Wi-Fi, adding 300 to 900 milliseconds of latency per item during peak billing hours.</p>
             </section>
 
@@ -444,7 +444,7 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 3. Sub-2ms Offline Parser Architecture for Desktop &amp; Web Terminals
               </h2>
-              <p>At Swarajya Infotech, our billing and warehouse terminals parse incoming scanner buffers strictly in local memory—achieving sub-2-millisecond execution even when store internet goes offline. Instead of relying on bloated multi-megabyte client libraries, a lightweight dual-mode parser identifies whether the scanner input begins with an AIM symbology prefix (<code>]Q3</code> for QR GS1, <code>]d2</code> for GS1 DataMatrix) or an <code>http(s)://</code> GS1 Digital Link path.</p>
+              <p>At Swarajya Infotech, our billing and warehouse terminals parse incoming scanner buffers strictly in local memory, achieving sub-2-millisecond execution even when store internet goes offline. Instead of relying on bloated multi-megabyte client libraries, a lightweight dual-mode parser identifies whether the scanner input begins with an AIM symbology prefix (<code>]Q3</code> for QR GS1, <code>]d2</code> for GS1 DataMatrix) or an <code>http(s)://</code> GS1 Digital Link path.</p>
               <p>Path segments encode primary key identifiers like <code>/01/{gtin}/10/{batch}/21/{serial}</code>, while URL query parameters carry attributes such as <code>?17=270630</code>. Meanwhile, classic raw GS1 strings terminate variable-length AIs with ASCII 29 (<code></code>) unless they appear at the end of the payload.</p>
               <div class="p-3 p-md-4 rounded-4 bg-dark border border-secondary border-opacity-25 my-4 font-monospace fs-8 text-info" style="overflow-x:auto;">
 <pre class="mb-0"><code>// Deterministic GS1 Digital Link &amp; Element-String Parser Concept (.NET / TS)
@@ -469,7 +469,7 @@ function parseGs1Scan(rawInput) {
                 4. Upgrading ERP Tables &amp; Thermal Dual-Marking Coexistence
               </h2>
               <p>Parsing the 2D QR code is only half the engineering challenge; your ERP database must also know how to consume batch and expiry metadata cleanly without slowing billing queries. Most aging databases store stock as a single integer column on an <code>items</code> table.</p>
-              <p>To unlock genuine traceability, decouple catalog pricing from physical inventory batches using an immutable <strong>Lot Stock Ledger</strong>: keep static tax attributes (HSN code, GST slab, MRP master) in <code>product_master</code> while recording inward goods receipts (GRN), dynamic batch numbers, manufacturing dates, and expiry dates in <code>inventory_lots</code>. Whenever our <a href="./einvoice-eway-bill-api-integration-guide.html" class="text-cyan text-decoration-underline">automated GST E-Invoice and E-Way Bill pipeline</a> commits a tax invoice, it atomically deducts quantity against the scanned <code>lot_id</code>—creating an unbroken digital trail from factory line to customer cart.</p>
+              <p>To enable genuine traceability, decouple catalog pricing from physical inventory batches using an immutable <strong>Lot Stock Ledger</strong>: keep static tax attributes (HSN code, GST slab, MRP master) in <code>product_master</code> while recording inward goods receipts (GRN), dynamic batch numbers, manufacturing dates, and expiry dates in <code>inventory_lots</code>. Whenever our <a href="./einvoice-eway-bill-api-integration-guide.html" class="text-cyan text-decoration-underline">automated GST E-Invoice and E-Way Bill pipeline</a> commits a tax invoice, it atomically deducts quantity against the scanned <code>lot_id</code>, creating an unbroken digital trail from factory line to customer cart.</p>
               <p>On manufacturing packaging lines, supply chains still operate in a dual-world reality: modern retail outlets scan the GS1 Digital Link QR code, while smaller regional distributors still point 1D laser guns at cartons. Using our <a href="./custom-label-printing-software.html" class="text-cyan text-decoration-underline">custom ZPL and TSPL thermal label printing engine</a>, factories print a single composite shipping sticker containing both the legacy 1D ITF-14/EAN-13 barcode and the GS1 Digital Link QR code side by side from one unified ERP print command.</p>
             </section>
 
@@ -478,7 +478,7 @@ function parseGs1Scan(rawInput) {
                 5. Phased Factory &amp; Store Rollout Without Stopping Billing
               </h2>
               <p>Never flip retail or dispatch floors over in one chaotic weekend cutover. Start by deploying the non-breaking parser middleware so any existing POS screen silently accepts both old 13-digit EAN strings and new GS1 URIs into the same cart workflow.</p>
-              <p>Second, audit physical counter hardware: 1D red-line laser guns cannot read QR or DataMatrix symbols at all. Upgrade cashiers and warehouse gates progressively to CMOS 2D area imagers calibrated to output UTF-8 strings at high baud rates, paired with our <a href="./qr-code-solution-provider-pune.html" class="text-cyan text-decoration-underline">enterprise QR tracking workflows</a>. Once lot and expiry captures stabilize across receiving docks, enforce FIFO pick alerts and near-expiry POS warnings—turning regulatory readiness into measurable waste reduction and zero expired-goods write-offs.</p>
+              <p>Second, audit physical counter hardware: 1D red-line laser guns cannot read QR or DataMatrix symbols at all. Upgrade cashiers and warehouse gates progressively to CMOS 2D area imagers calibrated to output UTF-8 strings at high baud rates, paired with our <a href="./qr-code-solution-provider-pune.html" class="text-cyan text-decoration-underline">enterprise QR tracking workflows</a>. Once lot and expiry captures stabilize across receiving docks, enforce FIFO pick alerts and near-expiry POS warnings, turning regulatory readiness into measurable waste reduction and zero expired-goods write-offs.</p>
             </section>
 
 
@@ -495,7 +495,7 @@ function parseGs1Scan(rawInput) {
                   </h3>
                   <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                     <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
-                      A GS1 Digital Link QR encodes standardized supply-chain identifiers—such as GTIN (01), lot/batch (10), expiry date (17), and serial number (21)—inside a structured web URI path. A consumer smartphone opens product information in a browser, while retail POS and factory ERP software parse the embedded identifiers offline in milliseconds.
+                      A GS1 Digital Link QR encodes standardized supply-chain identifiers, such as GTIN (01), lot/batch (10), expiry date (17), and serial number (21), inside a structured web URI path. A consumer smartphone opens product information in a browser, while retail POS and factory ERP software parse the embedded identifiers offline in milliseconds.
                     </div>
                   </div>
                 </div>
@@ -519,7 +519,7 @@ function parseGs1Scan(rawInput) {
                   </h3>
                   <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
                     <div class="accordion-body text-light-secondary fs-7 border-top border-secondary border-opacity-25">
-                      No. Older red-laser 1D scanners only detect vertical line widths and cannot decode 2D QR or DataMatrix symbols. Counters and dispatch gates require 2D CMOS area-imaging scanners—during transition, factories commonly print dual 1D + 2D labels on Zebra or TSC thermal printers.
+                      No. Older red-laser 1D scanners only detect vertical line widths and cannot decode 2D QR or DataMatrix symbols. Counters and dispatch gates require 2D CMOS area-imaging scanners, during transition, factories commonly print dual 1D + 2D labels on Zebra or TSC thermal printers.
                     </div>
                   </div>
                 </div>

@@ -130,7 +130,7 @@
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
-          ".aeo-summary",
+          ".page-intro",
           "h1"
         ]
       },
@@ -366,8 +366,7 @@
             <img height="630" width="1200" src="./assets/img/blog/ai_ready_enterprise_software_governance.webp" alt="Two senior software and security engineers reviewing enterprise AI data flow architecture at a glass whiteboard" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <!-- Quick Answer Box (AEO / Featured Snippet Engine) -->
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-warning fs-5 me-2"></i>
               <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Executive Summary</h2>
@@ -377,7 +376,7 @@
             </p>
             <div class="row g-2">
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Enforce role-based document permissions inside your vector/SQL WHERE clause before any chunk reaches the LLM.</span></div></div>
-<div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Keep pricing, accounting, and live inventory math in deterministic typed code—never let LLMs guess numbers.</span></div></div>
+<div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Keep pricing, accounting, and live inventory math in deterministic typed code, never let LLMs guess numbers.</span></div></div>
 <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Route inference through private AWS Bedrock or Azure OpenAI VPC endpoints pinned to US or UK regions.</span></div></div>
 <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Capture full prompt, citation, and human sign-off logs to satisfy SOC 2 Type II and UK ICO audits.</span></div></div>
             </div>
@@ -424,7 +423,7 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 2. Permission-Aware Private RAG Architecture
               </h2>
-              <p>Never enforce security inside an LLM system prompt—prompt injection defeats text instructions in seconds. In production <strong>custom LLM for enterprise</strong> platforms, document authorization happens inside the database retrieval layer before a single token leaves your VPC:</p>
+              <p>Never enforce security inside an LLM system prompt, prompt injection defeats text instructions in seconds. In production <strong>custom LLM for enterprise</strong> platforms, document authorization happens inside the database retrieval layer before a single token leaves your VPC:</p>
 <div class="glass-card p-4 rounded-4 my-3 font-monospace fs-7 text-light">
   <div class="text-info fw-bold mb-2">// Production Pre-Retrieval Access Control Pattern</div>
   <div>1. Employee authenticates via Corporate SSO (Entra ID / Okta) -&gt; Claims: [Role: OpsManager, Dept: Logistics]</div>
@@ -439,7 +438,7 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 3. Keep Accounting Math in Code, Not in Tokens
               </h2>
-              <p>Language models predict likely words—they are not calculators. Split every enterprise AI workflow cleanly:</p>
+              <p>Language models predict likely words, they are not calculators. Split every enterprise AI workflow cleanly:</p>
 <div class="table-responsive my-4">
   <table class="table table-dark table-striped table-bordered border-secondary fs-7">
     <thead class="text-info">
@@ -524,22 +523,22 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 6. Regression Evaluation Suites, Prompt Drift Prevention &amp; Hybrid Model Routing
               </h2>
-              <p>Deploying generative AI without automated accuracy benchmarks leaves business leaders blind whenever upstream foundation models update weights or new SOP documents land in SharePoint. Maintain a curated golden dataset of 150+ real internal queries paired with verified expected citations and numeric answers; run this evaluation harness automatically in CI before modifying retrieval chunking sizes, rerankers, or system prompts.</p>
-              <p>To keep monthly API expenses predictable as internal adoption climbs, route routine classification, invoice extraction, and concise summarization calls to compact fast models while reserving frontier reasoning models strictly for multi-step cross-document synthesis. Pair these model routers with deterministic caching for recurring policy lookups and clean fallback errors whenever confidence scores drop—ensuring employees always verify high-stakes financial or compliance decisions against the cited source record inside your <a href="./erp-crm-solutions.html" class="text-info text-decoration-underline">core ERP platform</a>.</p>
+              <p>Deploying generative AI without automated accuracy benchmarks leaves business leaders blind whenever upstream foundation models update weights or new SOP documents land in SharePoint. Maintain a curated golden dataset of 150+ real internal queries paired with verified expected citations and numeric answers; run this evaluation use automatically in CI before modifying retrieval chunking sizes, rerankers, or system prompts.</p>
+              <p>To keep monthly API expenses predictable as internal adoption climbs, route routine classification, invoice extraction, and concise summarization calls to compact fast models while reserving frontier reasoning models strictly for multi-step cross-document synthesis. Pair these model routers with deterministic caching for recurring policy lookups and clean fallback errors whenever confidence scores drop, ensuring employees always verify high-stakes financial or compliance decisions against the cited source record inside your <a href="./erp-crm-solutions.html" class="text-info text-decoration-underline">core ERP platform</a>.</p>
             </section>
 
                         <section id="vendor-lockin-open-standards" class="mb-5">
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 7. Avoiding LLM Provider Lock-In With Swappable Open Standards
               </h2>
-              <p>Enterprise AI moves too quickly to hardcode proprietary assistant SDKs directly inside core ERP business logic. Wrapping inference behind thin internal model adapters lets engineering teams switch seamlessly between Frontier, Gemini, OpenAI, or self-hosted open-weight checkpoints whenever latency, accuracy, or token costs shift—preserving your verified retrieval indices, permission rules, and <a href="./saas-mvp-architecture-scale-guide.html" class="text-info text-decoration-underline">clean multi-tenant API contracts</a> untouched.</p>
+              <p>Enterprise AI moves too quickly to hardcode proprietary assistant SDKs directly inside core ERP business logic. Wrapping inference behind thin internal model adapters lets engineering teams switch directly between Frontier, Gemini, OpenAI, or self-hosted open-weight checkpoints whenever latency, accuracy, or token costs shift, preserving your verified retrieval indices, permission rules, and <a href="./saas-mvp-architecture-scale-guide.html" class="text-info text-decoration-underline">clean multi-tenant API contracts</a> untouched.</p>
             </section>
 
                         <section class="mb-5" id="ai-incident-kill-switch">
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 Instant Kill Switches, Canary Tenants &amp; Executive Governance Dashboards
               </h2>
-              <p>Prudent enterprise rollouts ship with tenant-level feature kill switches and per-connector rate ceilings that throttle suspicious automated scraping or prompt anomalies within milliseconds. Monthly executive telemetry summarizes query deflection savings, verified user satisfaction ratings, and zero unauthorized data access incidents—building durable confidence across legal, security, and board leadership.</p>
+              <p>Prudent enterprise rollouts ship with tenant-level feature kill switches and per-connector rate ceilings that throttle suspicious automated scraping or prompt anomalies within milliseconds. Monthly executive telemetry summarizes query deflection savings, verified user satisfaction ratings, and zero unauthorized data access incidents, building durable confidence across legal, security, and board leadership.</p>
               <p>Cross-functional handoffs between InfoSec reviewers, legal counsel, and application builders become repeatable rather than ad-hoc bottlenecks blocking every subsequent AI workflow release.</p>
             </section>
 

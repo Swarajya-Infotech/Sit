@@ -124,7 +124,7 @@
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
-          ".aeo-summary",
+          ".page-intro",
           "h1"
         ]
       },
@@ -359,14 +359,13 @@
             <img src="./assets/img/blog/einvoice_eway_bill_api_integration_guide.webp" alt="Billing operations manager and backend engineer reviewing automated GST E-Invoice IRN and E-Way Bill dispatch records in office" width="1200" height="630" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <!-- Quick Answer Box (AEO / GEO Direct Answer) -->
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-info fs-5 me-2"></i>
-              <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Key Takeaways</h2>
+              <h2 class="h5 fw-bold text-white mb-0">Summary &amp; Key Points</h2>
             </div>
             <p class="text-light fs-7 mb-3">
-              Chaining IRP E-Invoice IRN and E-Way Bill generation through authorized GSP REST APIs lets custom ERPs fetch signed QR codes and vehicle permits in a single request—backed by pre-flight HSN validation and async retry queues.
+              Chaining IRP E-Invoice IRN and E-Way Bill generation through authorized GSP REST APIs lets custom ERPs fetch signed QR codes and vehicle permits in a single request, backed by pre-flight HSN validation and async retry queues.
             </p>
             <div class="row g-2">
               <div class="col-md-6"><div class="d-flex align-items-start fs-8 text-light-secondary"><i class="bi bi-check-circle-fill text-success me-2 mt-1"></i><span>Pass EwbDtls inside IRP calls to return signed IRN and E-Way Bill together cleanly.</span></div></div>
@@ -432,7 +431,7 @@
                     </tr>
                     <tr>
                       <td class="fw-bold text-success">Chained ERP GSP API Pipeline</td>
-                      <td>Click Save Invoice once—ERP sends combined IRN + EWB JSON payload and prints QR slip instantly.</td>
+                      <td>Click Save Invoice once, ERP sends combined IRN + EWB JSON payload and prints QR slip instantly.</td>
                       <td class="text-success fw-bold">Pre-flight HSN/GSTIN checks catch typos before dispatch; zero duplicate entry.</td>
                     </tr>
                   </tbody>
@@ -475,7 +474,7 @@
                 4. Async Retry Queues, Part-B Updates &amp; 24-Hour Cancellation Locks
               </h2>
               <p>Never block a cashier’s browser screen waiting synchronously on an external tax gateway during peak evening billing spikes. Route outbound IRN generation through an asynchronous background worker with exponential backoff, instant UI status badges, and automatic audit logging so staff keep billing smoothly even when portal latency rises.</p>
-              <p>Finally, build strict guardrails around the strict twenty-four-hour E-Invoice cancellation rule. Your <a href="./tally-prime-vs-custom-erp-guide.html" class="text-cyan text-decoration-underline">ERP and accounting sync layer</a> should highlight approaching cancellation cutoffs on pending invoices, block accidental edits once an IRN is locked, and automatically generate compliant GST Credit Notes whenever goods return later—keeping GSTR-1 books reconciled to the rupee every month without weekend accountant overtime.</p>
+              <p>Finally, build strict guardrails around the strict twenty-four-hour E-Invoice cancellation rule. Your <a href="./tally-prime-vs-custom-erp-guide.html" class="text-cyan text-decoration-underline">ERP and accounting sync layer</a> should highlight approaching cancellation cutoffs on pending invoices, block accidental edits once an IRN is locked, and automatically generate compliant GST Credit Notes whenever goods return later, keeping GSTR-1 books reconciled to the rupee every month without weekend accountant overtime.</p>
               <p>Need automated transport alerts and signed invoice copies delivered right when GST bills clear? Pair instant IRN generation with automated customer and transporter dispatch notifications via our <a href="./whatsapp-erp-crm-integration-guide.html" class="text-cyan text-decoration-underline">WhatsApp ERP webhook architecture guide</a> for end-to-end warehouse speed and paperless proof of dispatch.</p>
             </section>
 
@@ -498,7 +497,7 @@
     "VehType": "R"
   }
 }</code></pre>
-              <p>Notice setting <code>"Distance": 0</code> allows NIC to compute exact origin-to-destination pin-code distance automatically—preventing bogus mileage rejection blocks at factory exit gates. When billing queues do encounter NIC validation rejections, map these three frequent codes into plain-English UI banners for cashiers:</p>
+              <p>Notice setting <code>"Distance": 0</code> allows NIC to compute exact origin-to-destination pin-code distance automatically, preventing bogus mileage rejection blocks at factory exit gates. When billing queues do encounter NIC validation rejections, map these three frequent codes into plain-English UI banners for cashiers:</p>
               <div class="table-responsive my-4">
                 <table class="table table-dark table-striped table-bordered border-secondary fs-7">
                   <thead class="text-info">
@@ -510,17 +509,17 @@
                   </thead>
                   <tbody>
                     <tr>
-                      <td class="fw-bold text-warning">2150 — Duplicate IRN</td>
+                      <td class="fw-bold text-warning">2150, Duplicate IRN</td>
                       <td>Worker retried after network timeout when IRP had already committed first request.</td>
                       <td>Call <code>GetIRNByDocDetails</code> automatically to pull existing signed IRN and QR instead of failing.</td>
                     </tr>
                     <tr>
-                      <td class="fw-bold text-warning">2269 / 3043 — Value &amp; Tax Drift</td>
+                      <td class="fw-bold text-warning">2269 / 3043, Value &amp; Tax Drift</td>
                       <td>Taxable item sum + rounding off exceeds 1-rupee NIC validation tolerance.</td>
                       <td>Recalculate GST at 2 decimal places per line and emit explicit <code>RndOffAmt</code> before queue submission.</td>
                     </tr>
                     <tr>
-                      <td class="fw-bold text-warning">4012 — Invalid Transporter / Distance</td>
+                      <td class="fw-bold text-warning">4012, Invalid Transporter / Distance</td>
                       <td>Spaces inside vehicle plate string or unverified pin-code distance over limit.</td>
                       <td>Strip whitespace from <code>VehNo</code> automatically and pass <code>Distance: 0</code> for NIC auto-calculation; if reversing recipient self-invoices, review our <a href="./gst-rcm-self-invoice-irn-guide.html" class="text-cyan text-decoration-underline">RCMDOM &amp; RCMIMP IRN Compliance Guide</a>.</td>
                     </tr>

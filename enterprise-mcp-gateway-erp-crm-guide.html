@@ -124,7 +124,7 @@
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
-          ".aeo-summary",
+          ".page-intro",
           "h1"
         ]
       },
@@ -359,11 +359,10 @@
             <img src="./assets/img/blog/enterprise_mcp_gateway_erp_crm_guide.webp" alt="Two senior enterprise software architects reviewing AI gateway security architecture and ERP integration diagrams" width="1200" height="630" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <!-- Quick Answer Box (AEO / GEO Direct Answer) -->
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-info page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-info fs-5 me-2"></i>
-              <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Key Takeaways</h2>
+              <h2 class="h5 fw-bold text-white mb-0">Summary &amp; Key Points</h2>
             </div>
             <p class="text-light fs-7 mb-3">
               An Enterprise MCP Gateway eliminates shared static AI credentials by enforcing OIDC user-level RBAC (Entra ID/Okta), tool allowlists, row-level masking, and mandatory human-in-the-loop write locks before mutating ERP or CRM state.
@@ -405,7 +404,7 @@
                 1. Why Direct Local MCP Bridges Break in Real ERP &amp; CRM Environments
               </h2>
               <p>Spin up any tutorial Model Context Protocol (MCP) server on a developer laptop and it looks deceptively simple: drop a static SQL or REST API token into an environment file, register five JSON-RPC tools, and watch an LLM assistant query customer invoices in seconds.</p>
-              <p>Move that exact pattern into a live enterprise environment running PostgreSQL ERPs, NetSuite, SAP Business One, or Salesforce CRM and security teams shut the pilot down within forty-eight hours. Static service-account credentials bypass user-level permissions entirely. A junior sales coordinator asking an agent to summarize quarterly revenue suddenly inherits the database read scope of a root administrator—seeing executive payroll rows, margin formulas, and restricted defense or healthcare accounts.</p>
+              <p>Move that exact pattern into a live enterprise environment running PostgreSQL ERPs, NetSuite, SAP Business One, or Salesforce CRM and security teams shut the pilot down within forty-eight hours. Static service-account credentials bypass user-level permissions entirely. A junior sales coordinator asking an agent to summarize quarterly revenue suddenly inherits the database read scope of a root administrator, seeing executive payroll rows, margin formulas, and restricted defense or healthcare accounts.</p>
               <p>Worse still, standard local MCP bridges expose zero separation between benign read lookups and irreversible write mutations. Without an authoritative gateway standing between autonomous agents and core transaction tables, a single misread prompt or poisoned inbound email can trigger mass credit-note approvals, price-list overwrites, or bulk customer exports.</p>
             </section>
 
@@ -413,7 +412,7 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 2. Core Architecture: The Four Controls Every Enterprise MCP Gateway Must Enforce
               </h2>
-              <p>Rather than letting desktop clients or cloud agents talk directly to production ERP endpoints, place a centralized <strong>Enterprise MCP Gateway</strong> in front of all internal MCP tool servers—matching the same defense-in-depth boundary discussed in our <a href="./ai-ready-enterprise-software-governance-guide.html" class="text-cyan text-decoration-underline">enterprise AI governance architecture</a>.</p>
+              <p>Rather than letting desktop clients or cloud agents talk directly to production ERP endpoints, place a centralized <strong>Enterprise MCP Gateway</strong> in front of all internal MCP tool servers, matching the same defense-in-depth boundary discussed in our <a href="./ai-ready-enterprise-software-governance-guide.html" class="text-cyan text-decoration-underline">enterprise AI governance architecture</a>.</p>
               <div class="article-table-wrapper my-4">
                 <table class="article-table">
                   <thead>
@@ -474,7 +473,7 @@
               <ul class="d-flex flex-column gap-2 text-light-secondary ps-3">
                 <li><strong class="text-white">Schema &amp; Policy Pre-Check:</strong> Validate types, currency precision, credit-limit ceilings, and target record ownership outside the LLM entirely.</li>
                 <li><strong class="text-white">Signed Approval Card Generation:</strong> Write the proposed delta (<code>before</code> and <code>after</code> values) into an immutable approval queue and return a confirmation URL or Slack/Teams adaptive approval card back to the user.</li>
-                <li><strong class="text-white">Cryptographic Commit on Human Approval:</strong> Only after the authenticated approver clicks Confirm—re-verifying their Entra ID / Okta session—does the backend execute the database transaction under full ACID isolation.</li>
+                <li><strong class="text-white">Cryptographic Commit on Human Approval:</strong> Only after the authenticated approver clicks Confirm, re-verifying their Entra ID / Okta session, does the backend execute the database transaction under full ACID isolation.</li>
               </ul>
 <pre class="bg-black bg-opacity-50 border border-secondary border-opacity-25 rounded-3 p-3 fs-8 text-info my-4"><code>{
   "tool": "erp.create_purchase_order",
@@ -496,8 +495,8 @@
               <p>Platform engineering teams prevent Shadow MCP sprawl through three practical measures:</p>
               <ul class="d-flex flex-column gap-2 text-light-secondary ps-3">
                 <li><strong class="text-white">Centralized Internal MCP Catalog:</strong> Issue client configurations managed via MDM that permit connections strictly to your corporate gateway domain over mutual TLS (mTLS) or private VPN.</li>
-                <li><strong class="text-white">Normalized Correlation Audit Logs:</strong> Every gateway call records <code>trace_id</code>, authenticated <code>user_id</code>, originating <code>agent_client</code>, tool name, scrubbed arguments, row count returned, and upstream latency into your SIEM—meeting enterprise governance and external audit evidence expectations.</li>
-                <li><strong class="text-white">Rate Limiting &amp; Query Circuit Breakers:</strong> Cap consecutive tool calls per conversation turn and enforce token/row budgets so a runaway reasoning loop cannot hammer production OLTP tables during peak billing hours—much like isolating multi-tenant connections inside a <a href="./saas-mvp-architecture-scale-guide.html" class="text-cyan text-decoration-underline">clean B2B SaaS architecture</a>.</li>
+                <li><strong class="text-white">Normalized Correlation Audit Logs:</strong> Every gateway call records <code>trace_id</code>, authenticated <code>user_id</code>, originating <code>agent_client</code>, tool name, scrubbed arguments, row count returned, and upstream latency into your SIEM, meeting enterprise governance and external audit evidence expectations.</li>
+                <li><strong class="text-white">Rate Limiting &amp; Query Circuit Breakers:</strong> Cap consecutive tool calls per conversation turn and enforce token/row budgets so a runaway reasoning loop cannot hammer production OLTP tables during peak billing hours, much like isolating multi-tenant connections inside a <a href="./saas-mvp-architecture-scale-guide.html" class="text-cyan text-decoration-underline">clean B2B SaaS architecture</a>.</li>
               </ul>
               <p>Teams looking to bring legacy desktop ERPs, Tally ledgers, or custom SQL portals safely into AI-assisted workflows without giving up <a href="./custom-software-development.html" class="text-cyan text-decoration-underline">100% source code ownership</a> or exposing raw databases should start by wrapping just three read-only lookup tools behind an identity-aware MCP gateway first, measuring audit log completeness, and only then introducing human-confirmed draft workflows.</p>
             </section>
@@ -507,8 +506,8 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 5. Phased Production Rollout Checklist for Engineering &amp; Security Teams
               </h2>
-              <p>Trying to wire twenty ERP and CRM write operations behind LLM tool definitions during Week 1 almost guarantees prolonged security blocks. High-trust engineering leaders phase their Model Context Protocol gateway over three predictable stages: first shipping read-only lookup tools (<code>invoice.status</code>, <code>order.track</code>, <code>ticket.summary</code>) bound strictly to existing Entra ID / Okta user scopes; second wiring signed SIEM telemetry logs into existing security dashboards; and third unlocking human-confirmed <code>DRAFT_MUTATION</code> flows backed by ACID database locks.</p>
-              <p>To prevent data privacy pitfalls while routing employee prompts across regional offices, validate telemetry retention against our <a href="./dpdp-act-2023-compliance-guide-india.html" class="text-cyan text-decoration-underline">DPDP Act engineering compliance checklist</a> and keep inference and gateway hosting costs predictable via <a href="./cloud-cost-optimization-finops-engineering.html" class="text-cyan text-decoration-underline">cloud FinOps controls</a>. Teams connecting legacy FoxPro/desktop ledgers or building bespoke internal connectors can also leverage our <a href="./legacy-software-modernization-guide.html" class="text-cyan text-decoration-underline">legacy software modernization playbook</a> and <a href="./dedicated-engineering-team-scaling-playbook.html" class="text-cyan text-decoration-underline">dedicated engineering pod delivery model</a>.</p>
+              <p>Trying to wire twenty ERP and CRM write operations behind LLM tool definitions during Week 1 almost guarantees prolonged security blocks. High-trust engineering leaders phase their Model Context Protocol gateway over three predictable stages: first shipping read-only lookup tools (<code>invoice.status</code>, <code>order.track</code>, <code>ticket.summary</code>) bound strictly to existing Entra ID / Okta user scopes; second wiring signed SIEM telemetry logs into existing security dashboards; and third enabling human-confirmed <code>DRAFT_MUTATION</code> flows backed by ACID database locks.</p>
+              <p>To prevent data privacy pitfalls while routing employee prompts across regional offices, validate telemetry retention against our <a href="./dpdp-act-2023-compliance-guide-india.html" class="text-cyan text-decoration-underline">DPDP Act engineering compliance checklist</a> and keep inference and gateway hosting costs predictable via <a href="./cloud-cost-optimization-finops-engineering.html" class="text-cyan text-decoration-underline">cloud FinOps controls</a>. Teams connecting legacy FoxPro/desktop ledgers or building custom internal connectors can also use our <a href="./legacy-software-modernization-guide.html" class="text-cyan text-decoration-underline">legacy software modernization playbook</a> and <a href="./dedicated-engineering-team-scaling-playbook.html" class="text-cyan text-decoration-underline">dedicated engineering pod delivery model</a>.</p>
             </section>
 
             <!-- FAQ Section -->

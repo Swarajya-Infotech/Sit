@@ -130,7 +130,7 @@
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
-          ".aeo-summary",
+          ".page-intro",
           "h1"
         ]
       },
@@ -199,7 +199,7 @@
         },
         {
           "@type": "Question",
-          "name": "Which backend stack is best for scalable B2B SaaS MVP development?",
+          "name": "Which backend stack is best for high-capacity B2B SaaS MVP development?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Strongly-typed backends like ASP.NET Core (C#) or TypeScript/NestJS paired with PostgreSQL, Redis queues, and React/Next.js or Angular consistently pass investor technical due diligence and minimize long-term maintenance bugs."
@@ -366,8 +366,7 @@
             <img height="630" width="1200" src="./assets/img/blog/saas_mvp_architecture_scale.webp" alt="Startup founder and software developers collaborating around a laptop and database architecture notes in a sunlit office" class="w-100 img-fluid" style="max-height: 520px; object-fit: cover;" loading="eager" fetchpriority="high" decoding="async">
           </div>
 
-          <!-- Quick Answer Box (AEO / Featured Snippet Engine) -->
-          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-warning aeo-summary">
+          <div class="glass-card p-4 rounded-4 mb-5 border-start border-4 border-warning page-intro">
             <div class="d-flex align-items-center mb-2">
               <i class="bi bi-lightning-charge-fill text-warning fs-5 me-2"></i>
               <h2 class="h5 fw-bold text-white mb-0">Direct Answer &amp; Executive Summary</h2>
@@ -411,15 +410,15 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-warning ps-3">
                 1. Why Most SaaS MVP Builds Lose Their First Enterprise Contract
               </h2>
-              <p>Founders in London, Austin, and New York frequently launch a quick <strong>minimum viable product for SaaS</strong> using brittle low-code scripts—only to stall the moment a mid-market buyer asks InfoSec to review a 90-question vendor assessment covering tenant data isolation, SAML SSO, and audit logs.</p>
+              <p>Founders in London, Austin, and New York frequently launch a quick <strong>minimum viable product for SaaS</strong> using brittle low-code scripts, only to stall the moment a mid-market buyer asks InfoSec to review a 90-question vendor assessment covering tenant data isolation, SAML SSO, and audit logs.</p>
 <p>Building enterprise readiness doesn't mean bloating V1 timelines; it means picking the right 5 foundational database and auth patterns in Week 1.</p>
             </section>
 
             <section id="modular-monolith" class="mb-5">
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-warning ps-3">
-                2. Skip Microservices—Launch on a Modular Monolith
+                2. Skip Microservices, Launch on a Modular Monolith
               </h2>
-              <p>Splitting an early <strong>B2B SaaS MVP</strong> across 10 microservices slows down shipping by 3x and triples AWS bills. A Modular Monolith keeps clean domain boundaries (<code>Billing</code>, <code>Identity</code>, <code>Tenants</code>, <code>CoreApp</code>) inside one single deployable solution with strict internal interfaces, giving you sub-second CI/CD deploys now and effortless extraction later if one heavy worker ever outgrows the core.</p>
+              <p>Splitting an early <strong>B2B SaaS MVP</strong> across 10 microservices slows down shipping by 3x and triples AWS bills. A Modular Monolith keeps clean domain boundaries (<code>Billing</code>, <code>Identity</code>, <code>Tenants</code>, <code>CoreApp</code>) inside one single deployable solution with strict internal interfaces, giving you sub-second CI/CD deploys now and straightforward extraction later if one heavy worker ever outgrows the core.</p>
             </section>
 
             <section id="multi-tenant-rls" class="mb-5">
@@ -489,7 +488,7 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 5. Multi-Tenant Guardrails, Billing Webhooks &amp; First-100 Customer Readiness
               </h2>
-              <p>B2B founders often spend four months polishing dark-mode animations or chasing microservices choreography before validating whether enterprise buyers will pay—yet neglect the three foundational seams that hurt most once customer #15 signs an annual contract: cross-tenant isolation bugs, broken Stripe/Razorpay webhook idempotency, and missing audit trails for admin edits.</p>
+              <p>B2B founders often spend four months polishing dark-mode animations or chasing microservices choreography before validating whether enterprise buyers will pay, yet neglect the three foundational seams that hurt most once customer #15 signs an annual contract: cross-tenant isolation bugs, broken Stripe/Razorpay webhook idempotency, and missing audit trails for admin edits.</p>
               <p>Keeping a clean Modular Monolith on PostgreSQL with strict database-level Row-Level Security (RLS) avoids premature distributed-systems tax while preserving clean module boundaries for future extraction. Every HTTP request sets <code>SET LOCAL app.current_tenant_id</code> inside the transaction pooler, guaranteeing that even a junior developer’s forgotten <code>WHERE tenant_id = ...</code> clause cannot accidentally return Competitor B’s invoices to Customer A.</p>
               <div class="table-responsive my-4">
                 <table class="table table-dark table-striped table-bordered border-secondary fs-7">
@@ -508,7 +507,7 @@
                     </tr>
                     <tr>
                       <td class="fw-bold">Subscription &amp; Seat State</td>
-                      <td>Trusting client-side checkout redirects to unlock enterprise feature flags.</td>
+                      <td>Trusting client-side checkout redirects to enable enterprise feature flags.</td>
                       <td class="text-success fw-bold">Idempotent webhook queue updating plan quotas atomically with grace-period state machines.</td>
                     </tr>
                     <tr>
@@ -533,7 +532,7 @@
               </h2>
               <p>Even clean modular architectures stumble in production when teams deploy breaking database schema changes alongside live customer sessions. Following strict expand-and-contract migrations guarantees zero dropped requests during mid-day releases: add nullable columns first, backfill historical rows in throttled batches, deploy application code reading both shapes, and drop deprecated fields only in a subsequent release cycle.</p>
               <p>Pair safe migrations with database-backed feature flags so enterprise pilot accounts test new workflows days ahead of broad general availability without maintaining fragile long-lived Git branches. When onboarding international teams or multi-branch Indian clients onto a shared platform, ensure audit logs preserve actor identity, before/after state deltas, and strict tenant boundary checks from day one.</p>
-              <p>Finally, resist premature infrastructure sprawl—one clean containerized web service, managed PostgreSQL with automated point-in-time recovery, and a lightweight Redis queue cleanly handle tens of thousands of daily B2B transactions while keeping engineering velocity focused purely on customer value. Connect this architectural backbone seamlessly with automated billing and webhooks via <a href="./automation-integration.html" class="text-info text-decoration-underline">custom API automation pipelines</a> and <a href="./mobile-app-development.html" class="text-info text-decoration-underline">cross-platform companion mobile apps</a>.</p>
+              <p>Finally, resist premature infrastructure sprawl, one clean containerized web service, managed PostgreSQL with automated point-in-time recovery, and a lightweight Redis queue cleanly handle tens of thousands of daily B2B transactions while keeping engineering velocity focused purely on customer value. Connect this architectural backbone directly with automated billing and webhooks via <a href="./automation-integration.html" class="text-info text-decoration-underline">custom API automation pipelines</a> and <a href="./mobile-app-development.html" class="text-info text-decoration-underline">cross-platform companion mobile apps</a>.</p>
             </section>
 
                         <section id="observability-incident-readiness" class="mb-5">
@@ -547,8 +546,8 @@
               <h2 class="h3 fw-bold text-white mb-3 border-start border-4 border-info ps-3">
                 Self-Serve Workspace Provisioning &amp; Clean Sandbox Data Seeders
               </h2>
-              <p>High-converting B2B SaaS products let trial evaluators explore realistic workflows within sixty seconds of verifying email—seeding isolated synthetic sample datasets automatically per new workspace while keeping clean single-click reset switches ready so prospects convert seamlessly into paid annual accounts.</p>
-              <p>Clean OpenAPI specifications and signed outbound customer webhooks also position your SaaS smoothly for enterprise ecosystem integrations right after early PMF validation.</p>
+              <p>High-converting B2B SaaS products let trial evaluators explore realistic workflows within sixty seconds of verifying email, seeding isolated synthetic sample datasets automatically per new workspace while keeping clean single-click reset switches ready so prospects convert directly into paid annual accounts.</p>
+              <p>Clean OpenAPI specifications and signed outbound customer webhooks also position your SaaS smoothly for enterprise stack integrations right after early PMF validation.</p>
             </section>
 
             <!-- FAQ Section -->
@@ -600,7 +599,7 @@
                 <div class="accordion-item bg-surface-dark border border-secondary border-opacity-25 rounded-3 mb-3">
                   <h3 class="accordion-header" id="faqHeading4">
                     <button class="accordion-button collapsed bg-transparent text-white fw-semibold fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
-                      Which backend stack is best for scalable B2B SaaS MVP development?
+                      Which backend stack is best for high-capacity B2B SaaS MVP development?
                     </button>
                   </h3>
                   <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
