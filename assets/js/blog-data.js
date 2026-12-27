@@ -5,6 +5,62 @@
 
 const SWARAJYA_BLOG_POSTS = [
   {
+    id: "payment-gateway-payout-reconciliation-ledger-guide",
+    slug: "payment-gateway-payout-reconciliation-ledger-guide",
+    permalink: "./payment-gateway-payout-reconciliation-ledger-guide.html",
+    title: "Payment Gateway & UPI Payout Reconciliation Architecture",
+    shortDescription: "Production financial engineering blueprint for multi-gateway Razorpay, Stripe & UPI reconciliation: immutable double-entry SQL ledgers, idempotent webhooks & UTR matching.",
+    category: "Custom Software & Cloud",
+    readTime: "9 min read",
+    datePublished: "2026-12-27",
+    dateModified: "2026-12-27",
+    displayDate: "December 27, 2026",
+    updatedDate: "December 27, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, architecting financial reconciliation ledgers, ERP integrations, and custom cloud platforms.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/"
+      }
+    },
+    featuredImage: "./assets/img/blog/payment_reconciliation_ledger_guide.webp",
+    imageAlt: "Two software engineers reviewing financial SQL ledger tables and payment webhook logs on dual monitors in a bright office",
+    tags: ["payment gateway reconciliation", "double entry ledger sql", "idempotent webhook architecture", "upi stripe razorpay erp"]
+  },
+  {
+    id: "gs1-digital-link-qr-erp-pos-guide",
+    slug: "gs1-digital-link-qr-erp-pos-guide",
+    permalink: "./gs1-digital-link-qr-erp-pos-guide.html",
+    title: "GS1 Digital Link QR & ERP POS Migration Engineering Guide",
+    shortDescription: "Engineering blueprint for migrating legacy retail POS, WMS & manufacturing ERPs from 1D barcodes to GS1 Digital Link 2D QR codes with sub-2ms offline parsing.",
+    category: "ERP, Billing & Inventory",
+    readTime: "8 min read",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-27",
+    displayDate: "December 25, 2026",
+    updatedDate: "December 27, 2026",
+    author: {
+      name: "Prasad Nimbalkar",
+      role: "Founder & Full Stack .NET Developer",
+      company: "Swarajya Infotech",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
+      profileUrl: "./author-prasad-nimbalkar.html",
+      bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building GS1 barcode parsers, warehouse ERPs, and thermal label automation systems.",
+      social: {
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/"
+      }
+    },
+    featuredImage: "./assets/img/blog/gs1_digital_link_qr_erp_pos_guide.webp",
+    imageAlt: "Indian supply-chain engineer and warehouse supervisor scanning a 2D QR carton label with a rugged handheld scanner beside an ERP laptop",
+    tags: ["gs1 digital link pos erp", "gs1 application identifiers parser", "2d qr barcode erp migration", "fifo batch expiry wms"]
+  },
+  {
     id: "enterprise-mcp-gateway-erp-crm-guide",
     slug: "enterprise-mcp-gateway-erp-crm-guide",
     permalink: "./enterprise-mcp-gateway-erp-crm-guide.html",

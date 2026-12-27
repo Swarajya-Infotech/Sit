@@ -154,6 +154,11 @@
 - Summary: Analysis of Google's November Core Update: SERP volatility, Information Gain over generic AI prose, AI Overviews citations & recovery steps.
 - Key Topics: Executive Summary • First-Principles Answer | 1. What is the Google November 2026 Core Update? | 2. The Big Shift: Rewarding 'Information Gain' Over AI Content Regurgitation | 3. Impact on Google AI Overviews & Answer Engine Visibility (AEO) | 4. Technical Core Web Vitals as the Decisive Ranking Tiebreaker | 5. The 5-Step Recovery & Growth Roadmap for Website Owners
 
+### GS1 Digital Link QR & ERP POS Migration Engineering Guide
+- URL: https://swarajyainfotech.in/gs1-digital-link-qr-erp-pos-guide.html
+- Summary: Engineering guide for GS1 Digital Link 2D QR codes in legacy POS & ERP: sub-2ms AI (01)/(17)/(10) parsing, batch expiry FIFO & thermal dual-label sync.
+- Key Topics: Direct Answer & Key Takeaways | Table of Contents | 1. Why Legacy Retail POS and Warehouse ERPs Choke on 2D GS1 QR Codes | 2. GS1 Digital Link Anatomy & Application Identifier Mapping | 3. Sub-2ms Offline Parser Architecture for Desktop & Web Terminals | 4. Upgrading ERP Tables & Thermal Dual-Marking Coexistence
+
 ### Custom GST Billing Software Pune: E-Invoicing & Tally Sync
 - URL: https://swarajyainfotech.in/gst-billing-software-pune.html
 - Summary: Custom GST billing software in Pune for wholesalers and SMEs. Instant E-Invoicing, E-Way bills, thermal POS receipts, and two-way Tally sync.
@@ -198,6 +203,11 @@
 - URL: https://swarajyainfotech.in/mobile-app-development.html
 - Summary: Top Android, iOS & Flutter mobile app development company in Pune (starts ₹45,000). Offline-first field apps, GPS tracking & 100% code ownership.
 - Key Topics: Mobile Engineering SLA | Direct Answer: How Fast & Affordable Is Android / Flutter Mobile App Development in Pune? | Mobile Apps Engineered for Real Commercial Impact | How We Build High-Performance Mobile Apps | Mobile App Development Cost in Pune (2026) | Complementary Enterprise IT Services
+
+### Payment Gateway & UPI Payout Reconciliation Architecture
+- URL: https://swarajyainfotech.in/payment-gateway-payout-reconciliation-ledger-guide.html
+- Summary: Zero-drift payment reconciliation across Stripe, Razorpay & UPI: idempotent webhooks, double-entry SQL ledgers & automated settlement matching.
+- Key Topics: Direct Answer & Key Takeaways | Table of Contents | 1. Why Simple status = 'paid' Checkout Code Fails Month-End Finance Audits | 2. Mutable Balances vs Immutable Double-Entry SQL Ledger Architecture | 3. Idempotent Webhook Ingestion & PostgreSQL Ledger Schema | 4. Three-Way Settlement Matching Across Gateways, Bank Statements & ERP
 
 ### PLC Integration in Software: ERP & MES Guide | Swarajya
 - URL: https://swarajyainfotech.in/plc-integration-in-software-guide.html

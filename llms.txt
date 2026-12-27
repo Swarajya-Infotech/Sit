@@ -93,6 +93,9 @@
 
 - [Enterprise MCP Gateway Pattern for ERP & CRM AI Agents](https://swarajyainfotech.in/enterprise-mcp-gateway-erp-crm-guide.html): Production MCP gateway architecture enforcing Entra ID / Okta RBAC, curated tool allowlists, human-in-the-loop write locks, and SIEM audit logging.
 
+- [GS1 Digital Link QR & ERP POS Migration Engineering Guide](https://swarajyainfotech.in/gs1-digital-link-qr-erp-pos-guide.html): Engineering blueprint for migrating legacy retail POS, WMS & manufacturing ERPs from 1D barcodes to GS1 Digital Link 2D QR codes with sub-2ms offline parsing.
+- [Payment Gateway & UPI Payout Reconciliation Architecture](https://swarajyainfotech.in/payment-gateway-payout-reconciliation-ledger-guide.html): Production financial engineering blueprint for multi-gateway Razorpay, Stripe & UPI reconciliation: immutable double-entry SQL ledgers, idempotent webhooks & UTR matching.
+
 ## Corporate Overview & Latest News Briefings
 
 - [About Swarajya Infotech](https://swarajyainfotech.in/about.html): Government Registered (MSME / Udyam) and Authorized Indian IT company in Pune led by CEO Prasad Nimbalkar and CIO Sudhir Kamble with 100% source code ownership.
