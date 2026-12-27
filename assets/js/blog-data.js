@@ -20,11 +20,11 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building private AI gateways, custom ERPs, and zero-trust enterprise software."
     },
-    featuredImage: "./assets/img/blog/enterprise_mcp_gateway_erp_crm_guide.jpg",
+    featuredImage: "./assets/img/blog/enterprise_mcp_gateway_erp_crm_guide.webp",
     imageAlt: "Two senior enterprise software architects reviewing AI gateway security architecture and ERP integration diagrams",
     tags: ["enterprise mcp gateway erp crm", "model context protocol security", "mcp rbac okta entra id", "prevent ai erp mutation"]
   },
@@ -44,11 +44,11 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building GST automation APIs, custom ERPs, and cloud enterprise software."
     },
-    featuredImage: "./assets/img/blog/einvoice_eway_bill_api_integration_guide.jpg",
+    featuredImage: "./assets/img/blog/einvoice_eway_bill_api_integration_guide.webp",
     imageAlt: "Billing operations manager and backend engineer reviewing automated GST E-Invoice IRN and E-Way Bill dispatch records",
     tags: ["einvoice eway bill api", "irn api integration", "gst billing erp", "gsp token caching"]
   },
@@ -68,11 +68,11 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building PLC-to-ERP bridges, weighbridge automation, and industrial MES software."
     },
-    featuredImage: "./assets/img/blog/weighbridge_erp_integration_guide.jpg",
+    featuredImage: "./assets/img/blog/weighbridge_erp_integration_guide.webp",
     imageAlt: "Plant gate supervisor and automation engineer inspecting rugged tablet telemetry beside a truck weighbridge platform",
     tags: ["weighbridge erp integration", "rs232 scale erp", "tamper proof weighment", "rfid gate automation"]
   },
@@ -96,7 +96,7 @@ const SWARAJYA_BLOG_POSTS = [
       profileUrl: "./about.html",
       bio: "Official Regulatory & Technology News Desk by Swarajya Infotech Team."
     },
-    featuredImage: "./assets/img/blog/gst_rcm_self_invoice_irn_news.jpg",
+    featuredImage: "./assets/img/blog/gst_rcm_self_invoice_irn_news.webp",
     imageAlt: "Corporate accounting team and software engineer reviewing GST RCM self-invoice compliance guidelines and ERP workflows",
     tags: [
       "gst news",
@@ -126,7 +126,7 @@ const SWARAJYA_BLOG_POSTS = [
       profileUrl: "./about.html",
       bio: "Official Search & Engineering News Desk by Swarajya Infotech Team."
     },
-    featuredImage: "./assets/img/blog/google_core_update_ai_search_news.jpg",
+    featuredImage: "./assets/img/blog/google_core_update_ai_search_news.webp",
     imageAlt: "Digital marketing strategists and software engineer analyzing post-core-update search traffic trends on desktop monitors",
     tags: [
       "google core update news",
@@ -152,11 +152,11 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, specializing in custom ERP systems, Tally XML bridges, and manufacturing automation."
     },
-    featuredImage: "./assets/img/blog/tally_prime_vs_custom_erp_guide.jpg",
+    featuredImage: "./assets/img/blog/tally_prime_vs_custom_erp_guide.webp",
     imageAlt: "Chartered accountant and software architect reviewing financial ledger reconciliation and ERP diagrams",
     tags: ["tally prime vs custom erp", "tally xml sync", "hybrid custom erp", "multi level bom erp"]
   },
@@ -176,11 +176,11 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building WhatsApp Cloud API ERP automation and B2B order portals."
     },
-    featuredImage: "./assets/img/blog/whatsapp_erp_crm_integration_guide.jpg",
+    featuredImage: "./assets/img/blog/whatsapp_erp_crm_integration_guide.webp",
     imageAlt: "Warehouse dispatch manager and software engineer checking live WhatsApp order alerts and invoice status",
     tags: ["whatsapp erp integration", "whatsapp flows crm", "whatsapp invoice automation", "b2b whatsapp orders"]
   },
@@ -200,21 +200,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, building PLC-to-ERP bridges, shop-floor MES software, and cloud enterprise platforms.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/plc_integration_in_software_guide.jpg",
+    featuredImage: "./assets/img/blog/plc_integration_in_software_guide.webp",
     imageAlt: "Software automation engineer connecting a laptop to an industrial PLC control panel on a manufacturing shop floor",
     imageCaption: "All-India engineering guide to PLC integration across ERP, MES, Tally Prime, GST billing, SQL/PostgreSQL databases, and cloud dashboards using OPC UA, Modbus TCP/RTU, S7comm & MQTT.",
     tags: [
@@ -249,21 +249,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/custom_software_vs_saas_roi.jpg",
+    featuredImage: "./assets/img/blog/custom_software_vs_saas_roi.webp",
     imageAlt: "CFO and CTO reviewing custom software versus SaaS five-year ROI models in a modern corporate boardroom",
     imageCaption: "Candid 5-year TCO breakdown comparing recurring per-seat SaaS renewals vs owned custom enterprise software in USD & GBP, including shadow spreadsheet costs and M&A IP valuation.",
     tags: [
@@ -296,21 +296,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/ai_ready_enterprise_software_governance.jpg",
+    featuredImage: "./assets/img/blog/ai_ready_enterprise_software_governance.webp",
     imageAlt: "Two senior software and security engineers reviewing enterprise AI data flow architecture at a glass whiteboard",
     imageCaption: "How US and UK engineering teams ship private, permission-aware RAG and AI automation inside custom software that passes SOC 2, HIPAA, and UK GDPR security reviews.",
     tags: [
@@ -343,21 +343,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/saas_mvp_architecture_scale.jpg",
+    featuredImage: "./assets/img/blog/saas_mvp_architecture_scale.webp",
     imageAlt: "Startup founder and software developers collaborating around a laptop and database architecture notes in a sunlit office",
     imageCaption: "Why US and UK SaaS startups lose $50k+ ACV enterprise contracts during InfoSec reviews—and how PostgreSQL Row-Level Security, SSO readiness, and modular monoliths pass from V1.",
     tags: [
@@ -390,21 +390,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/cloud_cost_optimization_finops.jpg",
+    featuredImage: "./assets/img/blog/cloud_cost_optimization_finops.webp",
     imageAlt: "Cloud architect and engineering manager analyzing infrastructure telemetry and FinOps savings in a bright office",
     imageCaption: "Technical Cloud FinOps guide for US and UK CTOs: cut AWS and Azure monthly spend by 40-55% by eliminating N+1 ORM queries, NAT Gateway egress fees, and memory-heavy runtimes.",
     tags: [
@@ -437,21 +437,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech, partnering with US, UK, and Indian enterprises on custom software, multi-tenant SaaS, and cloud architecture.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/dedicated_engineering_team_playbook.jpg",
+    featuredImage: "./assets/img/blog/dedicated_engineering_team_playbook.webp",
     imageAlt: "Engineering lead on a live video sprint planning call with distributed software developers in a modern bright office",
     imageCaption: "How US and UK VPs of Engineering beat $190k+ local hiring bottlenecks using dedicated full-stack pods, 4-hour timezone overlap rituals, automated CI/CD PR gates, and DORA metrics.",
     tags: [
@@ -484,21 +484,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is Founder and Full Stack .NET Developer at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance ASP.NET Core web engineering, Clean Architecture, and industrial systems integration.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/aspnet_core_enterprise_development_guide.jpg",
+    featuredImage: "./assets/img/blog/aspnet_core_enterprise_development_guide.webp",
     imageAlt: "Enterprise ASP.NET Core Development Guide (2026) - Clean Architecture, High-Performance APIs & Cloud Migration",
     imageCaption: "Architectural blueprint for building mission-critical enterprise systems in ASP.NET Core (.NET 9/10) with Clean Architecture, CQRS, and Linux Docker containers.",
     tags: [
@@ -533,21 +533,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Founder & Full Stack .NET Developer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is an industrial software engineer with deep practical expertise in factory automation, thermal printer integration (ZPL/TSPL), weighing scale serial interfaces, and enterprise ERP architectures.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasad-nimbalkar",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/mes_manufacturing_execution_system_pune_guide.jpg",
+    featuredImage: "./assets/img/blog/mes_manufacturing_execution_system_pune_guide.webp",
     imageAlt: "Manufacturing Execution System (MES) & Shop-Floor Automation Guide (2026) - Pune Chakan Bhosari",
     imageCaption: "Shop-floor MES architecture connecting rugged operator touch terminals, RS-232 weighing scales, and Zebra barcode printers to central ERP.",
     tags: [
@@ -582,21 +582,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, legacy database re-engineering, and enterprise software modernizations.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/legacy_software_modernization_guide.jpg",
+    featuredImage: "./assets/img/blog/legacy_software_modernization_guide.webp",
     imageAlt: "Legacy Software Modernization & Custom Re-Engineering Guide (2026): Upgrade Old Software to Modern Web & Cloud",
     imageCaption: "Architectural blueprint for modernizing legacy desktop software to cloud web applications, microservices, and mobile apps with 100% source code ownership.",
     tags: [
@@ -631,21 +631,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, data sovereign architecture, and enterprise software security.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/dpdp_act_india_compliance_guide.jpg",
+    featuredImage: "./assets/img/blog/dpdp_act_india_compliance_guide.webp",
     imageAlt: "DPDP Act 2023 India Compliance Guide: Consent Architecture, Audit Logging & Penalty Framework",
     imageCaption: "Technical DPDP Act 2023 compliance architecture: MeitY Consent Manager API integration, immutable audit logging, and data fiduciary safeguards.",
     tags: [
@@ -680,21 +680,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, Answer Engine Optimization (AEO/GEO), and core web vitals optimization.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/google_core_update_november_2026.jpg",
+    featuredImage: "./assets/img/blog/google_core_update_november_2026.webp",
     imageAlt: "Google November 2026 Core Update Analysis: AI Overviews, Information Gain, and Search Ranking Volatility",
     imageCaption: "Navigating Google's November 2026 Core Update: prioritising original first-party data, sub-second Core Web Vitals, and Answer Engine Optimisation (AEO/GEO).",
     tags: [
@@ -729,21 +729,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/rfid_solution_provider_pune.jpg",
+    featuredImage: "./assets/img/blog/rfid_solution_provider_pune.webp",
     imageAlt: "RFID Solution Provider in Pune: UHF Asset Tracking, Warehouse Gates & Smart Cards (2026)",
     imageCaption: "RFID Solution Provider in Pune: UHF Asset Tracking, Warehouse Gates & Smart Cards (2026) by Swarajya Infotech Pune.",
     tags: ["rfid solution provider in pune", "rfid asset tracking pune", "uhf rfid warehouse gate pune", "rfid attendance system pune", "rfid tags manufacturer pune", "industrial rfid chakan"],
@@ -766,21 +766,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/school_management_software_pune.jpg",
+    featuredImage: "./assets/img/blog/school_management_software_pune.webp",
     imageAlt: "School Management Software in Pune: Institute ERP, RFID Attendance & Fee Automation (2026)",
     imageCaption: "School Management Software in Pune: Institute ERP, RFID Attendance & Fee Automation (2026) by Swarajya Infotech Pune.",
     tags: ["school management software pune", "school erp software pune", "school fee collection software pune", "student attendance rfid pune", "school mobile app pune", "institute management system pune"],
@@ -803,21 +803,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/retail_store_management_software_pune.jpg",
+    featuredImage: "./assets/img/blog/retail_store_management_software_pune.webp",
     imageAlt: "Retail Store Management Software & Supermarket POS in Pune: Barcode, Weighing Scale & Multi-Outlet (2026)",
     imageCaption: "Retail Store Management Software & Supermarket POS in Pune: Barcode, Weighing Scale & Multi-Outlet (2026) by Swarajya Infotech Pune.",
     tags: ["retail store management software pune", "supermarket pos software pune", "grocery store billing software pune", "weighing scale pos software pune", "retail inventory billing pune", "multi store retail software pune"],
@@ -840,21 +840,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/gst_billing_software_pune.jpg",
+    featuredImage: "./assets/img/blog/gst_billing_software_pune.webp",
     imageAlt: "Custom GST Billing Software in Pune: Fast Barcode POS, E-Invoicing & Tally Prime Sync (2026)",
     imageCaption: "Custom GST Billing Software in Pune: Fast Barcode POS, E-Invoicing & Tally Prime Sync (2026) by Swarajya Infotech Pune.",
     tags: ["gst billing software pune", "custom billing software for small business pune", "e-invoicing software pune", "e-way bill billing software pune", "tally integration billing software pune", "retail billing software maharashtra"],
@@ -877,21 +877,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/custom_crm_software_development_pune.jpg",
+    featuredImage: "./assets/img/blog/custom_crm_software_development_pune.webp",
     imageAlt: "Custom CRM Software Development in Pune: Lead Pipeline, WhatsApp API & Field Sales (2026)",
     imageCaption: "Custom CRM Software Development in Pune: Lead Pipeline, WhatsApp API & Field Sales (2026) by Swarajya Infotech Pune.",
     tags: ["custom crm software development pune", "b2b crm software pune", "lead management crm pune", "whatsapp crm integration pune", "field sales tracking software pune", "best crm company in pune"],
@@ -914,21 +914,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/custom_lms_software_development_pune.jpg",
+    featuredImage: "./assets/img/blog/custom_lms_software_development_pune.webp",
     imageAlt: "Custom LMS Software Development in Pune: Enterprise Training, Course Portals & Online Exams (2026)",
     imageCaption: "Custom LMS Software Development in Pune: Enterprise Training, Course Portals & Online Exams (2026) by Swarajya Infotech Pune.",
     tags: ["custom lms software development pune", "learning management system pune", "online course portal developer pune", "corporate training lms software pune", "coaching class mobile app pune", "scorm compliant lms india"],
@@ -951,21 +951,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/seo_services_company_pune.jpg",
+    featuredImage: "./assets/img/blog/seo_services_company_pune.webp",
     imageAlt: "Enterprise SEO Company in Pune: Technical SEO, AEO & Local Search Growth Guide (2026)",
     imageCaption: "Enterprise SEO Company in Pune: Technical SEO, AEO & Local Search Growth Guide (2026) by Swarajya Infotech Pune.",
     tags: ["seo company in pune", "enterprise seo services pune", "technical seo pune", "local seo agency pune", "answer engine optimization pune", "google ai overviews seo", "best b2b seo company pune"],
@@ -988,21 +988,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/digital_marketing_services_pune.jpg",
+    featuredImage: "./assets/img/blog/digital_marketing_services_pune.webp",
     imageAlt: "B2B Digital Marketing & Lead Generation Services in Pune (2026): Performance Engineering Guide",
     imageCaption: "B2B Digital Marketing & Lead Generation Services in Pune (2026): Performance Engineering Guide by Swarajya Infotech Pune.",
     tags: ["digital marketing services pune", "b2b digital marketing agency pune", "lead generation company pune", "google ads agency pune", "performance marketing pune", "b2b social media marketing pune"],
@@ -1025,21 +1025,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, direct industrial hardware communication, and ERP automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/custom_label_printing_software.jpg",
+    featuredImage: "./assets/img/blog/custom_label_printing_software.webp",
     imageAlt: "Custom Label Printing Software: Barcode, QR, Thermal & ERP Integration Guide",
     imageCaption: "Custom label printing architecture: direct web-to-print streaming to Zebra ZPL and TSC thermal heads without recurring licenses.",
     tags: [
@@ -1074,21 +1074,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/swarajya_infotech_company_profile.jpg",
+    featuredImage: "./assets/img/blog/swarajya_infotech_company_profile.webp",
     imageAlt: "Why Swarajya Infotech is Pune's Leading Custom Software & IT Solutions Company",
     imageCaption: "Swarajya Infotech enterprise engineering center in Pune: Custom software, ERP, mobile apps, and industrial automation.",
     tags: [
@@ -1123,21 +1123,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/mobile_app_development_pune_guide.jpg",
+    featuredImage: "./assets/img/blog/mobile_app_development_pune_guide.webp",
     imageAlt: "Mobile App Development in Pune: Cost, Architecture & Tech Stack Guide",
     imageCaption: "Cross-platform Flutter mobile app architecture: native ARM performance, offline SQLite sync, and real-time push notifications.",
     tags: [
@@ -1172,21 +1172,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/custom_erp_crm_development_guide.jpg",
+    featuredImage: "./assets/img/blog/custom_erp_crm_development_guide.webp",
     imageAlt: "Custom ERP & CRM Software Development Guide: Architecture, Modules & Cost",
     imageCaption: "Manufacturing ERP blueprint: Multi-level BOMs, real-time production routing, and automated two-way Tally Prime sync.",
     tags: [
@@ -1221,21 +1221,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/industrial_automation_iot_guide.jpg",
+    featuredImage: "./assets/img/blog/industrial_automation_iot_guide.webp",
     imageAlt: "Industrial Automation & API Integration Guide: PLC, IoT & Cloud Telemetry",
     imageCaption: "Industrial IoT edge gateway architecture: Modbus RS485 communication, MQTT event streaming, and live plant OEE telemetry.",
     tags: [
@@ -1270,21 +1270,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/web_application_development_guide.jpg",
+    featuredImage: "./assets/img/blog/web_application_development_guide.webp",
     imageAlt: "Enterprise Web Application Development Guide: Custom Web Apps vs SaaS",
     imageCaption: "Full-stack web application engineering: High-speed Node.js API, relational PostgreSQL schemas, and responsive glass UI.",
     tags: [
@@ -1319,21 +1319,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/custom_software_development_services.jpg",
+    featuredImage: "./assets/img/blog/custom_software_development_services.webp",
     imageAlt: "Custom Software Development Services Architecture and Engineering - Swarajya Infotech",
     imageCaption: "A complete guide to bespoke custom software engineering, cloud architecture, and transparent pricing in Pune, Maharashtra.",
     tags: [
@@ -1368,21 +1368,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/inventory_management_software.jpg",
+    featuredImage: "./assets/img/blog/inventory_management_software.webp",
     imageAlt: "Custom Inventory Management Software using QR Code and RFID - Swarajya Infotech",
     imageCaption: "A complete guide to custom inventory management software, QR code scanning, and RFID tracking for small businesses and manufacturers.",
     tags: [
@@ -1417,21 +1417,21 @@ const SWARAJYA_BLOG_POSTS = [
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer",
       company: "Swarajya Infotech",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       profileUrl: "./author-prasad-nimbalkar.html",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation.",
       social: {
-        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-        instagram: "https://www.instagram.com/prasad.nimbalkar_?vrfl=MXJlNzdwbDQ3cDRuNg==",
+        linkedin: "https://www.linkedin.com/in/prasadnimbalkar-net",
+        instagram: "https://www.instagram.com/prasad.nimbalkar_/",
         whatsapp: "https://wa.me/919404190417"
       }
     },
     reviewer: {
       name: "Shubham Walekar",
       role: "COO & CMO",
-      avatar: "./assets/img/team/shubham.png"
+      avatar: "./assets/img/team/shubham.webp"
     },
-    featuredImage: "./assets/img/blog/website_development_cost_pune.jpg",
+    featuredImage: "./assets/img/blog/website_development_cost_pune.webp",
     imageAlt: "Website Development Cost in Pune 2026 Guide by Prasad Nimbalkar - Swarajya Infotech",
     imageCaption: "A complete guide to website design and development pricing tiers for businesses in Pune, Maharashtra.",
     tags: [
@@ -1462,10 +1462,10 @@ const SWARAJYA_BLOG_POSTS = [
     author: {
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer & Technical Author",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation."
     },
-    featuredImage: "./assets/img/blog/hire_offshore_developers_india_guide.jpg",
+    featuredImage: "./assets/img/blog/hire_offshore_developers_india_guide.webp",
     imageAlt: "Hiring Dedicated Developers in India Guide for US and UK Startups",
     imageCaption: "Cross-border engineering collaboration: daily Git pushes, timezone overlap, and senior-level execution.",
     tags: [
@@ -1496,10 +1496,10 @@ const SWARAJYA_BLOG_POSTS = [
     author: {
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer & Technical Author",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation."
     },
-    featuredImage: "./assets/img/blog/android_app_development_company_pune.jpg",
+    featuredImage: "./assets/img/blog/android_app_development_company_pune.webp",
     imageAlt: "Android App Development Company in Pune Guide",
     imageCaption: "Android engineering: Kotlin native performance, offline SQLite database sync, and Play Store compliance.",
     tags: [
@@ -1528,10 +1528,10 @@ const SWARAJYA_BLOG_POSTS = [
     author: {
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer & Technical Author",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation."
     },
-    featuredImage: "./assets/img/blog/qr_code_solution_provider_pune.jpg",
+    featuredImage: "./assets/img/blog/qr_code_solution_provider_pune.webp",
     imageAlt: "QR Code Solution Provider in Pune Guide",
     imageCaption: "Enterprise QR code solutions: dynamic redirects, industrial asset tracking, and Tally Prime sync.",
     tags: [
@@ -1560,10 +1560,10 @@ const SWARAJYA_BLOG_POSTS = [
     author: {
       name: "Prasad Nimbalkar",
       role: "Lead Software Engineer & Technical Author",
-      avatar: "./assets/img/team/prasad_nimbalkar.jpg",
+      avatar: "./assets/img/team/prasad_nimbalkar.webp",
       bio: "Prasad Nimbalkar is a Lead Software Engineer and Technical Author at Swarajya Infotech in Pune, Maharashtra. Specializing in high-performance web engineering, enterprise ERP architectures, and business automation."
     },
-    featuredImage: "./assets/img/blog/swaraj_it_services_solutions_pune.jpg",
+    featuredImage: "./assets/img/blog/swaraj_it_services_solutions_pune.webp",
     imageAlt: "Swaraj IT Services and Solutions Pune Guide",
     imageCaption: "Full-spectrum software engineering: First-Principles architecture, 100% code ownership, and zero monthly SaaS tax.",
     tags: [

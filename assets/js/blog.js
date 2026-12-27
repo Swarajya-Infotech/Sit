@@ -111,7 +111,7 @@
 
     grid.innerHTML = filtered.map(post => {
       const postLink = encodeURI(post.permalink || `./${post.slug}.html`);
-      const postImg = encodeURI(post.featuredImage || "./assets/img/blog/website_development_cost_pune.jpg");
+      const postImg = encodeURI(post.featuredImage || "./assets/img/blog/website_development_cost_pune.webp");
       const postDesc = escapeHtml(post.shortDescription || post.excerpt || "");
       const postTitle = escapeHtml(post.title || "Technical Guide");
       const postCat = escapeHtml(post.category || "Engineering");
@@ -119,7 +119,7 @@
       const readTime = escapeHtml(post.readTime || "8 min read");
       const authorName = escapeHtml(post.author ? post.author.name : "Prasad Nimbalkar");
       const authorRole = escapeHtml(post.author ? post.author.role : "Lead Software Engineer");
-      const authorAvatar = encodeURI((post.author && post.author.avatar) ? post.author.avatar : "./assets/img/team/prasad_nimbalkar.jpg");
+      const authorAvatar = encodeURI((post.author && post.author.avatar) ? post.author.avatar : "./assets/img/team/prasad_nimbalkar.webp");
       const authorProfileUrl = encodeURI((post.author && post.author.profileUrl) ? post.author.profileUrl : "./author-prasad-nimbalkar.html");
       const isNews = post.category === "News";
       const badgeStyle = isNews
@@ -147,7 +147,7 @@
               <p class="blog-excerpt">${postDesc}</p>
               <div class="blog-author-wrapper">
                 <a href="${authorProfileUrl}">
-                  <img src="${authorAvatar}" alt="${authorName}" class="blog-author-avatar" style="object-fit: cover;" loading="lazy">
+                  <img src="${authorAvatar}" alt="${authorName}" class="blog-author-avatar" width="36" height="36" style="object-fit: cover;" loading="lazy" decoding="async">
                 </a>
                 <div class="flex-grow-1">
                   <div class="blog-author-name">

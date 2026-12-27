@@ -1,7 +1,14 @@
-# Search Engine & Web Crawlers Indexing Rules
+# Search Engine & AI Crawlers Indexing Rules
 User-agent: *
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
 
 User-agent: bingbot
 Allow: /
@@ -12,17 +19,19 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Googlebot
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://swarajyainfotech.in/sitemap.xml
-
